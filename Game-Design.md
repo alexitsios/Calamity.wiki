@@ -7,3 +7,5 @@
 ## Equipment & Items
 
 # Puzzle List
+
+# Planning
