@@ -1,12 +1,10 @@
 # Story Bible
-## Blurb
-1)	Episode 1: Awaken From The Wakeful Sleep
-1.1)	 Locations: Opening area/Warehouse
-1.1.1)	Rooms: Opening Area
-1.1.1.1)	Incinerator Square(known in the rough outline as just Incinerator): Just one rusty room hexagonal room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
-1.1.1.2)	Incinerator Corridor: A really repeating corridor with a similar grid floor as Incinerator square. Not that big, just two or three turns at best. It only serves the purpose of connecting the square with the cemetery. Though it does have four secret doors that will come in play later. 
-1.1.1.3)	Cemetery (small): A little larger area than Incinerator Square and Corridor, has some graves on the ground, and the magical door that will be the bane of the player's existence going forward. Has a large door that leads to the Warehouse.
-1.1.2)	Rooms: Warehouse (all rooms in warehouses use the same wall texture)
+## Episode 1: Awaken From The Wakeful Sleep
+### Locations: Opening area/Warehouse
+* Incinerator Square(known in the rough outline as just Incinerator): Just one rusty room hexagonal room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
+* Incinerator Corridor: A really repeating corridor with a similar grid floor as Incinerator square. Not that big, just two or three turns at best. It only serves the purpose of connecting the square with the cemetery. Though it does have four secret doors that will come in play later. 
+* Cemetery (small): A little larger area than Incinerator Square and Corridor, has some graves on the ground, and the magical door that will be the bane of the player's existence going forward. Has a large door that leads to the Warehouse.
+* 1.1.2)	Rooms: Warehouse (all rooms in warehouses use the same wall texture)
 1.1.2.1) Reception: Just an extremely small area where The Hunter makes its first appearance. Has nothing but a small door and a reception table. It also has a tusk goo covered hole in the wall created by The Hunter that leads to Parking Area in later episodes (though in this one, it is not much of use).
 1.1.2.2) Recreation: A simple square sized room, infested with Plant Monsters, and contains a key near one corpse that will come in use later on. 
 1.1.2.3) Main Working Area: This place will mostly have locked rooms, that will only be accessed in later episodes. But it does have a key near a table with also a letter. This key will lead to the final room of the episode.
