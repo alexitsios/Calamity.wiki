@@ -13,10 +13,10 @@
 * Warehouse (Boss Room): This place will have the boss fight with the first appearance of a later common enemy type, superior fungi. This is where the episode end. 
 (Note: We can add a few copy/pasted rooms to increase enemy encounter if we wish to) 
 ###	Goal 
-####Defeat the first Superior Fungi (working name) and receive the cutscene where the baby fungi is spawned. 
+Defeat the first Superior Fungi (working name) and receive the cutscene where the baby fungi is spawned. 
 At this point, Cassandra is going almost crazy hearing its scream, and then we see the brief shot of Athena's gun, and it is shot in a way that it seems it is pointing towards Cassandra. That is where we cut to black (making people think in this cliffhanger that the person is about to shoot Cassandra, when in the first scene of the next episode, they will shoot Baby Fungi/Parasite and run away) and the Episode Ends.
 ###	 Monsters Used 
-####The Thing, The Hunter, The Plant Monsters, Superior Fungi (boss fight only), Baby Fungi (cutscene only) 
+The Thing, The Hunter, The Plant Monsters, Superior Fungi (boss fight only), Baby Fungi (cutscene only) 
 
 
 
