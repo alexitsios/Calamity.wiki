@@ -48,7 +48,7 @@ At this point, Cassandra is going almost crazy hearing its scream, and then we s
   * Female Locker Room: Same as the Male Locker Room, but have a bra or two lying around, and have a Theoris propaganda poster on one its walls, and a small crack at its ceiling (the crack is where the tusk appears). It does have a door that leads to the Common Female Bath house, but that is not accessible till the next episode. This is the location where Episode 2 will end.
 #### Goal 
 To reach the Female Locker Room, where Cassandra would find the matchstick. The player would be force to interact with the matchstick thrice. In the first two instances, the matchstick would simply run out too quickly, however, in the third instance, the matchstick burns, and we are introduced to the Tusk enemy that is standing right above her. 
-The cliffhanger happens at the sudden appearance of the Tusk, as we cut to black and the Episode Ends. Leaving players baffled at the appearance of said enemy.
+The cliffhanger happens at the sudden appearance of the Tusk (which would be kind of a Jumpscare, though would need to see if we wish to execute it more quietly with just the monster's sound being enough or with a loud jumpscare music[I am more inclining towards the former]), as we cut to black and the Episode Ends. Leaving players baffled at the appearance of said enemy.
 #### Monsters Used 
 * All the same monsters from the previous episode (as the goal here would be to make the player familiar with them and their behavior)
 * The Tusk (cameo in the cutscene at the end, setting for the next episode)
