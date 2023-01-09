@@ -23,11 +23,11 @@ The Thing, The Hunter, The Plant Monsters, Superior Fungi (boss fight only), Bab
 
 ##	Episode 2:   The Light At The End Of The Sewer
 ### Locations 
-##### Unlocked from previous episode in Main Working Area
+#### Unlocked from previous episode in Main Working Area
 * Switch Room: A extremely small room which is covered in paper on the ground, and has a switch for project.
 * Projector Room: Same size as the switch room, extremely cubicle length small. Contains the projector where the slide show/film of The Thing is shown. The Thing appears here and slams Cassandra downwards, breaking the floor, and landing her in the Underground Sewer.
 
-#####Underground Sewer	
+#### Underground Sewer	
 * Corridor: For this episode there won't be much here, except for a U-shaped corridor with repeated wall textures. This corridor is divided into two parts:
   *Corridor SIDE A (first half of the U shape): This is where Cassandra starts in low health, after the thing throws her down from the projector health. Here, while there is later a path revealed to a different corridor, for now, nothing much but to run quickly towards the gate.
   *Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the thing in a cutscene. 
