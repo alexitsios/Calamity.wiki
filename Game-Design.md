@@ -1,4 +1,5 @@
 # Story Bible
+## Blurb
 ## Basic Story Outline
 ## Player Character
 ## Non-Player Characters
