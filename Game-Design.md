@@ -15,8 +15,13 @@
 ###	Goal 
 Defeat the first Superior Fungi (working name) and receive the cutscene where the baby fungi is spawned. 
 At this point, Cassandra is going almost crazy hearing its scream, and then we see the brief shot of Athena's gun, and it is shot in a way that it seems it is pointing towards Cassandra. That is where we cut to black (making people think in this cliffhanger that the person is about to shoot Cassandra, when in the first scene of the next episode, they will shoot Baby Fungi/Parasite and run away) and the Episode Ends.
-###	 Monsters Used 
-The Thing, The Hunter, The Plant Monsters, Superior Fungi (boss fight only), Baby Fungi (cutscene only) 
+###	 Monsters Used
+(Note: The creatures would be more defined in bestiary that I am preparing) 
+* The Thing 
+* The Hunter 
+* The Plant Monsters 
+* Superior Fungi (boss fight only)
+* Baby Fungi (cutscene only) 
 
 
 
@@ -33,13 +38,13 @@ The Thing, The Hunter, The Plant Monsters, Superior Fungi (boss fight only), Bab
   * Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the thing in a cutscene. 
   * Corridor SIDE B (second half of the U shape): This is where Cassandra meets Eleneya, or, the spy. After a little bit of a conversation, Cassandra leaves from this side towards the end. There is a pathway that is blocked by tusk goo and can only be accessed in the later episodes. The end of this side leads to a stair, which when climbing will reveal a horizontal trap door atop her, which when interacted with would open the pathway to the Cemetery Small from Episode 1 (this will be our first showcase of the interconnectivity to the player). The trap door itself would be revealed as one of the graves. 
 #### Parking Area
-                  2.1.3.1)    Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
-                              2.1.3.1.1) Parking Area Side A: First part of the parking area, it contains:
-                                             2.1.3.1.1.1) Guard's Room: An extremely small, office cubicle sized room, with the guard table.
-                              2.1.3.1.2) Male Locker Room: It's entrance is from Side A, though it somewhat serves as a bridge for Side A and Side B. A locker room that looks exactly like the female locker room (reused assets go brrrrrr) but have certain images like swimsuit model posters to distinguish it a little from female locker room. Inside it is a sub-room:
-                                             2.1.3.1.3) Common Male Bath House: A small room with a bathtub, and a mirror, and a ventilation window that leads to Side B. 
-                               2.1.3.1.3) Parking Area Side B: Escaped into from the ventilation window in the Common Male Bath House. It is nothing but a big same looking room as Side A, but has an entrance to Female Locker Room on its side. 
-                              2.1.3.1.4) Female Locker Room: Same as the Male Locker Room, but have a bra or two lying around, and have a Theoris propaganda poster on one its walls, and a small crack at its ceiling (the crack is where the tusk appears). It does have a door that leads to the Common Female Bath house, but that is not accessible till the next episode. This is the location where Episode 2 will end.
+* Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
+                              * Parking Area Side A: First part of the parking area, it contains:
+                                             * Guard's Room: An extremely small, office cubicle sized room, with the guard table.
+                              * Male Locker Room: It's entrance is from Side A, though it somewhat serves as a bridge for Side A and Side B. A locker room that looks exactly like the female locker room (reused assets go brrrrrr) but have certain images like swimsuit model posters to distinguish it a little from female locker room. Inside it is a sub-room:
+                                             * Common Male Bath House: A small room with a bathtub, and a mirror, and a ventilation window that leads to Side B. 
+                               * Parking Area Side B: Escaped into from the ventilation window in the Common Male Bath House. It is nothing but a big same looking room as Side A, but has an entrance to Female Locker Room on its side. 
+                               * Female Locker Room: Same as the Male Locker Room, but have a bra or two lying around, and have a Theoris propaganda poster on one its walls, and a small crack at its ceiling (the crack is where the tusk appears). It does have a door that leads to the Common Female Bath house, but that is not accessible till the next episode. This is the location where Episode 2 will end.
 2.2) Goal: To reach the Female Locker Room, where Cassandra would find the matchstick. The player would be force to interact with the matchstick thrice. In the first two instances, the matchstick would simply run out too quickly, however, in the third instance, the matchstick burns, and we are introduced to the Tusk enemy that is standing right above her. 
 The cliffhanger happens at the sudden appearance of the Tusk, as we cut to black and the Episode Ends. Leaving players baffled at the appearance of said enemy.
 2.3) Monsters Used: All the same monsters from the previous episode (as the goal here would be to make the player familiar with them and their behavior) + The Tusk (cameo in the cutscene at the end, setting for the next episode)
