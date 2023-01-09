@@ -36,8 +36,8 @@ Corridor: For this episode there won't be much here, except for a U-shaped corri
 * Corridor SIDE B (second half of the U shape): This is where Cassandra meets Eleneya, or, the spy. After a little bit of a conversation, Cassandra leaves from this side towards the end. There is a pathway that is blocked by tusk goo and can only be accessed in the later episodes. The end of this side leads to a stair, which when climbing will reveal a horizontal trap door atop her, which when interacted with would open the pathway to the Cemetery Small from Episode 1 (this will be our first showcase of the interconnectivity to the player). The trap door itself would be revealed as one of the graves. 
 ### Parking Area
 * Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
-* Parking Area Side A: First part of the parking area, it contains:
-* Guard's Room: An extremely small, office cubicle sized room, with the guard table.
+  * Parking Area Side A: First part of the parking area, it contains:
+    * Guard's Room: An extremely small, office cubicle sized room, with the guard table.
 * Male Locker Room: It's entrance is from Side A, though it somewhat serves as a bridge for Side A and Side B. A locker room that looks exactly like the female locker room (reused assets go brrrrrr) but have certain images like swimsuit model posters to distinguish it a little from female locker room. Inside it is a sub-room:
   * Common Male Bath House: A small room with a bathtub, and a mirror, and a ventilation window that leads to Side B. 
 * Parking Area Side B: Escaped into from the ventilation window in the Common Male Bath House. It is nothing but a big same looking room as Side A, but has an entrance to Female Locker Room on its side. 
