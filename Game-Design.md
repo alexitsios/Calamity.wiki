@@ -34,7 +34,7 @@ Corridor: For this episode there won't be much here, except for a U-shaped corri
 * Corridor SIDE A (first half of the U shape): This is where Cassandra starts in low health, after the thing throws her down from the projector health. Here, while there is later a path revealed to a different corridor, for now, nothing much but to run quickly towards the gate.
 * Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the thing in a cutscene. 
 * Corridor SIDE B (second half of the U shape): This is where Cassandra meets Eleneya, or, the spy. After a little bit of a conversation, Cassandra leaves from this side towards the end. There is a pathway that is blocked by tusk goo and can only be accessed in the later episodes. The end of this side leads to a stair, which when climbing will reveal a horizontal trap door atop her, which when interacted with would open the pathway to the Cemetery Small from Episode 1 (this will be our first showcase of the interconnectivity to the player). The trap door itself would be revealed as one of the graves. 
-### Parking Area
+#### Parking Area
 * Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
   * Parking Area Side A: First part of the parking area, it contains:
     * Guard's Room: An extremely small, office cubicle sized room, with the guard table.
