@@ -2,7 +2,7 @@
 ## Episode 1: Awaken From The Wakeful Sleep
 ### Locations
 #### Opening area
-* Incinerator Square(known in the rough outline as just Incinerator): Just one rusty room hexagonal room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
+* Incinerator Square(known in the rough outline as just Incinerator): Just one rusty hexagonal shaped room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
 * Incinerator Corridor: A really repeating corridor with a similar grid floor as Incinerator square. Not that big, just two or three turns at best. It only serves the purpose of connecting the square with the cemetery. Though it does have four secret doors that will come in play later. 
 * Cemetery (small): A little larger area than Incinerator Square and Corridor, has some graves on the ground, and the magical door that will be the bane of the player's existence going forward. Has a large door that leads to the Warehouse.
 
