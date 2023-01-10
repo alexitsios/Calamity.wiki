@@ -49,7 +49,6 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
 * All the same monsters from the previous episode (as the goal here would be to make the player familiar with them and their behavior)
 * The Tusk (cameo in the cutscene at the end, setting for the next episode)
 
-## Basic Story Outline
 ## Player Character
 ## Non-Player Characters
 ## Creatures
