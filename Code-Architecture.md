@@ -1,4 +1,4 @@
-_### This document is in development and nothing is set in stone. _
+_This document is in development and nothing is set in stone._
 
 # Monsters
 ## Monster Factory Module
