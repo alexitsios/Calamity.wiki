@@ -94,7 +94,7 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
 * Front End:
      * From the front the hunter has the appearance of a towering giant. His armor is black and rusty, and there are breathing tubes all over his skin.
      * His armor only covers his torsos, and lower body. The armor is somewhat black, rubbery, but has holes and tearing at the places where his tubes are. These areas could be exploited during a boss fight. 
-     * The hunter also has an helmet, that covers his head to his eyes, however his mouth, seems surgically stitched open (see the bottom image for mouth reference)
+     * The hunter also has an helmet, that covers his head to his eyes, however his mouth, seems surgically stitched open (see these two images for mouth reference)
 ![image](https://user-images.githubusercontent.com/92845232/212612261-76d501d0-bdec-4ecb-9864-fbf432937b14.png)
 ![image](https://user-images.githubusercontent.com/92845232/212612522-70e2e129-d422-4a9b-8b5d-6de6ab235f77.png)
      * His skin is entirely burned (read lore section for that a little bit), and so whatever human skin that is exposed throughout his appearance, that being, the skin around his mouth, half his neck, his arms, his feet, and the backside of the area around his mouth, all resemble that of  burned victim. The skin also seems stretched at points, suggesting that the current height is not his original height.
