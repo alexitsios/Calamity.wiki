@@ -1,3 +1,14 @@
+# General notes regarding the weapons and combat
+* Player can carry up to 3 items at once
+* Items can be selected by a work stash inventory (which can be found near the saving points)
+* Right-click aims toward the front of the character, the player can change the aim with a mouse movement
+* Every enemy has weak points which lead to critical damage
+* Player has to equip weapons via inventory
+* Player has to load ammo via inventory
+* Player can combine ammo with particular items (will be defined detailed version in the items section)
+
+
+
 # Knife
 A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
 ## Ammunition
