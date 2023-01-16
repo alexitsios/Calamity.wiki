@@ -1,12 +1,12 @@
 # General notes regarding the weapons and combat
 * Player can carry up to 3 items at once
 * Items can be selected by a work stash inventory (which can be found near the saving points)
-* Right-click aims toward the front of the character, the player can change the aim with a mouse movement
+* Clicking the right mouse button aims toward the front of the character, the player can change the aim with a mouse movement, Left mouse button shoots projectile ammo toward the aimed point
 * Every enemy has weak points which lead to critical damage
 * Player has to equip weapons via inventory
 * Player has to load ammo via inventory
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
-
+* Each item (except the rocket launcher) has 2 different upgraded versions
 
 
 # Knife
