@@ -173,6 +173,7 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 * **Digestion:** The Hunter's digestion is similar to that of a human, with the exception of excellent oxygen, minerals, and hydration storage in comparison to humans, it too utilized HCL for the excreting the minerals and oxygen out of its ingested food. 
 * **Toxic Waste Disposal:** The hunter pukes out its toxic wastes, for while its digestion is similar, its toxic produce always comes out in the form of acid that it is known to puke out every 50th day from its ingestion. Some versions of 1.0.1 and 0.4.5, are known to even utilize it as a makeshift weapon. However, most avoid it, for every time a disposal is made, the hunter can feel weak for a while. Leaving it open to its enemies. 
 * **Thought Processes:** Little is known about what goes in a Hunter's mind, but they are known to have improve skills when it comes to combat, and they also possess a sense of direction, a long memory, and even capable of certain pattern recognition.    
+* **Skeleton:** The Hunter's skeleton comprises of extra artificial bones added to the overall structure in order to increase its vitality, speed, and density. These artificial bones are ten times more denser than the human subject's normal bones. Even some normal bones near crucial organs like heart have been coated over with dilatant fluid to increase damage input. These extensions are most noticeable around its feet, where they can be seen popping out of the back of its feet.  
            
 
  
