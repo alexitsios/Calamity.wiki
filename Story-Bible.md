@@ -1,21 +1,20 @@
-# Story Bible
-## Episode 1: Awaken From The Wakeful Sleep
-### Locations
-#### Opening area
+# Episode 1: Awaken From The Wakeful Sleep
+## Locations
+### Opening area
 * Incinerator Square(known in the rough outline as just Incinerator): Just one rusty hexagonal shaped room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
 * Incinerator Corridor: A really repeating corridor with a similar grid floor as Incinerator square. Not that big, just two or three turns at best. It only serves the purpose of connecting the square with the cemetery. Though it does have four secret doors that will come in play later. 
 * Cemetery (small): A little larger area than Incinerator Square and Corridor, has some graves on the ground, and the magical door that will be the bane of the player's existence going forward. Has a large door that leads to the Warehouse.
 
-#### Warehouse (all rooms in warehouses use the same wall texture)
+### Warehouse (all rooms in warehouses use the same wall texture)
 * Reception: Just an extremely small area where The Hunter makes its first appearance. Has nothing but a small door and a reception table. It also has a tusk goo covered hole in the wall created by The Hunter that leads to Parking Area in later episodes (though in this one, it is not much of use).
 * Recreation: A simple square sized room, infested with Plant Monsters, and contains a key near one corpse that will come in use later on. 
 * Main Working Area: This place will mostly have locked rooms, that will only be accessed in later episodes. But it does have a key near a table with also a letter. This key will lead to the final room of the episode.
 * Warehouse (Boss Room): This place will have the boss fight with the first appearance of a later common enemy type, superior fungi. This is where the episode end. 
 (Note: We can add a few copy/pasted rooms to increase enemy encounter if we wish to) 
-### Goal 
+## Goal 
 Defeat the first Superior Fungi (working name) and receive the cutscene where the baby fungi is spawned. 
 At this point, Cassandra is going almost crazy hearing its scream, and then we see the brief shot of Athena's gun, and it is shot in a way that it seems it is pointing towards Cassandra. That is where we cut to black (making people think in this cliffhanger that the person is about to shoot Cassandra, when in the first scene of the next episode, they will shoot Baby Fungi/Parasite and run away) and the Episode Ends.
-### Monsters Used
+## Monsters Used
 (Note: The creatures would be more defined in bestiary that I am preparing) 
 * The Thing 
 * The Hunter 
@@ -23,18 +22,18 @@ At this point, Cassandra is going almost crazy hearing its scream, and then we s
 * Superior Fungi (boss fight only)
 * Baby Fungi (cutscene only) 
 
-## Episode 2: The Light At The End Of The Sewer
-### Locations 
-#### Unlocked from previous episode in Main Working Area
+# Episode 2: The Light At The End Of The Sewer
+## Locations 
+### Unlocked from previous episode in Main Working Area
 * Switch Room: A extremely small room which is covered in paper on the ground, and has a switch for project.
 * Projector Room: Same size as the switch room, extremely cubicle length small. Contains the projector where the slide show/film of The Thing is shown. The Thing appears here and slams Cassandra downwards, breaking the floor, and landing her in the Underground Sewer.
 
-#### Underground Sewer	
+### Underground Sewer	
 Corridor: For this episode there won't be much here, except for a U-shaped corridor with repeated wall textures. This corridor is divided into two parts:
 * Corridor SIDE A (first half of the U shape): This is where Cassandra starts in low health, after the thing throws her down from the projector health. Here, while there is later a path revealed to a different corridor, for now, nothing much but to run quickly towards the gate.
 * Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the thing in a cutscene. 
 * Corridor SIDE B (second half of the U shape): This is where Cassandra meets Eleneya, or, the spy. After a little bit of a conversation, Cassandra leaves from this side towards the end. There is a pathway that is blocked by tusk goo and can only be accessed in the later episodes. The end of this side leads to a stair, which when climbing will reveal a horizontal trap door atop her, which when interacted with would open the pathway to the Cemetery Small from Episode 1 (this will be our first showcase of the interconnectivity to the player). The trap door itself would be revealed as one of the graves. 
-#### Parking Area
+### Parking Area
 * Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
   * Parking Area Side A: First part of the parking area, it contains:
     * Guard's Room: An extremely small, office cubicle sized room, with the guard table.
@@ -42,19 +41,19 @@ Corridor: For this episode there won't be much here, except for a U-shaped corri
   * Common Male Bath House: A small room with a bathtub, and a mirror, and a ventilation window that leads to Side B. 
 * Parking Area Side B: Escaped into from the ventilation window in the Common Male Bath House. It is nothing but a big same looking room as Side A, but has an entrance to Female Locker Room on its side. 
   * Female Locker Room: Same as the Male Locker Room, but have a bra or two lying around, and have a Theoris propaganda poster on one its walls, and a small crack at its ceiling (the crack is where the tusk appears). It does have a door that leads to the Common Female Bath house, but that is not accessible till the next episode. This is the location where Episode 2 will end.
-### Goal 
+## Goal 
 To reach the Female Locker Room, where Cassandra would find the matchstick. The player would be force to interact with the matchstick thrice. In the first two instances, the matchstick would simply run out too quickly, however, in the third instance, the matchstick burns, and we are introduced to the Tusk enemy that is standing right above her. 
 The cliffhanger happens at the sudden appearance of the Tusk (which would be kind of a Jumpscare, though would need to see if we wish to execute it more quietly with just the monster's sound being enough or with a loud jumpscare music[I am more inclining towards the former]), as we cut to black and the Episode Ends. Leaving players baffled at the appearance of said enemy.
 ### Monsters Used 
 * All the same monsters from the previous episode (as the goal here would be to make the player familiar with them and their behavior)
 * The Tusk (cameo in the cutscene at the end, setting for the next episode)
 
-## Player Character
-## Non-Player Characters
-## Creatures
+# Player Character
+# Non-Player Characters
+# Creatures
 
-### Creatures Appearing in Episode 1
-####	The Hunter
+## Creatures Appearing in Episode 1
+###	The Hunter
   
  
 ![image](https://user-images.githubusercontent.com/92845232/212610258-b889ecc4-544f-4602-a140-8c7952287d27.png)
@@ -88,7 +87,7 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
    * **Weakness:** None (have fun defeating him by shooting him repeatedly)
    * **Resistance:** Fire 
 
-##### Descriptions 
+#### Descriptions 
 * Brief Description (as on the miro notes):  The Hunter is a tyrant of towering height, has a burned human flesh. With his Cannon he uses to throw Tusk goo. He rips apart the tusks, takes out an urethra like organ and then stretches it on to the muzzle of his cannon to use Tusk goo.
 * **Appearance -**
 * Front End:
@@ -113,7 +112,7 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
    
 ![image](https://user-images.githubusercontent.com/92845232/212613048-af852180-6535-4074-999d-cba743246ee0.png)
 
-##### Enemy Behavior
+#### Enemy Behavior
 * The Hunter, which mostly scripted, has some sections of dynamism. He has a unique sound, that being of his heavy breathings, that signal first of his arrival. Light Piano Music could also be utilized.
 * Considering his right arm is a blade, in scenes or gameplay scenarios where he would attempt to grab Cassandra or any other character's throat, he will utilize his left arm, i.e, the cannon arm, and would mostly be grabbing their throat using his thumb, index, and middle finger. 
 * During boss encounters or chases, The Hunter would use his blade arm only as a OHK (one hit kill), and even at that he would be first stressing it and then using it, as indicated by him bending his right arm and his head shaking with all the force he is going to exert.
@@ -123,8 +122,8 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
 * The Hunter does show signs of intelligence, because at points he would attempt to stop the player from getting a crucial item they need to defeat him or in cases of chase scenarios, to solve a puzzle (a behavior that would not be seen in any other creature). The player would need to use some trickery in order to get those things.
 * In its final encounter, it may use acid from its mouth (see Biological specifications)
 
-##### Lore and Stuff
-###### History Of The Creature: Its Creation And Its Creators
+#### Lore and Stuff
+##### History Of The Creature: Its Creation And Its Creators
 
 The Hunters, biologically termed X-34 Di-Homo Organism, are modified solider made through physical alternations, gene splicing and mutations, and brainwashing. They were once humans, mostly captured through slave labors, that possessed free wills and identities, and were thrown into unworthy cells, aka made prisoners, when their effectiveness as slave labors were not par on the quota desired by Theoris. 
 The earliest known experimentation on a hunter type prototypes are known to date as back as 1818, when project "Prometheus" was started by a then distraught mother and scientist, Rita McMohan after the second siege against the Theoris's fascism leaning higher ups failed, known as the Siege of Pierrace (dated from November 27 to December 3). In said surge, Sarita is said to have lost her new born son, who is said to have been chopped into half when the division of rebellion that Sarita was part of, surrendered after their failed siege. While Sarita was a second-in-line on her division of siege, code-named Nightingale, her first-in-line commander Teresa Tarring, is said to have died thirteen minutes before the siege took place, due to long standing fight with Tuberculosis that developed in her during her time as an engineer of an architectural labor for secret division HQ in a newly discovered cave, under the 50th year of Theoris's new found Fascist leadership, "The Superiors", who cut back on the resources to divert funds on an ongoing massacre of Native Americans by Caucasian American soldiers that Theoris was part in funding, and so, many aspects in the safety precautions, including helmets and masks were not provided, and workers in lower standing, the female workers that were deemed low-tier in the organization (a marking that in 1879 would be renamed as Unworthy) and the first time use of slave labor in then, 500 year of Theoris history. Rita was among the 65 people (12 Theoris low-tiers, and 53 imported slaves – which included 32 grown women, 20 grown men, and one pre-teen girl) to die from complications resulting from the unsafe exposure to that cave.
@@ -165,7 +164,7 @@ The current Version, Version 1.0.1, X-34 Di-Homo Organism, was first created in 
 Still, Version 0.4.5 and 1.0.0 are in more heavy use, since creation of Version 1.0.1 is still costly. Only four has been created since 2025, the latest one, the one in the game, Terrence Dunward, an abandoned child of British-Indonesian mixed race found in a refugee ship attacked by Theoris forces, was created in 2029. 
 
 He was gifted to forces lead by the spy (real name unknown; though she utilize the pseudonym of Elenya, the code word that the HQ people utilized to keep their brainwashed prisoners in line) just 13 days into his duty, after Athena's out-of-nowhere rebellion in the Ren-Paku Island HQ after finding a new version of the Helios cells and the subsequent release of untested Helios Cells after a lab accident, just three days after Athena's announcement of her departing from Theoris, which was still unknown to the rest of the HQ at that point, due to Athena having only told them that, "she will have an important announced in five days". 
-###### Biological Specifications 
+##### Biological Specifications 
 (inner workings, not much affect on design, but still ideas can come out of this, and otherwise it is just cool specifications to be added to lore documents)
 * **Breathing:** Carried out by the mouth itself, since the nose seized to function after the subject was burned. However, to avoid any improper filtration of air causing any diseases, an air filter has been installed in its lungs. The tubes that pop out of the hunter's skins, and attached inside with the filtration tube and ensures in maintaining the rate of Oxygen-Carbon Dioxide exchange in Hunter, necessary to keep it alive.  
 * **Feeding:** They are carnivorous, and usually are given breeded Things (see the The Thing entry), sheeps, goats, lion, and in certain parts of Asian continent HQs of Theoris (mainly India and Cambodia), are also have been fed Elephants. One eating session of a Thing or equally calorie filled equivalents, of Version 1.0.1 can keep it alive and strong for up-to six months. Hence, the cost value of them being high. (For example, one "Thing" creature is equivalent to 112 sheeps). 
@@ -174,17 +173,4 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 * **Toxic Waste Disposal:** The hunter pukes out its toxic wastes, for while its digestion is similar, its toxic produce always comes out in the form of acid that it is known to puke out every 50th day from its ingestion. Some versions of 1.0.1 and 0.4.5, are known to even utilize it as a makeshift weapon. However, most avoid it, for every time a disposal is made, the hunter can feel weak for a while. Leaving it open to its enemies. 
 * **Thought Processes:** Little is known about what goes in a Hunter's mind, but they are known to have improve skills when it comes to combat, and they also possess a sense of direction, a long memory, and even capable of certain pattern recognition.    
 * **Skeleton:** The Hunter's skeleton comprises of extra artificial bones added to the overall structure in order to increase its vitality, speed, and density. These artificial bones are ten times more denser than the human subject's normal bones. Even some normal bones near crucial organs like heart have been coated over with dilatant fluid to increase damage input. These extensions are most noticeable around its feet, where they can be seen popping out of the back of its feet.  
-           
-
- 
-
-
-
-
-
-## Lore
-## Equipment & Items
-
-# Puzzle List
-
-# Planning
+         
