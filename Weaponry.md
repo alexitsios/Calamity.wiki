@@ -18,7 +18,27 @@ A killing knife, also known as a combat knife or fighting knife, is a specialize
 * Can use automatically only in the dying status (When the player's health reaches 0) and kills the attacking enemy immediately (if it’s a boss stun)
  
 # Basic Pistol
-A pistol, also known as a handgun, is a type of firearm that is designed to be held and operated with one hand. It typically has a shorter barrel and a smaller overall size compared to other types of firearms such as rifles and shotguns. Pistols are commonly used for self-defense and as a secondary weapon in military and law enforcement operations.
+**Fictional Name:** T-9 Aprodhite P-026
+
+**Real Life Counterpart (for artist reference):** SIG Sauer P226 (Germany/Switzerland)
+
+**Cosmetic suggestions:**
+* First of all, here is a map of all the parts of a pistol to refer to, in case you are not well versed with gun parts.
+![image](https://user-images.githubusercontent.com/92845232/212819839-da81986f-7431-4b4b-9841-1e84d1604a82.png)
+
+* The pistol is a semi-automatic pistol resembling closely to the real life SIG Sauer P226. Though the Disassembly lever resembles much closely to the above image than that of SIG Sauer P226. 
+![image](https://user-images.githubusercontent.com/92845232/212819763-12cc23b5-d1da-4854-abd3-04da214605d8.png)
+
+* At the grip of the pistol, which is a little scratched (considering it was picked up by Cassandra from a dead body, and the overall vibe of the area where she is supposed to get her first weapon from seems to have gone through a lot of destructions. So having few scratch marks on the pistol might not be a bad idea), we can make out a "THEORIS" logo.
+* The trigger itself is normal, but has some of those dots you see in a console controller trigger buttons.
+![image](https://user-images.githubusercontent.com/92845232/212819416-6e17aaf5-343c-4538-b014-4227b05b7c1b.png)
+
+* The magazine release, hammer, and safety, have colors of copper/bronze. 
+* The Disassembly lever has a "T" logo on it.
+* On the slide of the pistol is written with gold-plated marking, "Aprodhite, Theoris & Co., GPSX, kd. - Made in Yunkau-un"
+* Some more scratch marks could be made out on the barrel and muzzle of the gun.
+     
+**Basic notes:** A pistol, also known as a handgun, is a type of firearm that is designed to be held and operated with one hand. It typically has a shorter barrel and a smaller overall size compared to other types of firearms such as rifles and shotguns. Pistols are commonly used for self-defense and as a secondary weapon in military and law enforcement operations.
 ## Ammunition
 * Holding 12/36
 * Ammo Pack 12 *Can’t stack
