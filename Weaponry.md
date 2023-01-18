@@ -47,7 +47,7 @@ A killing knife, also known as a combat knife or fighting knife, is a specialize
 * Weak Spot 100
  
 # Shotgun
-**Fictional name:** Aki-Aka Series S - 780 (12 Gauge- Pump Action)
+**Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
 
 **Real life counter part(for artist reference):** mossberg 590 shotgun 12 gauge (see the image below)
 
@@ -60,8 +60,18 @@ A killing knife, also known as a combat knife or fighting knife, is a specialize
 
 * On the reciever part of the shotgun, the phrases "Aki-Aka" in Japanese Kanji are engraved. The first provided image is of the phrase "Aki" and the second of the phrase "Aka". They are to be written side by side, in the name order "Aki" and then "Aka".
 
-![image](https://user-images.githubusercontent.com/92845232/213097040-b26f33de-9245-42ee-aebc-380d27ea7ea9.png)
-  
+![image](https://user-images.githubusercontent.com/92845232/213097264-6574f3ac-00cd-4c2c-9fa8-2b143d4a2e4e.png)
+
+ 
+![image](https://user-images.githubusercontent.com/92845232/213097455-5b92a3db-4076-4f68-b995-8728d190867d.png)
+
+* Under the engraved japanese markings of Aki-Aka, in smaller letters in english is written the phrase, "Series Z - 780"
+
+* The entire shotgun is black, with the exception of its recoil pad and the pump (fore-end in the diagram) itself, which are more greyish in color. 
+
+* Around the muzzle of shotgun, there are some scratch marks, indicating heavy use. 
+
+* On the stock, there is a "THEORIS" logo in small letter, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
 
 **Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shot, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
 ## Ammunition
