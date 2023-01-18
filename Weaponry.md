@@ -182,9 +182,7 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 
 * The trigger is more straight than curve.
  
-* The heat dissipating bar actually has a laser sight attached to it. 
 
-![image](https://user-images.githubusercontent.com/92845232/213239009-7d4984a9-c5ff-45aa-96bf-ca985969055e.png)
 
 ## Flamethrower
 ![image](https://user-images.githubusercontent.com/92845232/213242032-28d25595-485b-41df-841d-f747150db3ca.png)
