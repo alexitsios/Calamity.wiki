@@ -1,7 +1,6 @@
 # General notes regarding the weapons and combat
 * Player can carry up to 3 items at once
 * Items can be selected by a work stash inventory (which can be found near the saving points)
-* Clicking the right mouse button aims toward the enemy, the Left mouse button shoots projectile ammo toward the aimed point
 * Knife can't use during combat, it automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
 * Every enemy has weak points which lead to critical damage
 * Player has to equip weapons via inventory
