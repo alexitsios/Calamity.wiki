@@ -9,7 +9,7 @@
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
 * Each item (except the rocket launcher) has 2 different upgraded versions
 
-#Medical Knife
+# Medical Knife
 **Fictional Name:** Hepton Medical Knife (version 1.2.1)
 **Real life counterpart (artist reference):** Liston Knife (1830) 
  
