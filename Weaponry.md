@@ -55,27 +55,7 @@
 **Fictional Name:** Dame Tusad MT sub-90
 
 **Real life counterpart (for artist reference):** MP40 submachine gun
-![image](https://user-images.githubusercontent.com/92845232/213230143-f0887cff-202b-44bc-b7e4-52ed7729165d.png)
 
-**Cosmetic suggestions:** 
-* First of all here is an ancient looking map of MP40 I found. May help in determining some parts. (Though this one is rather too detailed, lol) 
-![image](https://user-images.githubusercontent.com/92845232/213232258-41b3251d-1788-4956-8433-c98ee738b7f1.png)
-
-* The entire gun has a different frame than an MP40. While the general shape and most parts are similar, the frame and barrels are black colored like any modern weapon. (Look at the image below)
-
-![image](https://user-images.githubusercontent.com/92845232/213233484-02517bc5-0dec-4399-80a3-a2c04c1705a1.png)
-
-* Instead of the loose looking magazine handle (written just as "magazine" in the detailed diagram) of MP40, this submachine gun's magazine handle is more sturdy, and thicker, that it almost doesn't look like a magazine handle, and has the same sturdiness as that of the handle of an uzi. 
-
-* At the barrel of the girl, the phrase, "MT sub-90" has been engraved.
-
-* The trigger is more straight than curve.
- 
-* The heat dissipating bar actually has a laser sight attached to it. 
-
-![image](https://user-images.githubusercontent.com/92845232/213239009-7d4984a9-c5ff-45aa-96bf-ca985969055e.png)
-
- 
 **Basic Idea:** A submachine gun, often shortened to SMG, is a type of firearm that typically fires smaller caliber rounds at a high rate of fire. They are designed for close-range engagements, with a compact size and a high magazine capacity.
 ### Ammunition
 * 40/120
@@ -202,3 +182,26 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 * Around the muzzle of shotgun, there are some scratch marks, indicating heavy use. 
 
 * On the stock, there is a "THEORIS" logo in small letter, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
+
+## Submachine Gun
+![image](https://user-images.githubusercontent.com/92845232/213230143-f0887cff-202b-44bc-b7e4-52ed7729165d.png)
+
+**Cosmetic suggestions:** 
+* First of all here is an ancient looking map of MP40 I found. May help in determining some parts. (Though this one is rather too detailed, lol) 
+![image](https://user-images.githubusercontent.com/92845232/213232258-41b3251d-1788-4956-8433-c98ee738b7f1.png)
+
+* The entire gun has a different frame than an MP40. While the general shape and most parts are similar, the frame and barrels are black colored like any modern weapon. (Look at the image below)
+
+![image](https://user-images.githubusercontent.com/92845232/213233484-02517bc5-0dec-4399-80a3-a2c04c1705a1.png)
+
+* Instead of the loose looking magazine handle (written just as "magazine" in the detailed diagram) of MP40, this submachine gun's magazine handle is more sturdy, and thicker, that it almost doesn't look like a magazine handle, and has the same sturdiness as that of the handle of an uzi. 
+
+* At the barrel of the girl, the phrase, "MT sub-90" has been engraved.
+
+* The trigger is more straight than curve.
+ 
+* The heat dissipating bar actually has a laser sight attached to it. 
+
+![image](https://user-images.githubusercontent.com/92845232/213239009-7d4984a9-c5ff-45aa-96bf-ca985969055e.png)
+
+ 
