@@ -10,8 +10,24 @@
 * Each item (except the rocket launcher) has 2 different upgraded versions
 
 
-# Knife
-A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
+# Combat Knife
+**Fictional Name:** D. Marquez Combat Knife Jet-9
+
+**Real life counter part (for artist reference):**  GERBER MARK II FIXED BLADE KNIFE
+
+![image](https://user-images.githubusercontent.com/92845232/213100476-bbd17e15-d40b-4e57-81dc-f6028fd0779e.png)
+
+**Cosmetic suggestions:**
+* The knife has a silver shiny edge on its cutting side.
+
+* The handle, unlike the handle of GERBER MARK II is more like in a pattern of zig zag fries (see the reference image...yum)
+
+![image](https://user-images.githubusercontent.com/92845232/213102184-628360a0-8033-4ce6-9fc2-9989156d279f.png)
+  
+* In the reference image of GERBER MARK II you may see the product name on the knife bottom of the blade. I am thinking of having the name of "D. Marquez Combat Knife Jet-9" written in horizontal, in middle of the blade (the part with the comb-like edges), and in much smaller letters.   
+
+
+**Basic Idea:** A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
 ## Ammunition
 * Can be used up to 2 times (then turns into a broken knife and has to repair)
 ## Damage
