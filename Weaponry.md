@@ -9,6 +9,16 @@
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
 * Each item (except the rocket launcher) has 2 different upgraded versions
 
+#Medical Knife
+**Fictional Name:** Hepton Medical Knife (version 1.2.1)
+**Real life counterpart (artist reference):** Liston Knife (1830) 
+ 
+![image](https://user-images.githubusercontent.com/92845232/213106561-dec3a315-77b9-4a8d-9720-ab3faa0eeae1.png)
+
+**Cosmetic Suggestions:**
+* The handle of the knife is made out of bronze, instead of the plastic handle that the real life counterpart has. 
+* The name "HEPTON - 1.2.1" would be engraved in small letters.
+* At the edge of the handle, is written in small letters "MFG. Ura-esta (District Yunkau-un), 2011"  
 
 # Combat Knife
 **Fictional Name:** D. Marquez Combat Knife Jet-9
