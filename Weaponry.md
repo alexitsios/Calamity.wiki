@@ -72,24 +72,6 @@
 **Fictional Name:** U Sam 1591
 
 **Real life counter part (for artist reference):** M2-2 flamethrower
-![image](https://user-images.githubusercontent.com/92845232/213242032-28d25595-485b-41df-841d-f747150db3ca.png)
-
-**Cosmetic suggestions:**
-* First of all, here is a detailed diagram to reference any parts. (I swear to god, I tried finding a less detailed diagram, but make your piece with this).
-![image](https://user-images.githubusercontent.com/92845232/213243954-a2c3b781-2063-4d4e-9367-566af5332f54.png)
-
-
-* First of all, unlike the M2-2 flamethrower, the frames are of red color, instead of the green of M2-2.
-
-* The barrel in the middle is coated black.
-
-* At the fuel tank, there is a sticker that says, "Flamemable." (here is a reference, though make it different and use your own imagination)
-![image](https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png)
-
-* The front grip, has the words "Sam 1591" engraved on them.
-
-* Regardless to say, if any of this doesn't work out well, and doesn't look good, you are free to change some details in line with your intuition.
- 
 
 **Basic Idea:** A flamethrower is a type of weapon that projects a stream of fire at a target. It typically consists of a pressurized tank that holds a flammable liquid, such as gasoline or napalm, and a nozzle that sprays the liquid out in the form of a flame. The flame can be ignited by an electric spark or a pilot light.
 ### Ammunition
@@ -204,4 +186,22 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 
 ![image](https://user-images.githubusercontent.com/92845232/213239009-7d4984a9-c5ff-45aa-96bf-ca985969055e.png)
 
+## Flamethrower
+![image](https://user-images.githubusercontent.com/92845232/213242032-28d25595-485b-41df-841d-f747150db3ca.png)
+
+**Cosmetic suggestions:**
+* First of all, here is a detailed diagram to reference any parts. (I swear to god, I tried finding a less detailed diagram, but make your piece with this).
+![image](https://user-images.githubusercontent.com/92845232/213243954-a2c3b781-2063-4d4e-9367-566af5332f54.png)
+
+
+* First of all, unlike the M2-2 flamethrower, the frames are of red color, instead of the green of M2-2.
+
+* The barrel in the middle is coated black.
+
+* At the fuel tank, there is a sticker that says, "Flamemable." (here is a reference, though make it different and use your own imagination)
+![image](https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png)
+
+* The front grip, has the words "Sam 1591" engraved on them.
+
+* Regardless to say, if any of this doesn't work out well, and doesn't look good, you are free to change some details in line with your intuition.
  
