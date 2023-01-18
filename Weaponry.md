@@ -82,7 +82,7 @@
 ### Weakness
 * Triggers enemies to scream
 * 2-second delay after pressing the fire button
-### # Strengths
+### Strengths
 * Group Damage
 * Fire status (deals damage -2/10second)
  
