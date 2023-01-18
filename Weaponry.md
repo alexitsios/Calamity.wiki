@@ -38,28 +38,6 @@
 
 **Real life counter part(for artist reference):** mossberg 590 shotgun 12 gauge (see the image below)
 
-![image](https://user-images.githubusercontent.com/92845232/213094108-f123f9a9-0fe5-4493-b3da-467a685cfb66.png)
-
-**Cosmetic suggestions:**
-* First of all here is a reference to all the parts in a 12 gauge shotgun if you have trouble determining the parts of a pump action shotgun.
- 
-![image](https://user-images.githubusercontent.com/92845232/213095933-f9e37d7f-7f65-4feb-9595-37a2c2075de2.png)
-
-* On the reciever part of the shotgun, the phrases "Aki-Aka" in Japanese Kanji are engraved. The first provided image is of the phrase "Aki" and the second of the phrase "Aka". They are to be written side by side, in the name order "Aki" and then "Aka".
-
-![image](https://user-images.githubusercontent.com/92845232/213097264-6574f3ac-00cd-4c2c-9fa8-2b143d4a2e4e.png)
-
- 
-![image](https://user-images.githubusercontent.com/92845232/213097455-5b92a3db-4076-4f68-b995-8728d190867d.png)
-
-* Under the engraved japanese markings of Aki-Aka, in smaller letters in english is written the phrase, "Series Z - 780"
-
-* The entire shotgun is black, with the exception of its recoil pad and the pump (fore-end in the diagram) itself, which are more greyish in color. 
-
-* Around the muzzle of shotgun, there are some scratch marks, indicating heavy use. 
-
-* On the stock, there is a "THEORIS" logo in small letter, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
-
 **Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shot, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
 ### Ammunition
 (**Pseudo's note to Baha:** You might need to check certain ammunation types and loadings, because we are going with a 12 gauge shotgun instead of a double-barrel shotgun. I don't know if you have written the ammunation type in what type of shotgun in mind. In case you thought similarly of a pump action shotgun, feel free to ignore this note.)
@@ -201,3 +179,26 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 * The Disassembly lever has a "T" logo on it.
 * On the slide of the pistol is written with gold-plated marking, "Aprodhite, Theoris & Co., GPSX, kd. - Made in Yunkau-un"
 * Some more scratch marks could be made out on the barrel and muzzle of the gun.
+
+## Shotgun
+![image](https://user-images.githubusercontent.com/92845232/213094108-f123f9a9-0fe5-4493-b3da-467a685cfb66.png)
+
+**Cosmetic suggestions:**
+* First of all here is a reference to all the parts in a 12 gauge shotgun if you have trouble determining the parts of a pump action shotgun.
+ 
+![image](https://user-images.githubusercontent.com/92845232/213095933-f9e37d7f-7f65-4feb-9595-37a2c2075de2.png)
+
+* On the reciever part of the shotgun, the phrases "Aki-Aka" in Japanese Kanji are engraved. The first provided image is of the phrase "Aki" and the second of the phrase "Aka". They are to be written side by side, in the name order "Aki" and then "Aka".
+
+![image](https://user-images.githubusercontent.com/92845232/213097264-6574f3ac-00cd-4c2c-9fa8-2b143d4a2e4e.png)
+
+ 
+![image](https://user-images.githubusercontent.com/92845232/213097455-5b92a3db-4076-4f68-b995-8728d190867d.png)
+
+* Under the engraved japanese markings of Aki-Aka, in smaller letters in english is written the phrase, "Series Z - 780"
+
+* The entire shotgun is black, with the exception of its recoil pad and the pump (fore-end in the diagram) itself, which are more greyish in color. 
+
+* Around the muzzle of shotgun, there are some scratch marks, indicating heavy use. 
+
+* On the stock, there is a "THEORIS" logo in small letter, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
