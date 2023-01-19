@@ -23,7 +23,9 @@ _This document is in development and nothing is set in stone._
 * A default shooting script will be fine for most if not all weapons. | This script will include the weapon’s stats, populated by the SO. 
 
 # Camera Controller
-Automatically switching to cameras by room proxy. 
+* Automatically switching to cameras by room proxy. 
+* Prefab for each camera area. A large hitbox with inspector sliders to adjust size, camera location and pitch/angle. 
+* An editor script to run a check that all camera area's are touching. All walkable area must have exactly one camera hitbox. 
 
 # Character Controller
 ## Stats
