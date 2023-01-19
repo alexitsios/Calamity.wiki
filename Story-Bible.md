@@ -161,7 +161,7 @@ This version was the first one to utilize Tusk goo in some way, since it was 2 y
 This version lives till this day, and is utilized in Theoris warfares with a lower costs, and four other women were transformed in Version 0.4.5 by 2015, seven more by 2022, and fourteen more by 2030. However, this Version was never granted the 1.0.0 moniker, for that honor went to, earlier Version 0.5.1, X-30 Re-Homo Replica, later renamed, Version 1.0.0, X-31 Di Homo Replica, created in the year 2013, by scientist and later head of Theoris, Athena (previous name Penelope Loannidis) and one of the creators of Version 0.4.5, Qi-an Cheng (who later died in 2017 due to an asthmatic infection) utilized the body of a teenage boy of 18, Juan Ramirez, to create a being that was capable of showcasing ape level intelligence by blocking integral pathways and even utilizing some makeshift weapons, but still showed behaviors of domestications and no-empathy, and was equipped with a cannon that utilized The Tusks. Hence, it was here that The Tusk creatures that was dreaded by the Theoris HQs once, were now being breaded for ammunition. 
 The current Version, Version 1.0.1, X-34 Di-Homo Organism, was first created in 2025, using a teenage unworthy boy of 17, then thought to be Laios (later revealed to be actually a boy of the name Anthony, who had a similar build to Laios and hence swapped places with him after a deep friendship grew between the two during imprisonment, as they were later found to be somewhat immune to the brainwashing that had imprisoned all the other prisoners, though the methods of brainwashing were later revised in 2026, which semi-successfully brainwashed prisoners like Laios and Cassandra, though they still showed signs of resistance), and while the development was tedious, with at point the boy's Cerebral cortex being considered cutting out entirely, it eventually landed the exact current version of the hunter, with improved cannon abilities, and increased hearing range. This was also the first one to have full artificial bone extensions, increasing to an already costly development. 
 
-Still, Version 0.4.5 and 1.0.0 are in more heavy use, since creation of Version 1.0.1 is still costly. Only four has been created since 2025, the latest one, the one in the game, Terrence Dunward, an abandoned child of British-Indonesian mixed race found in a refugee ship attacked by Theoris forces, was created in 2029. 
+Still, Version 0.4.5 and 1.0.0 are in more heavy use, since creation of Version 1.0.1 is still costly. Only four has been created since 2025, the latest one, the one in the game, Terrence Dunward, an abandoned child of British-Indonesian mixed race found in a refugee ship attacked by Theoris forces, was created in 2031. 
 
 He was gifted to forces lead by the spy (real name unknown; though she utilize the pseudonym of Elenya, the code word that the HQ people utilized to keep their brainwashed prisoners in line) just 13 days into his duty, after Athena's out-of-nowhere rebellion in the Ren-Paku Island HQ after finding a new version of the Helios cells and the subsequent release of untested Helios Cells after a lab accident, just three days after Athena's announcement of her departing from Theoris, which was still unknown to the rest of the HQ at that point, due to Athena having only told them that, "she will have an important announced in five days". 
 ##### Biological Specifications 
@@ -173,4 +173,123 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 * **Toxic Waste Disposal:** The hunter pukes out its toxic wastes, for while its digestion is similar, its toxic produce always comes out in the form of acid that it is known to puke out every 50th day from its ingestion. Some versions of 1.0.1 and 0.4.5, are known to even utilize it as a makeshift weapon. However, most avoid it, for every time a disposal is made, the hunter can feel weak for a while. Leaving it open to its enemies. 
 * **Thought Processes:** Little is known about what goes in a Hunter's mind, but they are known to have improve skills when it comes to combat, and they also possess a sense of direction, a long memory, and even capable of certain pattern recognition.    
 * **Skeleton:** The Hunter's skeleton comprises of extra artificial bones added to the overall structure in order to increase its vitality, speed, and density. These artificial bones are ten times more denser than the human subject's normal bones. Even some normal bones near crucial organs like heart have been coated over with dilatant fluid to increase damage input. These extensions are most noticeable around its feet, where they can be seen popping out of the back of its feet.  
+###The Thing 
+**Name:** The Thing
+
+**Biological Name:** E-9 Petra Panthera 8,1— Gastropods 
+
+**Gender:** Female
+
+**Age:** 12 Years 5 Months
+
+**Height:** 9ft 1 inches (276.86 centimeters)
+ 
+**Weight:** 2,081 kilograms (4587 lbs)
+
+**Creature Type:** Mystical Beast/Carnivorous Hunter
+
+**Enemy Type:** Boss (Repeating Encounter)
+
+**Voice Type:** Theoris gave this creature's voice a unique name: Pifera. From what I have in mind, think of this voice as somewhat similar to the raptor voice from Jurassic Park (1994) mixed with the Godzilla voice (This may need some work and discussion with the sound designer; the final voice may differ from these suggestions). Currently, in the discussions in lore and other stuff, I will use the fictional name for its voice Pifera, just to keep things a little open and not having to repeat the fact that I still don't 
+Stats (as stated in excel sheet) -
+
+**HP:**  278
+
+**Stun:** None 
+
+**Speed:** 15 km/h (normal pace), 22 km/h (run), 28km/h (charge attacks)
+
+**Dmg (Normal):** 15
+
+**Status (After Effects):** None
+
+**Weakness:** Fire (+50% damage)
+
+**Resistance:** Common Weapons (-50% damage) 
+
+####Descriptions 
+   
+**Brief Description (as on the miro board):** A four legged creature that has a large jaw, mouth, and sharp canine teeth. Has a black reptilian skin and is the exact same size of an elephant, though unlike an elephant, it has sharp claws, and can run swiftly around the place.
+
+#####Appearance 
+
+**Size:**
+* It is the third biggest creature in the game, after Plant Mother and Amalgamation, with the towering height of 9 ft. Based on its age you can see the reference of its stature.
+      
+* It is also heavy in theory, but by looks of it, it looks like any well maintained, buff, lion type animal. 
+
+**Skin:**  
+* As said in the brief description, it has a black reptilian skin. Here is a reference image.
+  
+**Face:**
+* The face of the The Thing is somewhat similar to that of a lion, but it has features resembling that of a toad as well. 
+* It has a sharp canine teeth, resembling that of a crocodile. 
+* I have no idea how its nose may look like, you are free to experiment there, and I will add said detail later for a bestiary entry. Just know that its breathing is similar to that of a lion or panther.  
+* It has a large, sturdy jaw, that supports its canine teeth. 
+* This kind of goes for the entire body, but it has snail like hairs that cover his entire body (like the Princess Mononoke, Death Stranding, and Resident Evil 5 reference given at the very beginning of this bestiary entry).
+* It does not possess a tail, but has antennas at top of his head, that are somewhat resembling that of a snail, but a less slimy one, and a much more, thicker skin antenna. In fact, the skin around his antennas are the thickest, considering its brains (yes brains with an 's', though it is only lore stuff, nothing important on the design front) are stored in them. 
+* Its tongue resembles that of a komodo dragon in shape, but a chameleon in color. 
+    
+
+**Torso:**
+* The Torso of the Thing is similar to that of any other lion-like animal. Though there are some catches:
+* First, the aforementioned slug like hair over its body, and second…
+* It kind of doesn't cover his leg and the bottom side of his torso (from bottom I don't mean the side where his tail would be, but you know, the bottom of the torso that every four legged creature has). 
+
+**Behind:**
+* It is shaped like a lion/panther, and is covered in the slug like hair. 
+* There is supposed to be an ass and a reproductive organ behind those slugs, but…WE DON'T NEED TO FUCKIN DRAW OR MODEL THAT. PLEASE, I KNOW I BIRTHED THIS MONSTROSITY, BUT THAT IS AN IMAGE I DO NOT FUCKIN NEED TO SEE.
+
+**Legs:**
+* The thing can run very, very fast, and so, its knees of its back-two legs are bent backwards like an ostrich unlike the forward bending of humans.
+* These backward two legs possess claws that are more bent towards ground, to help it provide SPEEED.
+* The knees or arms, of its forward two legs are bent forward, and its claws are more attack-type, sharp. They pop out of its body like Wolverine (the animal), and are as sharp as shiny as Wolverine (the superhero).
+ 
+
+####Enemy Behavior 
+* The Thing is a frequent boss, appearing for a boss fight, three times in a story. 
+* The Thing is also capable of showing some intelligence, but not to the level of The Hunter. In each of its boss fights, it would have learned something that was a weakness in its previous boss fight.
+* For relative example (Baha we can expand on this later, just giving an example) let's say in its first encounter, it attacked mindlessly with its claws, leaving an opening everytime for a shot. In the next, it may try to block the shots with its claws every time Cassandra takes a shot, so she would have to find some environmental or other way to stun it first and then shoot it. Similarly, if let's say in the second encounter, it was easy to burn with the pyrokenisis power, then in the last encounter, every time Cassandra will attempt to burn it, the thing will lunge on her to try stopping her from attacking it. So, Cassandra will have to find a way to get distance between it and herself, to actually burn the motherfucker a little. These are just examples, things could be made depending on the location and nature of the boss fight. It is not dynamic like Mr. Freeze in Batman Arkham City, but more like, it has a set of weakness in the first encounter or open area for attacks, that would a little harder to get, because it would have learned from the previous pre-defined set of weaknesses. 
+* The thing has a nature of circling its enemies or driving it to a corner for a better attack with its claws.
+* Unlike the hunter, the thing has no obligation on trying its best to keep Cassandra alive, so at points it would attempt to chomp at her with its teeth and kill. This attempt at biting her could be its OHK. 
+* The thing is the FASTEST monster in the entire game, so outrunning it is not an option.
+* Whenever it attempts a jump or lunge, it always wiggles its behind and prepare a stance, this is due to creating a focus for its jump and lunge, like many other animals do. 
+
+####Lore and Stuff 
+#####History Of The Creature (As known to Theoris and other shadow-organizations/society)
+
+The signs of The Thing's presence predates the creation of Theoris itself. In certain parts of northern caves in South America, Africa, and Europe, pieces of stone age artworks can be found that show older cave men fighting these things off to keep their habitat intact. Some of these artworks, possibly done by a cave man with key interest in observing these creatures, even noted their feeding and pack making habits. Since 1789, in the first expansion project lead under Theoris's new fascist regime, all the surviving caves with archeological significance, have been under the rule of Theoris, and these places are often used during times of distress for the organization (like Theoris's brief hiding after WWII and re-emergence before the end of fifties, and into the cold war/Vietnam war era). 
+
+One of these cave near the colony of Shaukat, which is nearest to present day Baltimore, was destroyed during said era of hiding, when Theoris started to use the caves as a place to store weapons. An unintentional dynamite explosion lead to 34 dead (among which was one head of Theoris, Samanta Wallace), 12 maimed/paralyzed, and 5 gravely injured. After said explosion, "The Pact Of Protection" was passed under two days by Theoris heads, that allowed the protection of said caves, under the rule of historical significance. Since, then, in case Theoris wanted to ever have extra storage for ammunition and other experimented weapons, they have been stored on colonized islands or in warehouses bought in non-colonized countries. (The later has sometime lead to authorities unaware of Theoris's existence, raiding the warehouses for illegal weapon storage, but have always been successfully silenced, and any track of any sort of Information were removed of any official records/new channels). 
+
+While the thing was never deemed a symbol of Theoris (it is actually Doves since 1788, and before that, the flower of Lilies), it's historical significance are known as back as the beginning of Theoris itself. Though much of the creature's significance to organization founding has been sadly lost, thanks to the burning of Library of Yhavam, it is said that way before, during 12th century, during the foundation of Theoris, the things used to be domesticated. While no records of their domestication exist after 1456 (during the attack of Terra-bella, when at that time, the HQ of Terra-bella was attacked by radical witch hunting groups of France, killing every member (including children) in that town and the attack of Ghone-isle, lead by radical witch hunting groups of Switzerland killing half while imprisoning and later execution the other half, and only one, 12 year old Yuri Marquez is said to have been left alive after she was jumped in a pond nearby, and held her breath underneath for a whopping 20 minutes), before that, in some surviving records, the thing's domestication into Theoris life was considered as significant as that of a dog or a cow. Food and financial records of the amount of plants and meat eaten by said creatures has been found and since been preserved. The only surviving detailed artwork from openly lesbian artist Mary Warren (who 99 percent works were burned in 1932, under the orders of obscenity) showcases two women riding on the back of the beast. What seems to be lost in this artwork of The Thing to then burning authority and the current Theoris authority, is the fact it is still a work of romanticism. As while the artwork titled, "Ein Ritt auf dem Biest" (translation: A ride on the beast) seems to be utilize by modern Theoris authorities as a symbol of women of Theoris successfully taming the beast that they now struggle to keep, closer notices has shown, the two women staring at each other with a smile, and the one sitting in back seems to have her hands landed on the front one's thighs.
+
+After another annus horribilis of 1755 (which saw the organization attacked by forces lead by Vatican in four different places), the things were deemed extinct (as they were still noticed undomesticated to roam around Theoris lead cities before that), but it was in 1945, after the bombing of Hiroshima and Nagasaki, that a cave of three Things (two males and one female) were discovered near Nagasaki. Earlier, the US  institutions wanted to capture the beasts, but after some re-negotiations from a then financially debt Theoris, the beasts were secretly granted to Theoris by German organization, against the protests of Japanese empire (which actually created a rift between once WWII allies). 
+Since, then, until 1972, The Things were bred for reproduction of the species and experimentations. A natural sanctuary for Things and other exotic Theoris creatures like Ghorro, Incantes, and Dodo, were opened in the colony of West Rumma-rone in 1985 by Suzi Marquee (nee Eizenberg) (executed publicly in 2004, under accusations of traitorous activities like funding protests and writing rebellious work under the pen name of Persephone), where they are studied and protected under more natural environment. The natural sanctuary is the only place under Theoris organization where the creatures are kept for study and quiet living, however, since 2025, there has been some tension, as higher ups of Theoris wish to convert the place into another breeding ground to feed their Hunter project.
+
+In other areas, the things were kept as weapons of testing, and attempts at domestications were made, but failed. Though certain execution are said to have been carried out by throwing the executed in a pit full of Things, said execution method hasn't been noticed since John Wolfestein (who was executed for obscene art) in 2011.  
+
+During the infection of Tusks circa 2005-2007, it was rumored that some HQs tried using Things as a counter-measure for the invading creatures, but it backfired, as instead of hunting down the tusks, the creatures started lunging on nearby humans. 
+In 1995, The Thing was used first time in hunter project as a food for 0.3.7, but it wasn't considered a food of choice until the creation of 1.0.0 and 1.0.1 respectively, who showed a major improved performance for months after consuming a thing during one of its experimentation. Since, 2025, as new iteration on the hunter project began, another phase of "Thing breeding project" was also kickstarted to increase their amount as fodder. 
+In 2032, the HQ that was lead by Athena had four Things. After the outbreak of Helios cell, three Things were killed by the monsters that roamed around, while only one survived.           
+
+#####Biological Implications –
+* **Breathing:** Carried out by the nose itself, they intake breaths like that of a horse, and has a full blown respiratory system, including lungs. 
+
+* **Feeding:** Even though they posses canine teeth, they are omnivores, and are known to eat both flesh-bound creatures and plants in its natural habitats. How it digest plant based vegetarian substance, is by digging pits on the ground, which they cover with animal skill to avoid getting sand in their mouth and slicing the plant based substances into small pieces, and eating those smaller pieces in one go. 
+
+* **Hydration:** The Thing drinks water, but surprisingly, as noticed by Theoris zoologist over the years, they are capable of making juices. What they will do, is they will dig a pit on the ground but not cover it with animal skin like they do with their plant substance, carry some water in their mouth and spill it, and then mix it with some other berries (that they carefully carry in their mouth, letting not their canine teeth squeeze it) and then drop it and crush it with their leg repeatedly. They then, alongside their children, are known to slurp it up with their tongue.
+
+* **Digestion:** They have a really well processed digestion system, they have two stomachs – one for digesting heavier stuff like flesh and vegetables/plants and one for processing liquid stuff. Just like a camel, they can store water/nutrients in one of their pouches (in fact, the design of hunter's water/nutrient pouch was inspired by animals like The Thing and camel) for almost 50 days. While hydration and eating is noticed to be a regular part of their daily activities, they can stay hungry for upto 44-50 days, though it is advisable not to keep them hungry for more than twenty days, for feral and violent activities have been noticed in the creature in that time of hunger.
+
+* **Reproduction:** Though the one in the game is female, there are also male Things. They reproduce the good ol way, and the female thing's reproductive organ alongside its toxic waste disposal organ, is located beneath slug like hairs on her behind. (WHICH WE DO NOT NEED TO SEE) 
+
+* **Toxic Waste Disposal:** Their rectum is similar to that of a horse, and they poop in similar way. (NO NEED TO DRAW FUCKING EITHER OF THEM)
+
+* **Thought Processes:** They are known to mental and psychotic breakdowns, like the one in the game, where they become total feral and violent when kept too long in isolation. When in their regular diets, they are still defensive against creatures like humans, but are known to be tamable. The Thing are creatures that are known to form societies by forming a pack, and even, surprisingly, noticed to have their own form of non-violent elections, where the herd gather in a circle, and have noticed to have conversations in their own languages, at the end of which (with seemingly concluded votes) the elected one (the leader) steps in the middle, and is inaugurated with unanimous howl-like noises from the pack. They also form families, which are noticed to stick together even after the maturation of the offsprings, though the reverse is also noticed to be true, as some are known to abandon families even before the births of offsprings.      
+
+
+
+
+
          
