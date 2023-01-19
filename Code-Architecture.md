@@ -37,9 +37,8 @@ Tank controls
 * Bestiary definitions can live in the monster and weapon SOs. 
 * Possibly use Ink or a similar function to manage large volumes of text data. 
 
-# Level Constructor Script
-## Two options
-### Upfront Editor Tool
-		
-
-### Generate from simple
+# Level structure
+* Level design is abstract
+* Each level will need to be custom build
+* Instead of a level creating script, we will need something to handle transitioning from one area to another. 
+* When moving from room to room, 1 scene is preferable but repositioning the game's origin will be required to avoid float point issues. 
