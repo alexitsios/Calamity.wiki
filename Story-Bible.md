@@ -26,12 +26,12 @@ At this point, Cassandra is going almost crazy hearing its scream, and then we s
 ## Locations 
 ### Unlocked from previous episode in Main Working Area
 * Switch Room: A extremely small room which is covered in paper on the ground, and has a switch for project.
-* Projector Room: Same size as the switch room, extremely cubicle length small. Contains the projector where the slide show/film of The Thing is shown. The Thing appears here and slams Cassandra downwards, breaking the floor, and landing her in the Underground Sewer.
+* Projector Room: Same size as the switch room, extremely cubicle length small. Contains the projector where the slide show/film of The Hunter is shown. The Hunter appears here and slams Cassandra downwards, breaking the floor, and landing her in the Underground Sewer.
 
 ### Underground Sewer	
 Corridor: For this episode there won't be much here, except for a U-shaped corridor with repeated wall textures. This corridor is divided into two parts:
-* Corridor SIDE A (first half of the U shape): This is where Cassandra starts in low health, after the thing throws her down from the projector health. Here, while there is later a path revealed to a different corridor, for now, nothing much but to run quickly towards the gate.
-* Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the thing in a cutscene. 
+* Corridor SIDE A (first half of the U shape): This is where Cassandra starts in low health, after the hunter throws her down from the projector health. Here, while there is later a path revealed to a different corridor, for now, nothing much but to run quickly towards the gate.
+* Gate: Not a room, but just a simple gate dividing SIDE A from SIDE B. It is supposed to be open with a button on side B, but that button is damaged by the hunter in a cutscene. 
 * Corridor SIDE B (second half of the U shape): This is where Cassandra meets Eleneya, or, the spy. After a little bit of a conversation, Cassandra leaves from this side towards the end. There is a pathway that is blocked by tusk goo and can only be accessed in the later episodes. The end of this side leads to a stair, which when climbing will reveal a horizontal trap door atop her, which when interacted with would open the pathway to the Cemetery Small from Episode 1 (this will be our first showcase of the interconnectivity to the player). The trap door itself would be revealed as one of the graves. 
 ### Parking Area
 * Parking Area (Main): A large room, that is we are able to access from the reception area thanks to the matchstick provided by Laios in the cemetery. The area is technically large square with few rooms are its corner, but it is kind of divided into two by a large prison bus.
@@ -174,6 +174,11 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 * **Thought Processes:** Little is known about what goes in a Hunter's mind, but they are known to have improve skills when it comes to combat, and they also possess a sense of direction, a long memory, and even capable of certain pattern recognition.    
 * **Skeleton:** The Hunter's skeleton comprises of extra artificial bones added to the overall structure in order to increase its vitality, speed, and density. These artificial bones are ten times more denser than the human subject's normal bones. Even some normal bones near crucial organs like heart have been coated over with dilatant fluid to increase damage input. These extensions are most noticeable around its feet, where they can be seen popping out of the back of its feet.  
 ### The Thing 
+![image](https://user-images.githubusercontent.com/92845232/213340892-f79d824b-bdb0-44eb-904f-59e0d2e86fd1.png)
+![image](https://user-images.githubusercontent.com/92845232/213340918-762fbb97-8d45-42d0-b851-2c413e0b4566.png)
+![image](https://user-images.githubusercontent.com/92845232/213340941-c275e217-05ce-4206-b5cb-2d32722645fd.png)
+![image](https://user-images.githubusercontent.com/92845232/213340988-0e525d82-e79b-46ec-a49e-78f992c1b373.png)
+
 **Name:** The Thing
 
 **Biological Name:** E-9 Petra Panthera 8,1— Gastropods 
@@ -217,11 +222,15 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 **Size:**
 * It is the third biggest creature in the game, after Plant Mother and Amalgamation, with the towering height of 9 ft. Based on its age you can see the reference of its stature.
       
+![image](https://user-images.githubusercontent.com/92845232/213341064-e308447d-9f2d-4f10-a87b-b28c522edb57.png)
+
 * It is also heavy in theory, but by looks of it, it looks like any well maintained, buff, lion type animal. 
 
 **Skin:**  
 * As said in the brief description, it has a black reptilian skin. Here is a reference image.
   
+![image](https://user-images.githubusercontent.com/92845232/213341104-7654be9e-413a-44c2-8aa6-078152626026.png)
+
 **Face:**
 * The face of the The Thing is somewhat similar to that of a lion, but it has features resembling that of a toad as well. 
 * It has a sharp canine teeth, resembling that of a crocodile. 
@@ -231,6 +240,8 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 * It does not possess a tail, but has antennas at top of his head, that are somewhat resembling that of a snail, but a less slimy one, and a much more, thicker skin antenna. In fact, the skin around his antennas are the thickest, considering its brains (yes brains with an 's', though it is only lore stuff, nothing important on the design front) are stored in them. 
 * Its tongue resembles that of a komodo dragon in shape, but a chameleon in color. 
     
+![image](https://user-images.githubusercontent.com/92845232/213341135-28bece19-4d26-4104-8f3d-3c9ebcf31365.png)
+![image](https://user-images.githubusercontent.com/92845232/213341181-aaa2fbb2-c9f1-4234-8d18-0fe0bd5e6c4a.png)
 
 **Torso:**
 * The Torso of the Thing is similar to that of any other lion-like animal. Though there are some catches:
@@ -244,8 +255,12 @@ He was gifted to forces lead by the spy (real name unknown; though she utilize t
 **Legs:**
 * The thing can run very, very fast, and so, its knees of its back-two legs are bent backwards like an ostrich unlike the forward bending of humans.
 * These backward two legs possess claws that are more bent towards ground, to help it provide SPEEED.
+![image](https://user-images.githubusercontent.com/92845232/213341277-2ba3b840-02ef-4a75-8ef7-8daf8d77d092.png)
+
 * The knees or arms, of its forward two legs are bent forward, and its claws are more attack-type, sharp. They pop out of its body like Wolverine (the animal), and are as sharp as shiny as Wolverine (the superhero).
  
+![image](https://user-images.githubusercontent.com/92845232/213341354-69954f62-1bda-4a92-8786-53779060e463.png)
+![image](https://user-images.githubusercontent.com/92845232/213341410-5a4a882e-cad4-425d-914f-c77866c580fe.png)
 
 #### Enemy Behavior 
 * The Thing is a frequent boss, appearing for a boss fight, three times in a story. 
