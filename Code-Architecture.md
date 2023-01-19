@@ -42,3 +42,4 @@ Tank controls
 * Each level will need to be custom build
 * Instead of a level creating script, we will need something to handle transitioning from one area to another. 
 * When moving from room to room, 1 scene is preferable but repositioning the game's origin will be required to avoid float point issues. 
+* Consideration for a polygon editor package within unity depending on design preferences
