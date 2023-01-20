@@ -25,7 +25,7 @@
 * Holding "X" ("R1") will change Cass's position to attack.
 * Pressing "C" ("X") will swing the combat knife. 
 * Holding "C" ("X") will swing the combat knife continuously.
-* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel or a beat) it will reduce it to 2.5 sec (numbers are given just for the example))
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
 
  
 ## Basic Pistol
@@ -40,6 +40,11 @@
 ### Damage
 * Basic Damage 34
 * Weak Spot 100
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the pistol. 
+* Holding "C" ("X") will keep firing the pistol continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ## Shotgun
 **Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
