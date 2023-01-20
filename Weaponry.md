@@ -1,12 +1,12 @@
 # General notes regarding the weapons and combat
 * Player can carry up to 3 items at once
 * Items can be selected by a work stash inventory (which can be found near the saving points)
-* Knife can't use during combat, it automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
+* Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
 * Every enemy has weak points which lead to critical damage
 * Player has to equip weapons via inventory
 * Player has to load ammo via inventory
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
-* Each item (except the rocket launcher) has 2 different upgraded versions
+* Each item (except the rocket launcher and the combat knife) has 2 different upgrade option
 
 # Weapons
 ## Combat Knife
@@ -16,8 +16,10 @@
 
 **Basic Idea:** A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
 ### Ammunition
+* No ammo (can't use if it has to be repaired)
 * Can be used up to 2 times (then turns into a broken knife and has to repair)
 ### Damage
+* Basic Damage 20
 * Can use automatically only in the dying status (When the player's health reaches 0) and kills the attacking enemy immediately (if it’s a boss stun)
  
 ## Basic Pistol
