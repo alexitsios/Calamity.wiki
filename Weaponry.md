@@ -21,6 +21,12 @@
 ### Damage
 * Basic Damage 20
 * Can use automatically only in the dying status (When the player's health reaches 0) and kills the attacking enemy immediately (if it’s a boss stun)
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will swing the combat knife. 
+* Holding "C" ("X") will swing the combat knife continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel or a beat) it will reduce it to 2.5 sec (numbers are given just for the example))
+
  
 ## Basic Pistol
 **Fictional Name:** T-9 Aprodhite P-026
