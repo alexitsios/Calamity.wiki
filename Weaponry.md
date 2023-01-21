@@ -7,15 +7,15 @@
 * Player has to load ammo via inventory
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
 * Each item (except the rocket launcher and the combat knife) has 2 different upgrade option
-
-* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through)
+* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
 * While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
+* While Cass is in an attack state pressing the "Z" button (O for the controller) reloads the equipped gun
 
 # Weapons
 ## Combat Knife
 **Fictional Name:** D. Marquez Combat Knife Jet-9
 
-**Real life counter part (for artist reference):**  GERBER MARK II FIXED BLADE KNIFE
+**Real-life counterpart (for artist reference):**  GERBER MARK II FIXED BLADE KNIFE
 
 **Basic Idea:** A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
 ### Ammunition
@@ -52,11 +52,11 @@
 ## Shotgun
 **Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
 
-**Real life counter part(for artist reference):** mossberg 590 shotgun 12 gauge (see the image below)
+**Real life counterpart(for artist reference):** Mossberg 590 shotgun 12 gauge (see the image below)
 
-**Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shot, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
+**Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shots, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
 ### Ammunition
-(**Pseudo's note to Baha:** You might need to check certain ammunation types and loadings, because we are going with a 12 gauge shotgun instead of a double-barrel shotgun. I don't know if you have written the ammunation type in what type of shotgun in mind. In case you thought similarly of a pump action shotgun, feel free to ignore this note.)
+(**Pseudo's note to Baha:** You might need to check certain ammunition types and loadings because we are going with a 12 gauge shotgun instead of a double-barrel shotgun. I don't know if you have written the ammunition type in what type of shotgun in mind. In case you thought similarly of a pump action shotgun, feel free to ignore this note.)
 
 * 8/24 (consume 2)
 * Ammo Pack 8 *Can’t stack
@@ -70,7 +70,7 @@
 ## Submachine Gun
 **Fictional Name:** Dame Tusad MT sub-90
 
-**Real life counterpart (for artist reference):** MP40 submachine gun
+**Real-life counterpart (for artist reference):** MP40 submachine gun
 
 **Basic Idea:** A submachine gun, often shortened to SMG, is a type of firearm that typically fires smaller caliber rounds at a high rate of fire. They are designed for close-range engagements, with a compact size and a high magazine capacity.
 ### Ammunition
@@ -87,7 +87,7 @@
 ## Flamethrower
 **Fictional Name:** U Sam 1591
 
-**Real life counter part (for artist reference):** M2-2 flamethrower
+**Real life counterpart (for artist reference):** M2-2 flamethrower
 
 **Basic Idea:** A flamethrower is a type of weapon that projects a stream of fire at a target. It typically consists of a pressurized tank that holds a flammable liquid, such as gasoline or napalm, and a nozzle that sprays the liquid out in the form of a flame. The flame can be ignited by an electric spark or a pilot light.
 ### Ammunition
@@ -119,12 +119,12 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 ## Medical Knife
 **Fictional Name:** Hepton Medical Knife (version 1.2.1)
 
-**Real life counterpart (artist reference):** Liston Knife (1830) 
+**Real-life counterpart (artist reference):** Liston Knife (1830) 
  
 ![image](https://user-images.githubusercontent.com/92845232/213106561-dec3a315-77b9-4a8d-9720-ab3faa0eeae1.png)
 
 **Cosmetic Suggestions:**
-* The handle of the knife is made out of bronze, instead of the plastic handle that the real life counterpart has. 
+* The handle of the knife is made out of bronze, instead of the plastic handle that the real-life counterpart has. 
 * The name "HEPTON - 1.2.1" would be engraved in small letters.
 * At the edge of the handle, is written in small letters "MFG. Ura-esta (District Yunkau-un), 2011"  
 
