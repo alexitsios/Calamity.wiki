@@ -1,1 +1,1 @@
-![Controls](https://user-images.githubusercontent.com/69505363/213755514-7bb2f3d1-c181-4c12-a615-d64ffa3f6607.png)
+![Controls](https://user-images.githubusercontent.com/69505363/213844451-c408f11d-fa52-4a6f-9c23-4f27e1c827f6.png)
