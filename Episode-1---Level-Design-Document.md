@@ -125,6 +125,31 @@ I kind of like the idea, since it only adds to the layer of details to this plac
 
 # Level Design
 
+## List of environmental assets and props
+List is subject to change
+
+Generic
+* Table
+* Chair 
+* Desk?
+* Key
+* Letter
+* Book?
+* Shelves?
+
+Incinerator
+* burnt corpse
+* wall light/lamp/lantern
+* lockers
+
+Cemetery
+* tombstone/wooden cross
+* dirt mound? (graves)
+
+Warehouse
+* computer? (reception desk)
+* small fridge (hidden key location)
+
 ## List of locations
 
 ## Points of interest
