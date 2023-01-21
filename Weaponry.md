@@ -8,8 +8,8 @@
 * Player can combine ammo with particular items (will be defined detailed version in the items section)
 * Each item (except the rocket launcher and the combat knife) has 2 different upgrade option
 
-* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just )
-* While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped 
+* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through)
+* While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
 
 # Weapons
 ## Combat Knife
