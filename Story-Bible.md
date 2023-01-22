@@ -65,6 +65,9 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
 ![image](https://user-images.githubusercontent.com/92845232/212609952-1e91c64a-20eb-4cd1-8f25-c8c766afc882.png)
 ![image](https://user-images.githubusercontent.com/92845232/212609989-f33d1fdb-814f-4bd1-981e-32f487fa541a.png)
 ![image](https://user-images.githubusercontent.com/92845232/212611921-9b8e3153-70d8-4ee1-af09-1853af2c007e.png)
+![image0](https://user-images.githubusercontent.com/122755939/213914873-45067142-0008-419b-85f6-1776ea4520af.png)
+![image1](https://user-images.githubusercontent.com/122755939/213914879-ba359596-cdb6-4994-a760-2f131bee8278.png)
+![image3](https://user-images.githubusercontent.com/122755939/213914881-36523742-6680-43c7-ae58-cbb0977d30ac.png)
 
  
 * **Name:** The Hunter (aka, Version 1.0.1)
