@@ -10,13 +10,13 @@ _Current version: V1 Draft_
 
 ### Opening Area 
 
-#### Incinertor 
+#### Incinerator 
 * This refers to the entire incinerator area of the opening area in general. Which comprises of Incinerator square, and Incinerator corridor. 
 * They, alongside Cemetery, serve as the opening area of the game, as this the part where Cassandra, in keeping with the story, is defenseless and confused, for a while before getting her first costume and weapon. 
 * The point of this area would mostly at first be to create a tense atmosphere as it opening, with corridors beyond at the turn of which the player doesn't know what may lie. 
 * The lighting here is much more darker, and the vision, very, very, less. 
 * The floor made of grids, make noises everytime the player character walks, keep them on toe to make sure not to alert the monster (currently name "THE THING") that was in the square where she woke up.
-* Here are some environmental refrences.
+* Here are some environmental references.
 ![image](https://user-images.githubusercontent.com/92845232/213393444-23cd5c72-e7ff-4346-aaa9-6b8b99599a14.png)
  
 ![image](https://user-images.githubusercontent.com/92845232/213393493-758c14d5-2c51-460e-b87d-07109b40d76c.png)
@@ -85,27 +85,6 @@ I kind of like the idea, since it only adds to the layer of details to this plac
 ![image](https://user-images.githubusercontent.com/92845232/213394124-a4e86afd-0ba1-499a-85cb-53f31433a226.png)
 
 
- 
-
-
-
-
-
-
-
-	
-	
-
-
-
-
-
-
-
-
-
-
-
 ## Pitch
 
 ## Setting
@@ -156,15 +135,21 @@ Warehouse
 
 ## Map layout
 
-Add a top-down image showing the layout of the map
+Add a top-down image showing the layout of the map when finalized
 
 ## Exploration
 
 How is exploration encouraged?
 
-## List of rooms
+## List of props 
 
 ### Opening area
+
+|Asset Name|Used In|Description|File Name|
+|----------|-------|-----------|---------|
+|Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|
+
+
 
 * Incinerator Square(known in the rough outline as just Incinerator): Just one rusty hexagonal shaped room with a grid floor. There is nothing much, except for burnt dead bodies of the same models laying all around. Cassandra wakes up here.
 
