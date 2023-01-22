@@ -56,8 +56,6 @@
 
 **Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shots, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
 ### Ammunition
-(**Pseudo's note to Baha:** You might need to check certain ammunition types and loadings because we are going with a 12 gauge shotgun instead of a double-barrel shotgun. I don't know if you have written the ammunition type in what type of shotgun in mind. In case you thought similarly of a pump action shotgun, feel free to ignore this note.)
-
 * 8/24 (consume 2)
 * Ammo Pack 8 *Can’t stack
 ### Damage
@@ -66,6 +64,11 @@
 ### Weakness
 * Closer range compared to the other guns.
 * Slower reload time compared to the other guns.
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the shotgun. 
+* Holding "C" ("X") will keep firing the shotgun continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ## Submachine Gun
 **Fictional Name:** Dame Tusad MT sub-90
@@ -83,6 +86,10 @@
 * Closer range compared to the basic pistol.
 ### Strengths
 * Fast reload time compared to the other guns.
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the submachine gun. 
+* Holding "C" ("X") will keep firing the submachine gun continuously.
  
 ## Flamethrower
 **Fictional Name:** U Sam 1591
@@ -100,7 +107,12 @@
 * 2-second delay after pressing the fire button
 ### Strengths
 * Group Damage
-* Fire status (deals damage -2/10second)
+* Burning status (deals damage -2/10second)
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Holding "C" ("X") will keep firing the flamethrower continuously.
+* Flamethrower has an open bolt delay.
+* Flamethrower creates a burning status. 
  
 ## Rocket Launcher
 A rocket launcher is a type of weapon that fires a rocket-propelled projectile, typically in the form of a missile or grenade. It consists of a launcher tube, a trigger mechanism, and a sighting system. The projectile is inserted into the launcher and fired using a trigger, which initiates the rocket propulsion.
