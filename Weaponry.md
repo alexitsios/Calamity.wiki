@@ -124,7 +124,10 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 * Area Damage
 ### Weakness
 * Slowest reload time
- 
+### Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the rocket.
+* Rocket launcher has area damage.
 
 # Cosmetic
 
