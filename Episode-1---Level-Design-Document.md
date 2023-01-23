@@ -84,6 +84,85 @@ I kind of like the idea, since it only adds to the layer of details to this plac
 ![image](https://user-images.githubusercontent.com/92845232/213394094-ce9fdc3d-5904-4937-bb74-8dddb4584cb8.png)
 ![image](https://user-images.githubusercontent.com/92845232/213394124-a4e86afd-0ba1-499a-85cb-53f31433a226.png)
 
+#### Cemetery Area (small)
+* The cemetery area is a larger than the incinerator area, but still relatively smaller compared to other areas in the game. 
+* It has somewhat of a two level system: the first level being above the stairs, where all the graves and such lay, and the second being down the stairs, which leads to the magical door. 
+ 
+ 
+![image](https://user-images.githubusercontent.com/92845232/213982188-74087480-3a3c-47c2-86a3-f57b137df5e0.png)
+	
+![image](https://user-images.githubusercontent.com/92845232/213981353-ac854279-d70c-405e-b793-12a8e85705f3.png)
+![image](https://user-images.githubusercontent.com/92845232/213981430-1d776a28-e2d7-4cf5-8262-aaed544fefb8.png)
+
+
+* In above area, we have the dead body of a nurse, from which Cassandra would get her first proper costume, and get out of her towel self. 
+* Another part of the opening area are the graves. They have a tombstone over them that all have the same marking. 
+ 
+![image](https://user-images.githubusercontent.com/92845232/213981561-43d014dd-f699-4e05-a0db-45924da5fce0.png)
+
+
+* **IMPORTANT:** The layout of graves made need a change, because a boss fight in a later episode is to take place here, so a much more open spaces between them would be required.
+* The ground of the area are fully cemented, and have a gray texture quality to them.
+* The lighting in the place somewhat comes naturally from above. It is later explained in a later episode, that the ceiling of the cemetery (small) is a grid that is connected to the lighthouse. 
+* Currently, the light that falls is grey and darkish. The reason being of the clouds that cover the sky. So, think of how the grayish light falls on the ground when it is raining.
+![image](https://user-images.githubusercontent.com/92845232/213981989-014db6d1-f55b-4625-abec-8b59ce2484de.png)
+ 
+* Down the stairs, near the magical door, is where Cassandra will meet her first combat enemy, and a gun. The place is lighted by a lousy, dangling, yellow light bulb. 
+##### Sub-section (Magical Door) - Open
+* The magical door might need a concept art made for it, but here is the deal with it. It has five figures made on it, each with a woman's carving, representing five pleasures of life, representing the five founding personalities of Theoris – Nature (pertaining to the mother who took agriculture, animal rearing, and plant herding as her passion), Art (pertaining to the mother whose passion was arts like literature, painting and Music), Curiosity (pertaining to the mother who contributed to all scientific and discovery fields), Birth (pertaining to mother who leaded the group, showed them joys of love and life), and Death (pertaining to mother who was religious, and chanted the prayers, and foretold for whenever troubles arrived). These five women have open palms, which is the engravings for the magical square to be inserted. Each square will have a particular symbol engraved on it representing its holder: like leaf for nature, harp for art, stars for curiosity, blood for birth, and knife for death (the symbols are subjective to change depending on artist feedback). The magic square for death is already filled (later explained as done by Athena), and the rest of the game is kind of finding the remaining four.
+
+**So, to simply it further, here the deal.** 
+* AT THE MIDDLE OF THE DOOR, is the death magical square. It too has a dividing line in it that gives it a symmetry, so when at the end of the game, the door opens, it will divide itself in two aswell.
+* The top left is Harp. 
+* The top right Curiosity.
+* The bottom left is Nature.
+* The bottom right is Birth.
+* A description for the door will read this:
+
+**NATURE BIRTHED US FROM SOIL, ART AND SCIENCE ASCENDED US AS BEINGS, AND IT IS ONLY IN DEATH THAT WE MAY FIND TRUE EQUILIBRIUM.**
+ (CONCEPT ART WILL BE REQUIRED)
+##### Sub-Section (Magical Door) - Closed (Continue with the rest of the area) 
+* The door that leads to the reception area, is a normal wooden door. Kind of a large one, with a golden handle. This door's texture may re-used for other doors.
+* In the cutscene, where Cassandra burns the thing, it will run back inside the incinerator. Another cutscene, following it, would force Cassandra to get out of the cemetery, so there is no way that Cassandra can follow it back to bully it. And later on, when the area is good to go, the beast won't be present there.
+* The assets we may require for cemetery area would be:
+   * Tombstones (white colored; with the above written words on it)
+   * Graves (White colored)
+   * Cemented texture for walls and ground
+   * Stairs
+   * Magical Door (CONCEPT REQUIRED)
+   * Normal Door (to lead to Warehouse area)
+   * Dead Body Of The Nurse
+   * A Yellow Lightbulb to dangle near the magical door
+
+* The combined opening Area, might look something like this:
+ 
+![image](https://user-images.githubusercontent.com/92845232/213982896-ea112c4f-b418-4df7-8ef0-62f0ed40fa35.png)
+
+      
+##### Also, here are some environmental references for it. 
+ 
+![image](https://user-images.githubusercontent.com/92845232/213982969-d4a25350-bf16-47e5-8db3-140387fb411c.png)
+![image](https://user-images.githubusercontent.com/92845232/213982994-60159173-8b30-462d-b294-e99497ba2577.png)
+![image](https://user-images.githubusercontent.com/92845232/213983018-0d2843d0-c2c6-44db-9e6b-63a926a67835.png)
+
+ 
+
+##### Environmental Reference (for staircase and lightbulb):
+ 
+![image](https://user-images.githubusercontent.com/92845232/213983059-e4f6eb3c-c024-499c-8d59-2116e9798ff3.png)
+![image](https://user-images.githubusercontent.com/92845232/213983099-25a27c62-641a-4805-a37a-d8c28c72b061.png)
+
+**Additional Note:** In case you are having problem imagining what kind of dangling light bulb I am talking about, I would recommend searching on YouTube, "The Truth About Mother – Psycho (1960)"
+
+  
+
+
+
+
+ 
+
+	 
+
 
 ## Pitch
 
