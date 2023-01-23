@@ -62,7 +62,7 @@ _Current version: V1 Draft_
 
 **Question) Why is there a secret door in the FUCKING incinerator?**
 
-Lore Answer: Before their death, the prisoners were given a chance for conversion of religion. Of course, to get the best conversion, the prisoners had to be in their diriest and most desparate state. They never entered through the main gate, because many soon-to-be burned prisoners would clammer around the gate, wishing to escape. Even with the secret door, the priests were always accompanied by guards. If The priest and other personnel will enter through this secret door to give the victims a last chance at conversion. If they accepted, they would be blessed to land in heaven and not hell, and with a knife, an X symbol would be marked on the forehead. The priest would then go back through these secret doors, and then the fire will begin. 
+Lore Answer: Before their death, the prisoners were given a chance for conversion of religion. Of course, to get the best conversion, the prisoners had to be in their diriest and most desparate state. The Priests never entered through the main gate, because many soon-to-be burned prisoners would clammer around the gate, wishing to escape. Even with the secret door, the priests were always accompanied by guards. If The priest and other personnel will enter through this secret door to give the victims a last chance at conversion. If they accepted, they would be blessed to land in heaven and not hell, and with a knife, an X symbol would be marked on the forehead. The priest would then go back through these secret doors, and then the fire will begin. 
 
 **Question) Why is the cemetery connected to Incinerator?**
 
