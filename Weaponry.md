@@ -1,6 +1,6 @@
 # General notes regarding the weapons and combat
 For any questions, you can ask me via DM or mention me on the server @baha
-* Player can carry up to 3 items at once
+* Player can carry up to 3 weapons at once (knife excluded)
 * Items can be selected by a work stash inventory (which can be found near the saving points)
 * Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
 * Every enemy has weak points which lead to critical damage
