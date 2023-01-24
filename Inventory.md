@@ -9,3 +9,5 @@ All my notes are stands for the definitions of "how it has to be" (all the thing
 * Inspect, combine, and equip are the options that we can use in the inventory panel
 * We may add an upgrade system into the inventory panel (if you ask me it would be better to have a new panel for the upgrade system, but if the UI artist thinks it will work in the same panel and we don't need a new one I'm good with it. Because it's not adding a new, depth layer to the gameplay)
 * We already have some item management system with the current setting but if we can add the Tetris mechanic into it (similar to re4) it would be better (also we can discuss this with the UI artist)
+# Current Objective
+# Status
