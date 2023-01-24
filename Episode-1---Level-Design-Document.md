@@ -109,18 +109,20 @@ I kind of like the idea, since it only adds to the layer of details to this plac
  
 * Down the stairs, near the magical door, is where Cassandra will meet her first combat enemy, and a gun. The place is lighted by a lousy, dangling, yellow light bulb. 
 ##### Sub-section (Magical Door) - Open
-* The magical door might need a concept art made for it, but here is the deal with it. It has five figures made on it, each with a woman's carving, representing five pleasures of life, representing the five founding personalities of Theoris – Nature (pertaining to the mother who took agriculture, animal rearing, and plant herding as her passion), Art (pertaining to the mother whose passion was arts like literature, painting and Music), Curiosity (pertaining to the mother who contributed to all scientific and discovery fields), Birth (pertaining to mother who leaded the group, showed them joys of love and life), and Death (pertaining to mother who was religious, and chanted the prayers, and foretold for whenever troubles arrived). These five women have open palms, which is the engravings for the magical square to be inserted. Each square will have a particular symbol engraved on it representing its holder: like leaf for nature, harp for art, stars for curiosity, blood for birth, and knife for death (the symbols are subjective to change depending on artist feedback). The magic square for death is already filled (later explained as done by Athena), and the rest of the game is kind of finding the remaining four.
+* The magical door might need a concept art made for it, but here is the deal with it. It has five figures engraved on it, each with a woman's carving, representing five pleasures of life, representing the five founding personalities of Theoris – Nature (pertaining to the mother who took agriculture, animal rearing, and plant herding as her passion; she is white and european), Art (pertaining to the mother whose passion was arts like literature, painting and Music; she is of Taiwanese race), Curiosity (pertaining to the mother who contributed to all scientific and discovery fields; she is white and european), Birth (pertaining to mother who leaded the group, showed them joys of love and life; she is black and european), and Death (pertaining to mother who was religious, and chanted the prayers, and foretold for whenever troubles arrived; she is white and european). These five women have open palms, which is the engravings for the magical square to be inserted. Each square will have a particular symbol engraved on it representing its holder: like leaf for nature, harp for art, stars for curiosity, blood for birth, and knife for death (the symbols are subjective to change depending on artist feedback). The magic square for death is already filled (later explained as done by Athena), and the rest of the game is kind of finding the remaining four.
+* The door is the size of a mansion entrance door, and is located down the stairs.
+![image](https://user-images.githubusercontent.com/92845232/214334500-4e1787da-8a7a-415f-a9d3-450f2d7ae5c7.png)
 
-**So, to simply it further, here the deal.** 
+**So, to simplify it further, here the deal.** 
 * AT THE MIDDLE OF THE DOOR, is the death magical square. It too has a dividing line in it that gives it a symmetry, so when at the end of the game, the door opens, it will divide itself in two aswell.
 * The top left is Harp. 
 * The top right Curiosity.
 * The bottom left is Nature.
 * The bottom right is Birth.
-* A description for the door will read this:
+* A description for the door, written in a gold plate at the bottom, will read this:
 
 **NATURE BIRTHED US FROM SOIL, ART AND SCIENCE ASCENDED US AS BEINGS, AND IT IS ONLY IN DEATH THAT WE MAY FIND TRUE EQUILIBRIUM.**
- (CONCEPT ART WILL BE REQUIRED)
+ 
 ##### Sub-Section (Magical Door) - Closed (Continue with the rest of the area) 
 * The door that leads to the reception area, is a normal wooden door. Kind of a large one, with a golden handle. This door's texture may re-used for other doors.
 * In the cutscene, where Cassandra burns the thing, it will run back inside the incinerator. Another cutscene, following it, would force Cassandra to get out of the cemetery, so there is no way that Cassandra can follow it back to bully it. And later on, when the area is good to go, the beast won't be present there.
