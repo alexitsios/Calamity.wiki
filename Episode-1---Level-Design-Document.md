@@ -229,6 +229,18 @@ How is exploration encouraged?
 |Asset Name|Used In|Description|File Name|
 |----------|-------|-----------|---------|
 |Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|
+|Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
+|Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|
+|Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
+|Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
+|Magazines|Reception|A stack of magazines on the reception table|prop_magazines.fbx|
+|Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx
+|Wood Cross|Cemetery|A wooden cross that lays on a grave|prop_wood_cross.fbx|
+|Big Tombstone|Cemetery|A larger tombstone with a small angel design|prop_big_tombstone.fbx|
+|Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|
+|Letter|Main Working Area|A small envelope|prop_letter.fbx|
+|Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
+
 
 
 
