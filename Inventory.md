@@ -17,4 +17,4 @@ All my notes are stands for the definitions of "how it has to be" (all the thing
 * 100-80 Good
 * 80-50 Okay
 * 50-10 Bad
-* 10-1 Critical
+* 10-0 Critical
