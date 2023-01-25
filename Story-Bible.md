@@ -257,6 +257,78 @@ In the beginning, John alongside with other prisoners from America were consider
 Since John had a good stature like Laios, he was utilized in manual slave labor a lot. 
 On March 14 2032, upon the outbreak, John alongside seven more prisoners (which included Laios) woke up from their hypnosis with not much memory, and decided to stick together to escape the place. He was the first to get his entire memory back, and would narrate his entire life to his new buddies (who will soon die one by one) and just 15 hours before he is to be impaled by The Hunter though his mantis arm and ripped into two.      
 
+## Athena
+ 
+![image](https://user-images.githubusercontent.com/92845232/214496511-162b8063-c397-403d-b79d-2ef663c82d5f.png)
+![image](https://user-images.githubusercontent.com/92845232/214496542-2ecbe5fe-7b7c-4d44-b173-f87af096b2ea.png)
+![image](https://user-images.githubusercontent.com/92845232/214496591-9acca803-2552-439d-8b90-07678302dc63.png)
+![image](https://user-images.githubusercontent.com/92845232/214496698-2cafa4fa-609d-47b2-8be1-616f1ac0d89f.png)
+
+ 
+  
+
+**Real Name:** Penelope Loannidis
+
+**Alias:** Athena (name given after she was inaugurated as a mother)
+
+**Role:** Supporting Character
+
+**Age:**  52 
+
+**Gender:** Female
+
+**Date Of Birth:** January 6, 1980 
+
+**Race:** Greek
+
+**Skin:**  White
+
+**Father:** Adonis Loannidis (nicknamed "Hercules's offspring" during his lifetime; dead)
+
+**Mother:** Phoebe Loannidis (nee Georgiou) (dead)
+
+**Brother:** Adrian Loannidis (status unknown)
+
+**Height:** 6ft 2 inches	
+
+**Weight:** 75 kg (166 lbs)
+
+**Shoe/Feet Size:** 12 (US shoe parameters)/44.5(EU shoe parameters)
+
+**Eyebrow Shape:** Straight
+
+**Eye Color:** Blue
+
+**Haircut:** I don't what the cut is called, but one of the previous artworks has her with these short hair, so go with that 
+
+**Hair Color:** Golden
+
+**Chest:** D cup size
+
+**Scars:** None
+
+**Special Characteristics:** In the final scene, it is revealed that the locket she was wearing was actually a vial of the new Helios Cell. Though this vial is hidden in her dress throughout majority of her appearance. 
+
+### Appearance and Animation Nuances
+* I think the white dress that was made in early prototypes is kind of perfect. Considering she is one of the five heads of Theoris, that dress gives the authoritarian vibes it need. However, the artists are still free to experiment. Lore for the mothers and dresses have not yet been created.
+* Athena at one point is shot in her left side of the chest, at that point she may bleed. So a version of her dress with bleed red would be needed.
+* Soon after that, she would be patched up, so, a version of her dress, with a bandage wrapped around her chest would be needed, though artists are welcomed to take alternate takes. 
+* Athena is well built and healthy. Though she has a well-maintained skin, she is also somewhat mildly-muscular for her age (don't go overboard and make her WWE wrestler), as she reveals in one of her diaries, that "having a fixed timetable to maintain her body, never jolted her mind out of depression and guilt for all she had done".
+* When in the cutscene with The Spy, a little detail could be, that she constantly puts her hands around her neck/chest, to check if the vial is there or not.
+ 
+**Backstory (brief):** Penelope Loannidis was born into Theoris royalty. Her father, Adonis Loannidis was a Theoris Military General, who was sometimes referred to as Hercules's son due to his immense strength. Her mother, Phoebe Loannidis (nee Georgiou) was a scientist who worked on The Hunter research, and her elder brother, Adrian Loannidis, was an Air force pilot for Theoris.
+In June of 1998, Adrian was sent to Theoris colony of Yunkau-un on an assignment of training new pilots for unknown upcoming attacks, however, he seemed to have never landed on the place, and him and his flight were deemed missing, and Adrian since was presumed dead.
+Her father was killed (alongside his entire troop) by a local African tribe in June of 1999, after Theoris attempted to take the tribe land under the new colonization attempt in Africa, but were met with disastrous results, despite having superior weapons.  
+In the The Hunter Version 0.3.7 of 2001, Phoebe Loannidis was among the many scientist working on the hunter project to have been killed by the prototype of hunter who became uncontrollably violent due to Demetia. 
+Penelope would carry her mother's research on The Hunter starting in 2005 as an assistant researcher, then took on as the lead in 2009, promoted to sister in 2011, successfully lead to the creation of The Hunter version 1.0.0 alongside scientist Qi-an Cheng (whom Athena confessed to having brief unrequited feelings for in her diary) in 2013, and being promoted to one of the five mothers in 2022. 
+In 2012, she had an affair with American Parrot mycologist, Martin Hatch, falling pregnant from said affair. Cassandra's birth and Athena's pregnancy were kept hidden from Theoris, as during then, they both were in Haiti, on the teams that were trying to mend relationships between The Parrot and Theoris after the two organizations relationship were broken at the end of Cold War in the 80s. Before marriage plans could be made, a failed negotiation of a found vial of Helios Cells, turned things sour, and every Parrot representative sent (whether combatant militant or scientist) were executed, including Martin Hatch, whom Athena shot in the head upon Theoris instructions. She later learned, that Martin never spoke of his affair with anyone, knowing full well the stress both of them were in. 
+Athena then secretly installed Cassandra as the legitimate child of a dead Theoris representative, Alissa Yale. However, the mixed race of the child raised questions and the surname of Yale was later discarded from her, and then despite her efficiency in athletic and all combat based subjects, including an enthusiastic willingness to become the coveted post of a sister, which is the second highest post in the entire Theoris organization, she faced discrimination, and was eventually deemed unworthy on July of 2031. Where she faced multiple slave labors, unrequited testing, and torture at just 18 years old.  
+Despite Penelope being installed as one of the five leaders of the organization, Mother, in April of 2022, she did not gave Cassandra any protection, considering her a mistake she wished to forget. However, long standing guilt from multiple of her actions caught up-to Athena in November of 2029, where she had a mental breakdown, and briefly considered suicide by trying to shoot herself. However, surviving that encounter, Athena started considering her departure from the organization. 
+The opportunity came in December of 2031, when a new vital piece of Helios Cell was found on the Island of Siwang zhi men (Chinese for death's door), and due to her background in science (being the one-half of the people responsible for the creation of The Hunter version 1.0.0) Athena was able to make a case for herself to be installed as a temporary overseer of the island, where she sneakily snuck in the batch of unworthy's which included her daughter. Regular workings still needed to carry as normal for Theoris showcases, just so Athena can buy time to plan her rebellion.
+On January 3, 2032, Athena would inject herself with the Helios cell fronos, that gave her ice powers, though they were relatively weak, and everytime Athena used them, she found herself fainting.
+On March 12, 2032, after announcing her departure from Theoris during private Mother meeting, and started putting her preparations into plan, knowing full well that Theoris will send an invading force. In one of the first phases of her plans, she visited her daughter Cassandra in her prison cell. However, since Cassandra was under hypnosis, she was nothing more than a walking doll at the moment. After a brief talk, Athena injected Cassandra with the magnus batch of Helios cell, which was a batch of Helios cells that had been found an year ago in Cambodia, and was rumored to give its injector the power of pyrokinesis. However, every testing had resulted in the injected spontaneously combusted and died, though the subject was never said to scream or cry or even feel a tinge of pain, as the death happened so instantaneously, that it was basically considered a painless death. Knowing said risk, Athena injected Cassandra anyway, hoping that at best, it would provide her with a defense or at worst, free Cassandra of a painful death later.
+However, none of her other plans were ever put into motion, for there was a lot of internal miscommunication, and a lab accident on March 14, 2032, put a hold to her plans. At first she isolated herself in her office, and after another failed suicide attempt, she decided to escape the place with two vials of Helios cells (one of which she uses as a locket) and briefly ventured out, killing some monsters and observing others, to get a good grip of the situation, and finding any possible survivors. She found Cassandra first when she was struggling with the baby fungi's noises, and killed the little monster, but before she could approach it, she sensed the presence of The Hunter nearby, and tried to distract it away. Which eventually failed, when The Hunter was called back by The Spy, who had a bug put in the projector room, that gave the footage of an unusual survivor, Cassandra, whom she had seen from archival footage having fire powers. 
+In the middle of the game, Athena successfully establishes contact with Laios, however, is unable to find herself to reach Cassandra, until the final episode. Where she reveals her daughter, the truth of everything. 
 
 
 # Creatures
