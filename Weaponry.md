@@ -12,7 +12,6 @@ For any questions, you can ask me via DM or mention me on the server @baha
 * While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
 * While Cass is in an attack state pressing the "Z" button (O for the controller) reloads the equipped gun
 
-# Power
 # Pyrokinesis 
 * The only type of somewhat "superpower" that is in the game. Is only seen in cutscenes for the first one or two episodes and becomes available later on.
 * It is not a power to be exploited or spammed, as every time Cassandra use it, she becomes extremely vulnerable for a while, as one attack could kill her. It will take a few seconds for her health to regenerate, or her to be able to use the power. In said time, the enemy could launch another attack her and kill her instantly. So it is advisable to switch back to weapons in case the player uses it. 
