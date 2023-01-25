@@ -199,6 +199,64 @@ Laios's lack of pinky finger was deemed a mining incident.
 Since he was still a young male of African origins, Theoris's racist beliefs considered him a brainless hunk who was "still a few good years of service".
 He was able to strive off the Laios brainwashing for very long but was good at pretending otherwise. He was able to be manipulated a little more in February of 2032, where in an hypnosis experiment from Theoris scientist, Ravi Keshker and Julia Mormon, they were able to briefly make its subjects forget their identity. Laios was among the 13 unwilling participants. According to the scientist, the hypnosis may wore off in a month or so. In March 14 2032, when the outbreak happened, Laios was being transported for more slave work, but was able to escape inbetween the scuffle, as his survival instinct kicked in. When Cassandra woke up on March 15 2032, Laios had survived the area for a total of 27 hours, with the help of some friends that dwindled little by little, until only one, John, was left. In said time, he has only managed to piece back his name and the fact that he once had a mother, but the rest of his memory, is still in unfolding.
 
+## John
+![image](https://user-images.githubusercontent.com/92845232/214482591-1af9c150-b26a-4a5b-af4a-72182e466c29.png)
+![image](https://user-images.githubusercontent.com/92845232/214482634-7837486f-0a5b-4b86-af90-8aa1014dd22b.png)
+
+ 
+
+ 
+
+**Full Name:** John Rose
+
+**Role:** Very brief appearance/there to be ripped apart in two by the hunter in a cutscene
+
+**Age:** 31 years 
+
+**Gender:** Male
+
+**Date Of Birth:** September 3, 2001 
+
+**Race:** British-American  
+
+**Skin:**  White
+
+**Father:** Timothy Rose (dead)
+
+**Mother:** Elena Rose (nee Jameson) (alive; coma)
+
+**Height:** 6ft	
+
+**Weight:** 75 kg (165347 lbs)
+
+**Shoe/Feet Size:** 9 (US shoe parameters)/40.5(EU shoe parameters)
+
+**Eyebrow Shape:** Soft-angled
+
+**Eye Color:** Black
+
+**Haircut:** Bald
+
+**Hair Color:** Black (around his beard)
+
+**Chest:** 39-40.2 (XL Size)
+
+**Scars:** Some whipped scars on his back; scratches on hands endured from hard labor; chapped lips; an unworthy symbol on top of his right arm
+
+### Appearance 
+* All I can say is that he wears the same dress as Laios. Nothing else is special.
+* In animation, well he is to be impaled and then ripped apart in a cutscene by the hunter. Good luck with that.
+Special Characteristics: A beard
+
+**Backstory:** John's family, if his mother is to be believed, were once part of the British 1% high class society, however, John never saw that fortune in his life, for his family had been living in poverty since his grandfather's time, where the man lost most of his fortune to ill-advised business decisions. 
+His father grew up his whole life trying to regain some of that wealth, even to the point of shifting with his wife to America, but ultimately dived into more poverty by the time John was born. 
+On May of 2016, John's mother, a typist by the name of Elena, was hit by a speeding car, and the resulting crashed landed her in a coma, forcing John to take early jobs and lying about his age in interviews. 
+On August of 2019, his father committed suicide by tying his neck with a cable wire and hanging himself in the basement. This was around the time that John started noticing hair loss, which would result in an early-age baldness around 2024-2025.
+On January of 2027, John found himself in trouble, when desperate for cash, he took a job of distributing cocaine through his neighborhood, which resulted in him getting arrested, sentenced to 5 years in prison with a possibility of early parole on good behavior. Knowing that he had no next of kin aside from a mother who may never wake up, on December of 2029, John was secretly exported as a slave to Theoris on the batch 43 of prisoners exported from America, which contained 32 prisoners: 22 African-Americans, 6 Caucasians, and 4 Native Americans. 
+In the beginning, John alongside with other prisoners from America were considered a troublemaker, for they constantly attempted escapes, however, once the hypnosis theory was put to full effect, they all became obedient dolls like the rest. 
+Since John had a good stature like Laios, he was utilized in manual slave labor a lot. 
+On March 14 2032, upon the outbreak, John alongside seven more prisoners (which included Laios) woke up from their hypnosis with not much memory, and decided to stick together to escape the place. He was the first to get his entire memory back, and would narrate his entire life to his new buddies (who will soon die one by one) and just 15 hours before he is to be impaled by The Hunter though his mantis arm and ripped into two.      
+
 
 
 # Creatures
