@@ -137,6 +137,70 @@ The earlier proved to be true, and Cassandra actually slowly started snapping ou
 Not knowing said details though, Cassandra had a full blown mental breakdown, where upon screaming, she lit the place with her pyrokinesis, killing everyone around her. The used of pyrokinesis stressed her so much physically, that it fainted her for good 27 hours, and gave her partial amnesia. She still remembered her name and some disconnected scenes from her life, but many other details became fuzzy. The entire game is about her piecing her identity back, and escaping the facility that stands at the island of Siwang zhe men.
 
 # Non-Player Characters
+# Supporting Cast 
+
+## Laios
+ 
+ 
+![image](https://user-images.githubusercontent.com/92845232/214480581-7d5b8cdf-86fc-42bd-b183-c3795d9342d7.png)
+![image](https://user-images.githubusercontent.com/92845232/214480667-3d119d29-8124-4002-82e3-b145b1dcc0b3.png)
+
+
+**Full Name:** Laios (no known surname)
+
+**Role:** Supporting Character/Possible playable character
+
+**Age:** 24 years
+ 
+**Gender:** Male
+
+**Date Of Birth:** November 18, 2008
+ 
+**Race:** African 
+
+**Skin:**  Dark Brown or mid black I believe (think, Donald Glover or Lakeith Stanfield)
+
+**Father:** Unknown (presumed dead)
+
+**Mother:** Known but unnamed (dead)
+
+**Height:** 5ft 10 inches
+	
+**Weight:** 71 kg (156.528 lbs)
+
+**Shoe/Feet Size:** 10 (US shoe parameters)/42(EU shoe parameters)
+
+**Eyebrow Shape:** Flat
+
+**Eye Color:** Black
+
+**Haircut:** Small 
+
+**Hair Color:** Black (with some strands of white hair resulting from mental breakdown earlier)
+
+**Chest:** 40-42 (L Size)
+
+**Scars:** Some whipped scars on his back; scratches on hands endured from hard labor; chapped lips; an unworthy symbol on top of his right arm
+Special Characteristics: A stump instead of a Pinky finger on his right hand, due to him cutting it in half a few years ago 
+
+### Appearances and animation nuances 
+* Laios is well built, but he does not possess any six pack abs or something. He is somewhat image of a normal body, though some of the light-weightness in weight resulting from his treatment as a prisoner can be noticed.
+* He too suffered hard time as a prisoner, but since he was utilized in slave labor more than Cassandra's slave unit, his hands have gotten plenty of scratches over the year.
+* His arms has some strength, and muscles around that place are quite healthy. 
+* Throughout the game, Laios appears in a Green-colored combat suit jacket that he wears over his prisoner clothes. The artist is free to experiment with prisoner clothes but please try not to make them the white and black stripe ones. 
+* Laios has not animation to speak of outside of things he do in a cutscene or walking and running around. However, if Laios is to hold a knife, he does it by holding them sideways because of his lack of pinky finger. I know this is PS1 models, still, it’s the thought that counts. 
+* At one point Laios might be hurt, so a version of him with the same clothes but a bandage wrapped around his chest might be needed. 
+
+**Backstory (Brief):** Laios is a victim of many slave trades that Theoris has carried out since 1788. His mother is believed to have been a wet nurse for one of the Theoris mother, Jeanna IV Marquez's son named Adrian Marquez, who died at a mining incident alongside, Laios's mother in a mining accident. 
+His relative surname is unknown, and the name Laios was given by one of the prison guards, as a comment on his dark skin. The name stuck, and soon enough, Laios made it his identity, wishing to referred as Laios instead of Prisoner #5698. Atleast that gave him an identity.
+In 2025, Laios was chosen as a prototype for then, X-34 Di-Homo Organism, aka, The Hunter version 1.0.1, the current version. He conveyed the fear of becoming to a cell mate and good friend with similar stature, named Anthony. Anthony, believing the life to be already a dead one, offered an exchange. He will switch places with Laios, if Laios never forgets his name, and eventually gives him a burial when escapes the place. 
+They sneaked into one of the caves, and Laios had to slash his pinky finger, because subjects of hunter prototypes were marked with having their fingernail removed, and having a barb wired inserted on them. Anthony removed his own pinky finger, and stabbed himself similarly with the barbed wire, and parted ways with Laios saying, "Hope that I die in a battlefield before I kill anyone."
+Laios's lack of pinky finger was deemed a mining incident.
+Since he was still a young male of African origins, Theoris's racist beliefs considered him a brainless hunk who was "still a few good years of service".
+He was able to strive off the Laios brainwashing for very long but was good at pretending otherwise. He was able to be manipulated a little more in February of 2032, where in an hypnosis experiment from Theoris scientist, Ravi Keshker and Julia Mormon, they were able to briefly make its subjects forget their identity. Laios was among the 13 unwilling participants. According to the scientist, the hypnosis may wore off in a month or so. In March 14 2032, when the outbreak happened, Laios was being transported for more slave work, but was able to escape inbetween the scuffle, as his survival instinct kicked in. When Cassandra woke up on March 15 2032, Laios had survived the area for a total of 27 hours, with the help of some friends that dwindled little by little, until only one, John, was left. In said time, he has only managed to piece back his name and the fact that he once had a mother, but the rest of his memory, is still in unfolding.
+
+
+
 # Creatures
 
 ## Creatures Appearing in Episode 1
