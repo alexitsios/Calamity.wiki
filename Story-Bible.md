@@ -389,6 +389,61 @@ In the middle of the game, Athena successfully establishes contact with Laios, h
 **Backstory (Brief):** Little is known about the spy, except for that she was presumably once an unworthy, who was chosen as one of the spies due to either exceptional abilities or pulling some favors. Her age, from her appearance is around 22-25, so she is presumed to have been born around 2007-2010. She was chosen as a spy/assassin after Athena announced her rebellion, and was given the coveted The Hunter version 1.0.1, as a companion to command. 
 In the post credit of the final episode, it is suggested that The Spy's assignment to Siwang zhi men, was supposed to be her making up for a previous failed assignment.  
 
+## The Boatman
+![image](https://user-images.githubusercontent.com/92845232/214499032-9ba47d7b-8848-4f6e-9d35-4210bcc85b43.png)
+![image](https://user-images.githubusercontent.com/92845232/214499090-1374a634-b817-498a-8ada-6ad64fc170e9.png)
+
+ 
+ 
+**Full Name:** Tony Feng Chiu-fi
+
+**Role:** Cameo/ Brief Appearance At The Final Scene (rescues Athena, Cassandra, and Laios from a burning island) 
+
+**Age:** 60 years old
+
+**Gender:** Male 
+
+**Date Of Birth:** June 27, 1972 
+
+**Race:** Chinese
+  
+**Skin:**  White
+
+**Father:** Andy Feng Chiu-fi (alive)
+
+**Mother:** Maggie Lau (alive)
+
+**Height:** 5ft 7 inches
+	
+**Weight:** 68 kg (150 lbs)
+
+**Shoe/Feet Size:** 8 (US shoe parameters)/39(EU shoe parameters)
+
+**Eyebrow Shape:** Sharp Angle
+
+**Eye Color:** Black
+
+**Haircut:** Black
+
+**Hair Color:** Black 
+
+**Beard:** None (clean shaved)
+
+**Chest:** 39-40.2 (XL Size)
+
+**Scars:** Some rope scars on his palms from years of sailing
+
+**Special Characteristics:** None.
+
+## Appearance
+* A clean shaved old Chinese man (appearance inspired by Tony Leung Chiu-Wai, but obviously needs alternation to avoid a lawsuit) wearing a yellow raincoat. 
+* Long white trousers can be seen peaking out of his legs, and he is wearing slippers on his feet. His shirt is never visible because of the raincoat.
+* No special animation, he is basically standing on a boat at one moment holding the rope of the boat titled Maggie, and at another scene, he is just sitting and nodding his head to the talks. 
+
+**Backstory:** Tony was born into a mainland Chinese family, where his mother and father once sold rice. Since a young age, he showed passion for the sea, and eventually became a sailor in 2003, where he joined the company 83's warriors, under the leadership of Commander Yuen, and later joined the sailing company, Mood-Love enterprise in 2010, where he would meet his longtime business partner, Wong. In the year 2020, Wong gifted Tony a private boat called Maggie, bought from another salesman by Wong, because it matched Tony's mother's name. 
+A lifelong bachelor, when not handling exports and imports of business, Tony likes to take his mother and father on a boat ride, or just go alone by himself. 
+It was on March 16, 2032, when Tony was sailing the sea, passing by what looked like idle islands with abandoned or in-construction buildings, when he suddenly saw one of them blast. Wishing to see the blast from a close angle, he brought his boat near the island, where he met Athena, Cassandra, and Laios, and rescued them.     
+
 
 # Creatures
 
