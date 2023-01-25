@@ -49,6 +49,93 @@ The cliffhanger happens at the sudden appearance of the Tusk (which would be kin
 * The Tusk (cameo in the cutscene at the end, setting for the next episode)
 
 # Player Character
+## Cassandra 
+![image](https://user-images.githubusercontent.com/92845232/214479484-71d65436-02fe-401c-9638-ba28be7aaf48.png)
+![image](https://user-images.githubusercontent.com/92845232/214479520-40b7e981-7003-4fe9-b668-39c02112f033.png)
+![image](https://user-images.githubusercontent.com/92845232/214479555-aac5ab3d-4d91-4e88-9d4b-7122e32cc9bd.png)
+ 
+![image](https://user-images.githubusercontent.com/92845232/214479641-d32551cf-1720-4e69-b331-9f4579366853.png)
+![image](https://user-images.githubusercontent.com/92845232/214479688-cab08243-5651-4f33-8284-5fa3dec2726d.png)
+
+ 
+ 
+ 
+
+ 
+ 
+
+**Full Name:** Cassandra Loannidis-Hatch
+
+**Role:** Main Character
+
+**Gender:** Female
+
+**Age:** 19 years
+ 
+**Date Of Birth:** March 12, 2013
+
+**Race:** African-Greek mixed race
+
+**Skin:** Light Brown
+ 
+**Father:** Martin Hatch (deceased)
+
+**Mother:** Penelope Loannidis (Athena) (alive)
+
+**Height:** 5ft 6 inches
+
+**Weight:** 52.6 kg (115.963 lbs)
+
+**Shoe/Feet Size:** 7 (US shoe parameters)/36(EU shoe parameters)
+
+**Eyebrow Shape:** Arched
+
+**Eye Color:** Red
+
+**Haircut:** Ragged short bob (like Lady from Devil May Cry)
+
+**Hair Color:** Black (with some strands of white hair resulting from mental breakdown earlier)
+
+**Chest:** AAA-A cup size
+ 
+**Scars:** An old horizontal scar across the middle of her nose; small random whip/knife wounds on her backside, feet, and shoulder; Chapped Lips due to isolation; a needle mark in both of her arms due to insertion of helios cell; an unworthy symbol at top of her right arm
+
+**Special Characteristics:** Immune to fire; Can use pyrokinesis but that takes a heavy health toll on her
+
+### Appearances and animation nuances
+
+**White Sheet Costume**
+ 
+* In the beginning of the game, for a brief period while in incinerator, Cassandra is covered by nothing but a white sheet, which covers her till her knees. No sexual showcase here please, as the main point of communication is of the weak and timid stage that she is in, having survived her execution, and finding herself in a scary situation.
+* The towel, at the middle and top side has some sprays/sprinkles of blood that are obviously not her own. (Explanation is that when The Thing was eating the dead bodies near her, some of the blood from the other corpses flew to her) 
+* During this stage of her appearance, Cassandra's walking animation would be more of a scared kitten, as she is freshly amnesia stricken and just woke up to find a monstrous looking creature in front of her.   
+* It is also during this stage of her appearance, that most of her scars on her body will be visible, speaking of the horrors that were done to her and other prisoners in general. 
+
+**Nurse Costume**
+
+* The Nurse costume is the first proper piece of clothing that Cassandra find, though it is covered in blood itself. 
+* Instead of a name tag, there is a number, "Staff 8593" marked on it.
+* I am leaving the appearance of the nurse costume mostly to the concept artist's desire, just remember, no sexualization. 
+* During this costume, Cassandra is less shaky in her walking animation but still swings her knife and takes gun stances in a somewhat awkward manner. Not so awkward that it is distractingly noticeable, but let's say, if you see her holding a sub machine gun, then you can see her arms shaking a little bit whenever she takes aim, or when she is swinging the knife, it is a little more "shot-in-the-dark" kind of swinging an less, "cool-and-calculated" kind of swinging.
+ 
+**Combat Suit Costume**
+
+* The combat suit is the ultimate reward when it comes to costume and safety for the player who stuck out for a few episodes with the Nurse costume. 
+* It is blood free, has a brand new shiny look, and have multiple pockets across the jacket. 
+* It also gives Cassandra with finger-less leather gloves. 
+* The only requirement provided here is that the Combat suit should be black, gives her fingerless leather gloves, and looks like it actually provides some sort of security. 
+* The combat suit is the last piece of cosmetic upgrade, and by this time, Cassandra has survived a lot of monsters and their bullshit. So, all her attacks and weapon handling animations has a lot more confidence in them. For example, her shoulders may not shake as much when holding a sub machine gun or, her stabbing animation has more confidence and coolness to them. 
+
+**Special Cutscene Animation Request:** Whenever under the spy's hypnosis, Cassandra relaxes her shoulder whenever she hears the phrase, "Elenya".
+
+**Backstory (Brief):** A secret love child of Athena (then going by the name of Penelope) and African-American Parrot mycologist, Martin Hatch, Cassandra's birth and Athena's pregnancy were kept hidden from Theoris, as during then, they both were in Haiti, on the teams that were trying to mend relationships between The Parrot and Theoris after the two organizations relationship were broken at the end of Cold War in the 80s. Before marriage plans could be made, a failed negotiation of a found vial of Helios Cells, turned things sour, and every Parrot representative sent (whether combatant militant or scientist) were executed, including Martin Hatch, who was shot in the head three times, by his own lover. 
+Athena then secretly installed Cassandra as the legitimate child of a dead Theoris representative, Alissa Yale. However, the mixed race of the child raised question, and the despite her efficiency in athletic and all combat based subjects, including an enthusiastic willingness to become the coveted post of a sister, which is the second highest post in the entire Theoris organization, she faced discrimination, and was eventually deemed unworthy on July of 2031. Where she faced multiple slave labors, unrequited testing, and torture at just 18 years old.  
+Despite Penelope being installed as one of the five leaders of the organization, Mother, in April of 2022, she did not gave Cassandra any protection, considering her a mistake she wished to forget. However, long standing guilt from multiple of her actions caught up-to Athena in November of 2029, where she had a mental breakdown, and briefly considered suicide by trying to shoot herself. However, surviving that encounter, Athena started considering her departure from the organization. 
+The opportunity came in December of 2031, when a new vital piece of Helios Cell was found on the Island of Siwang zhi men (Chinese for death's door), and due to her background in science (being the one-half of the people responsible for the creation of The Hunter version 1.0.0) Athena was able to make a case for herself to be installed as a temporary overseer of the island, where she sneakily snuck in the batch of unworthy's which included her daughter. Regular workings still needed to carry as normal for Theoris showcases, just so Athena can buy time to plan her rebellion.
+On March 12, 2032, at Cassandra's 19th Birthday, she was visited by none other than her mother in the cell. However, since Cassandra was under hypnosis, she was nothing more than a walking doll at the moment. After a brief talk, Athena injected Cassandra with the magnus batch of Helios cell, which was a batch of Helios cells that had been found an year ago in Cambodia, and was rumored to give its injector the power of pyrokinesis. However, every testing had resulted in the injected spontaneously combusted and died, though the subject was never said to scream or cry or even feel a tinge of pain, as the death happened so instantaneously, that it was basically considered a painless death. Knowing said risk, Athena injected Cassandra anyway, hoping that at best, it would provide her with a defense or at worst, free Cassandra of a painful death later.
+The earlier proved to be true, and Cassandra actually slowly started snapping out of her hypnosis. However, that came at a cost, as it made her more aware of her surrounding and what was happening to her. Which reached its peak during her execution in incinerator two days later, which earlier wasn't supposed to be carried despite Theoris orders of "downsizing", but miscommunications internally, lead it to be carried out anyway. However, before anything could be carried out, an outbreak resulting from untested Helios Cell resulted in many turning monsters, and the facility became disarrayed. 
+Not knowing said details though, Cassandra had a full blown mental breakdown, where upon screaming, she lit the place with her pyrokinesis, killing everyone around her. The used of pyrokinesis stressed her so much physically, that it fainted her for good 27 hours, and gave her partial amnesia. She still remembered her name and some disconnected scenes from her life, but many other details became fuzzy. The entire game is about her piecing her identity back, and escaping the facility that stands at the island of Siwang zhe men.
+
 # Non-Player Characters
 # Creatures
 
