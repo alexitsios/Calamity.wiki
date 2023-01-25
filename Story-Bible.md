@@ -330,6 +330,65 @@ On March 12, 2032, after announcing her departure from Theoris during private Mo
 However, none of her other plans were ever put into motion, for there was a lot of internal miscommunication, and a lab accident on March 14, 2032, put a hold to her plans. At first she isolated herself in her office, and after another failed suicide attempt, she decided to escape the place with two vials of Helios cells (one of which she uses as a locket) and briefly ventured out, killing some monsters and observing others, to get a good grip of the situation, and finding any possible survivors. She found Cassandra first when she was struggling with the baby fungi's noises, and killed the little monster, but before she could approach it, she sensed the presence of The Hunter nearby, and tried to distract it away. Which eventually failed, when The Hunter was called back by The Spy, who had a bug put in the projector room, that gave the footage of an unusual survivor, Cassandra, whom she had seen from archival footage having fire powers. 
 In the middle of the game, Athena successfully establishes contact with Laios, however, is unable to find herself to reach Cassandra, until the final episode. Where she reveals her daughter, the truth of everything. 
 
+## The Spy
+
+![image](https://user-images.githubusercontent.com/92845232/214497914-b3330f54-e0da-4af2-a1ee-b029462143e8.png)
+![image](https://user-images.githubusercontent.com/92845232/214497949-429e6d50-93e1-43de-a970-44889b45ac8e.png)
+![image](https://user-images.githubusercontent.com/92845232/214497991-5332773f-8a87-4e26-97c7-f5bfc70b3587.png)
+ 
+ 
+
+ 
+**Real Name:** Unknown
+
+**Alias:** Elenya (to Cassandra)
+
+**Role:** Supporting Role/Secondary Villain
+
+**Age:**  22-25
+
+**Gender:** Female
+
+**Date Of Birth:** Unknown
+  
+**Race:** Unknown (presumably of European descent)
+
+**Skin:**  Caucasian White
+
+**Father:** Unknown 
+
+**Mother:** Unknown
+
+**Siblings:** Unknown
+
+**Height:** 5ft 9 inches
+	
+**Weight:** 71 kg (156.528 lbs)
+
+**Shoe/Feet Size:** 9 (US shoe parameters)/40.5(EU shoe parameters)
+
+**Eyebrow Shape:** Hard-Angled Arch
+
+**Eye Color:** Brown
+
+**Haircut:** Medium Bob 
+
+**Hair Color:** Black
+
+**Chest:** B cup
+
+**Scars:** Same scars of whips that Cassandra and Laios seem to have; she also have a short knife cut in her right arm (suggesting a suicide attempt at some point); an unworthy symbol at top of her right arm
+
+### Appearance and animation nuances
+* The spy wear a red/black mixed combat suit (how these two colors play into her dress is upto the artist). 
+* A notice different from other unworthy's in the story, is that her lips are not chapped. But instead are smooth. Still well aware it’s a PS1 styled game, still, it is the thought that counts. 
+* She has a black watch on her left hand, that she uses to call The Hunter from distant places. 
+* The spy can sometimes give both sensual or comforting sister vibes, her characteristic and personality is based on Albert Wesker and Maria from Silent Hill 2, but her appearance is inspired by both Ada Wong and Maria from Silent Hill 2. She is the second most beautiful looking character in the game after Athena.
+* During her conversations with Cassandra, she will frequently put her hand on Cassandra's shoulder or cheeks, whenever saying the word, "Elenya". 
+
+**Backstory (Brief):** Little is known about the spy, except for that she was presumably once an unworthy, who was chosen as one of the spies due to either exceptional abilities or pulling some favors. Her age, from her appearance is around 22-25, so she is presumed to have been born around 2007-2010. She was chosen as a spy/assassin after Athena announced her rebellion, and was given the coveted The Hunter version 1.0.1, as a companion to command. 
+In the post credit of the final episode, it is suggested that The Spy's assignment to Siwang zhi men, was supposed to be her making up for a previous failed assignment.  
+
 
 # Creatures
 
