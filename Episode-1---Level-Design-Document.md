@@ -237,9 +237,13 @@ How is exploration encouraged?
 |Wood Cross|Cemetery|A wooden cross that lays on a grave|prop_wood_cross.fbx|
 |Big Tombstone|Cemetery|A larger tombstone with a small angel design|prop_big_tombstone.fbx|
 |Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|
+|Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|
+|Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|
+|Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
 |Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
 |Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
+
 
 
 
