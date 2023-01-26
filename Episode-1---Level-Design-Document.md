@@ -231,18 +231,18 @@ How is exploration encouraged?
 |Locker|Incinerator Square|Simply a locker that was requested from the old list|prop_locker.fbx|Dimitris|
 |Wall Light|Incinerator Square|A prop that can be used on a wall for lightning|prop_walllight.fbx|Dimitris|
 |Door|Incinerator Square|A door prop|prop_door1.fbx|Dimitris|
-|Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|
-|Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|
+|Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|Esso|
+|Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|Adrian|
 |Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
 |Magazines|Reception|A stack of magazines on the reception table|prop_magazines.fbx|
-|Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx
-|Wood Cross|Cemetery|A wooden cross that lays on a grave|prop_wood_cross.fbx|
-|Big Tombstone|Cemetery|A larger tombstone with a small angel design|prop_big_tombstone.fbx|
-|Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|
-|Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|
-|Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|
-|Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|
+|Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx|Adrian|
+|Wood Cross|Cemetery|A wooden cross that lays on a grave|prop_wood_cross.fbx|Adrian|
+|Big Tombstone|Cemetery|A larger tombstone with a small angel design|prop_big_tombstone.fbx|Adrian|
+|Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|Adrian|
+|Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|Adrian|
+|Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|Adrian|
+|Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|Esso|
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
 |Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
 |Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
