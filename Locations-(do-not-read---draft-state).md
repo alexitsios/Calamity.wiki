@@ -29,7 +29,7 @@ The entire story takes place in a monastery on a remote / isolated island. Hereâ
 # Incinerator 
 The incinerator is a dimly lit, cavernous room with thick, concrete walls. The air is thick with the smell of smoke and ash, and the sound of crackling flames can be heard in the background. In the center of the room stands a large, industrial furnace, its door open and revealing the raging inferno inside. Around the furnace, there are several metal carts filled with debris, including charred bones and scraps of cloth. The floor is slick with a mixture of ash and soot, and the walls are blackened with smoke. The only source of light comes from a few flickering fluorescents overhead, giving everything an eerie, ghostly quality. The door of the room is made of metal and it is locked, you need a key to open it. you are trapped in this room and you have to find a way out.
 
-## Indicative Items
+## Indicative Incinerator Items
 * Incinerator furnace
 * Ash and debris
 * Control panel for the furnace
@@ -52,8 +52,8 @@ The incinerator is a dimly lit, cavernous room with thick, concrete walls. The a
 * Fire alarms
 * CCTV cameras
 * A small office or break room for the workers
-## Indicative SFX
 
+## Indicative Incinerator SFX
 * Crackling and popping sounds of fire
 * Whirring and mechanical noises of the cremation process
 * The sound of heavy metal doors opening and closing
@@ -67,7 +67,7 @@ The incinerator is a dimly lit, cavernous room with thick, concrete walls. The a
 # Cemetery
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
 
-## Indicative Items
+## Indicative Cemetery Items
 * Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization.
 * A central monument or statue dedicated to the most important figureheads of the Theoris.
 * A caretaker's shed or tools for maintaining the cemetery.
@@ -77,7 +77,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 * Benches or seating areas for visitors to rest.
 * A gate or entrance to the cemetery, possibly locked or guarded for security purposes.
 
-## Indicative SFX
+## Indicative Cemetery SFX
 * The sound of a gate or gate hinge squeaking
 * The sound of distant footsteps on gravel or stone paths.
 * Slight wind blowing through trees or rustling of leaves.
@@ -85,7 +85,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 # Warehouse
 The warehouse is a cramped and dimly lit space, with stacks of boxes and crates lining the walls. The air is musty and thick with the smell of damp wood and mold. The narrow corridors between the stacks are tight and claustrophobic, making it easy to get disoriented. It's clear that the warehouse hasn't been used in some time, as cobwebs hang from the ceiling and dust covers the floor. The only light comes from a few flickering bulbs hanging from the ceiling, casting eerie shadows on the walls. The sound of dripping water can be heard in the distance, adding to the eerie atmosphere. The limited space and close corridors make it easy for enemies to ambush the player.
 
-## Indicative Items
+## Indicative Warehouse Items
 * Rows of metal shelving units
 * Wooden crates and boxes
 * Forklift
@@ -107,7 +107,7 @@ The warehouse is a cramped and dimly lit space, with stacks of boxes and crates 
 * Safety signs, such as fire extinguisher or emergency exit
 * Discarded personal items like gloves, hats, or shoes.
 
-## Indicative SFX
+## Indicative Warehouse SFX
 * Creaking and groaning of old wooden beams and metal pipes
 * The sound of footsteps on concrete floors
 * The sound of dripping water from leaks in the roof
@@ -115,10 +115,10 @@ The warehouse is a cramped and dimly lit space, with stacks of boxes and crates 
 * The sound of gusts of wind blowing through cracks in the walls
 * The sound of a creaky door opening and closing.
 
-#Laboratory
+# Laboratory
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
 
-## Indicative Items
+## Indicative Laboratory Items
 * Laboratory tables
 * Beakers, flasks, and test tubes
 * Bunsen burners
@@ -141,7 +141,7 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 # Morgue
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
-## Indicative Items
+## Indicative Morgue Items
 Stainless steel autopsy table with drains and a hinged section for easy removal of organs
 Various surgical instruments such as scalpels, scissors, and forceps
 Mortuary refrigerator or freezer for storing bodies
@@ -155,7 +155,7 @@ Computer with mortuary software for recording information and tracking bodies
 Security camera and alarm system
 Handwashing sink and disinfectant for maintaining cleanliness and preventing cross-contamination.
 
-## Indicative SFX
+## Indicative Morgue SFX
 * The sound of metal drawers being opened and closed.
 * The sound of a cold room's door opening and closing.
 * The sound of dripping water.
@@ -164,7 +164,7 @@ Handwashing sink and disinfectant for maintaining cleanliness and preventing cro
 # Library
 The library is a dimly lit room filled with rows upon rows of ancient books, their leather bindings worn with age. The musty scent of paper and ink permeates the air. The walls are lined with shelves reaching up to the high ceiling, each one stacked with books of various sizes and colors. A large wooden ladder on wheels sits at the end of one aisle, allowing access to the upper shelves. A long wooden table sits in the center of the room, surrounded by comfortable looking armchairs. A few oil lamps, casting a flickering light, sit on the table, providing the only source of light in the room. The floor is made of polished stone, and the room is kept cool by the thick stone walls. A door on one side leads to a small room where the librarian works, and another door on the opposite side leads to a balcony overlooking the courtyard.
 
-## Indicative Items
+## Indicative Library Items
 * Bookshelves filled with ancient tomes and texts
 * Wooden reading tables and chairs
 * Dusty tomes and manuscripts
@@ -176,7 +176,7 @@ The library is a dimly lit room filled with rows upon rows of ancient books, the
 * Microfilm or microfiche readers
 * A card catalog system for organization.
 
-## Indicative SFX
+## Indicative Library SFX
 * Soft footsteps walking on the wooden floor.
 * Pages turning and books being moved.
 * Echoing footsteps in the cavernous stacks.
@@ -185,7 +185,7 @@ The library is a dimly lit room filled with rows upon rows of ancient books, the
 # Chapel
 The chapel is a grand and imposing structure, its high ceilings adorned with intricate frescoes depicting scenes from religious texts. The walls are lined with tall, arched windows, through which shafts of light filter in to illuminate the space. The altar sits at the front of the chapel, adorned with a large cross and candelabra. Pews made of dark wood are arranged in rows facing the altar, and a pulpit stands to the side. The floor is made of smooth stone, and the air is heavy with the smell of incense. A sense of reverence and devotion permeates the space, making it a sanctuary of peace and solitude.
 
-## Indicative Item
+## Indicative Chapel Item
 * Altar
 * Pews
 * Stained glass windows
@@ -206,7 +206,7 @@ The chapel is a grand and imposing structure, its high ceilings adorned with int
 * Bells or other noisemakers used in religious ceremonies
 * Collection box for donations
 
-## Indicative SFX
+## Indicative Chapel SFX
 * Bell ringing
 * Footsteps on stone floors
 * Echoing of footsteps
@@ -217,7 +217,7 @@ The chapel is a grand and imposing structure, its high ceilings adorned with int
 # Monastery Cells
 The Monastery Cells are a series of small, cramped rooms located within the Monastery. Each cell is sparsely furnished with a narrow bed, a small wooden desk, and a single small window that allows for minimal natural light to enter. The walls are made of cold, grey stone and are adorned with religious iconography and scripture. The door to each cell is made of thick, heavy wood and is secured with a heavy iron bolt. The floors are made of rough-hewn stone and are often damp and musty. The overall atmosphere is one of discomfort and oppression.
 
-## Indicative Items
+## Indicative Cell Items
 * Bunk beds
 * Small desks and chairs
 * Bookshelves
@@ -229,7 +229,7 @@ The Monastery Cells are a series of small, cramped rooms located within the Mona
 * Simple lighting fixtures, such as wall-mounted candles or oil lamps.
 * Simple lockers or storage trunks for personal belongings.
 
-## Indicative SFX
+## Indicative Cell SFX
 * Creaking of metal or wooden cell doors opening and closing
 * Sound of footsteps echoing in the narrow cell corridors
 * Sobs or cries of despair
@@ -241,7 +241,7 @@ The Monastery Cells are a series of small, cramped rooms located within the Mona
 # Hallways
 The hallways of the monastery are dimly lit, with flickering torches mounted on the walls casting long shadows across the stone floor. The walls are made of rough-hewn stone, with ancient tapestries and paintings hanging at intervals. The air is thick with the musty smell of age and the faint scent of incense. The sound of footsteps echoes off the walls as the protagonist makes their way through the twisting corridors, the only guidance being the occasional arrow carved into the stone pointing the way. The walls are adorned with frescoes and statues, some of them are depicting religious scenes, others are of the past Abbots of the Monastery. The halls are musty and damp, and the protagonist can hear the sound of dripping water in the distance. The feeling of claustrophobia is strong, with the high walls and low ceilings closing in on the protagonist. The light is scarce and the protagonist can only rely on the light of their flashlight to guide them.
 
-## Indicative Items
+## Indicative Hallway Items
 * Stone or concrete walls
 * Wooden or stone flooring
 * Torches or dim lighting fixtures
@@ -253,8 +253,7 @@ The hallways of the monastery are dimly lit, with flickering torches mounted on 
 * Holes or cracks in the walls or flooring
 * Staircases or elevators leading to upper levels of the monastery.
 
-## Indicative SFX
-
+## Indicative Hallway SFX
 * Echoing footsteps
 * Creaking floorboards
 * Distant chanting or prayer
@@ -265,7 +264,7 @@ The hallways of the monastery are dimly lit, with flickering torches mounted on 
 # Kitchen
 The kitchen of the monastery is a dimly lit, cavernous room. The walls are made of stone and lined with shelves filled with pots and pans, jars of spices and dried foods, and other kitchen essentials. The floor is made of cold, hard flagstones, and there's a large fireplace on one wall where a fire crackles, providing the only real source of light. The air is thick with the smell of roasting meats and baking bread. In the center of the room is a large wooden table, scarred and stained from years of use. It's surrounded by wooden chairs, some of which have been pushed aside to make room for large pots and bowls of food. Along one wall, there's a counter with a sink, where a few monks are busy washing dishes. A door leads out to a small herb garden.
 
-## Indicative Items
+## Indicative Kitchen Items
 * Large commercial oven
 * Stainless steel countertops
 * Industrial refrigerator and freezer
@@ -294,7 +293,7 @@ The kitchen of the monastery is a dimly lit, cavernous room. The walls are made 
 * A set of plates, cups, and silverware.
 * A set of industrial-grade oven mitts.
 
-## Indicative SFX
+## Indicative Kitchen SFX
 * Sizzling sounds from the stove and oven
 * The sound of running water from a sink or faucet
 * The sound of a refrigerator or freezer activating and deactivating
@@ -303,7 +302,7 @@ The kitchen of the monastery is a dimly lit, cavernous room. The walls are made 
 # Dining Room
 The dining room is a spacious chamber, with rows of long wooden tables and benches arranged in orderly fashion. The room is dimly lit by a few flickering candles, casting long shadows on the rough stone walls. The smell of incense and burning wax fills the air, creating an eerie and oppressive atmosphere. In the corner of the room, a large fireplace crackles and pops, casting a warm glow on the faces of the silent monks who sit in contemplative silence. The walls are adorned with religious tapestries and paintings, depicting scenes of martyrdom and sacrifice. The only sounds that can be heard are the soft murmur of prayers and the clinking of metal cutlery. The door to the kitchen is ajar, and the smell of cooking food wafts through.
 
-## Indicative Items
+## Indicative Dining Room Items
 * Large wooden dining table with matching chairs
 * Serving platters and dishes
 * Glassware and silverware
@@ -318,7 +317,7 @@ The dining room is a spacious chamber, with rows of long wooden tables and bench
 # Dungeon
 The dungeon is a dark and damp area located deep beneath the monastery. The walls are made of rough stone and are covered in moss and mildew. The floor is made of cold, uneven flagstones and is slick with moisture. The air is thick with the smell of damp earth and mildew. The only light in the dungeon comes from dimly glowing torches mounted on the walls, casting long shadows and flickering light. The air is thick with the sound of dripping water and the faint cries of prisoners. The dungeon is divided into cells, each one with a heavy iron door and a small window, through which the prisoners can be seen and heard. The cells are damp, cold and infested with rats. The dungeon is a place of fear, despair and hopelessness.
 
-## Indicative Items
+## Indicative Dungeon Items
 * Rusty metal bars on the cell doors
 * Stone walls and flooring
 * Torches mounted on the walls for lighting
@@ -330,7 +329,7 @@ The dungeon is a dark and damp area located deep beneath the monastery. The wall
 * Water drip sound effect
 * Skeletons or other bones scattered throughout the dungeon.
 
-## Indicative SFX
+## Indicative Dungeon SFX
 * Echoing footsteps on stone floors
 * Creaking metal doors and chains
 * Distant screams or moans
@@ -344,7 +343,7 @@ The dungeon is a dark and damp area located deep beneath the monastery. The wall
 # Guest Quarters
 The guest quarters are located on the upper floors of the monastery, away from the main living areas of the monks. The rooms are sparsely furnished with only a small bed, a writing desk, and a simple wardrobe for storage. The walls are made of rough stone, and the floors are covered in plain, worn carpets. The windows are small and arched, letting in a limited amount of light. The atmosphere is quiet and contemplative, with a sense of isolation and detachment from the outside world.
 
-## Indicative Items
+## Indicative Guest Quarters Items
 * Bed frames and mattresses
 * Nightstands
 * Lamps
@@ -356,7 +355,7 @@ The guest quarters are located on the upper floors of the monastery, away from t
 * Fresh linens and towels
 * Soap, shampoo, and other toiletries for guests to use.
 
-## Indicative SFX
+## Indicative Guest Quarters SFX
 * Creaky floorboards or footsteps to indicate movement within the guest quarters.
 * Ambient background noise such as birds chirping or wind blowing to add a natural atmosphere.
 * The sound of a door opening and closing to indicate when the protagonist enters or exits the guest quarters.
