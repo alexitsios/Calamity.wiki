@@ -1,30 +1,30 @@
 The entire story takes place in a monastery on a remote / isolated island. Here’s a list with a short description of all the locations:
 
-**Incinerator**: A room where bodies are disposed of through burning, often connected to a morgue or laboratory.
+* **Incinerator**: A room where bodies are disposed of through burning, often connected to a morgue or laboratory.
 
-**Cemetery**: A small area where the remains of important figures within the monastery are buried.
+* **Cemetery**: A small area where the remains of important figures within the monastery are buried.
 
-**Warehouse**: A room or series of rooms where supplies and materials are stored.
+* **Warehouse**: A room or series of rooms where supplies and materials are stored.
 
-**Laboratory**: A room or series of rooms where scientific research and experimentation is conducted.
+* **Laboratory**: A room or series of rooms where scientific research and experimentation is conducted.
 
-**Morgue**: A room where corpses are stored and examined.
+* **Morgue**: A room where corpses are stored and examined.
 
-**Library**: A room where books, manuscripts, and other historical documents are kept.
+* **Library**: A room where books, manuscripts, and other historical documents are kept.
 
-**Chapel**: A room where religious services are held and where artifacts and relics are displayed.
+* **Chapel**: A room where religious services are held and where artifacts and relics are displayed.
 
-**Monastery Cells**: Rooms where the monks or other inhabitants of the monastery would sleep.
+* **Monastery Cells**: Rooms where the monks or other inhabitants of the monastery would sleep.
 
-**Hallways**: Connecting corridors that lead between different areas of the monastery.
+* **Hallways**: Connecting corridors that lead between different areas of the monastery.
 
-**Kitchen**: A room where meals are prepared and stored.
+* **Kitchen**: A room where meals are prepared and stored.
 
-**Dining room**: A big room where the meals are served in long benches.
+* **Dining room**: A big room where the meals are served in long benches.
 
-**Dungeon**: A dark and damp area where prisoners were held.
+* **Dungeon**: A dark and damp area where prisoners were held.
 
-**Guest quarters**: A place where visitors were received and accommodated.
+* **Guest quarters**: A place where visitors were received and accommodated.
 
 NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS AND LEVEL DESIGNERS ARE TO DECIDE WHAT IS TO BE CREATED.
 
