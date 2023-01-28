@@ -237,8 +237,6 @@ How is exploration encouraged?
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
 |Magazines|Reception|A stack of magazines on the reception table|prop_magazines.fbx|
 |Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx|Adrian|
-|Wood Cross|Cemetery|A wooden cross that lays on a grave|prop_wood_cross.fbx|Adrian|
-|Big Tombstone|Cemetery|A larger tombstone with a small angel design|prop_big_tombstone.fbx|Adrian|
 |Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|Adrian|
 |Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|Adrian|
 |Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|Adrian|
