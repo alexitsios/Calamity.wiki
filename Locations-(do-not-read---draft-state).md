@@ -1,17 +1,31 @@
 The entire story takes place in a monastery on a remote / isolated island. Here’s a list with a short description of all the locations:
+
 **Incinerator**: A room where bodies are disposed of through burning, often connected to a morgue or laboratory.
+
 **Cemetery**: A small area where the remains of important figures within the monastery are buried.
+
 **Warehouse**: A room or series of rooms where supplies and materials are stored.
+
 **Laboratory**: A room or series of rooms where scientific research and experimentation is conducted.
+
 **Morgue**: A room where corpses are stored and examined.
+
 **Library**: A room where books, manuscripts, and other historical documents are kept.
+
 **Chapel**: A room where religious services are held and where artifacts and relics are displayed.
+
 **Monastery Cells**: Rooms where the monks or other inhabitants of the monastery would sleep.
+
 **Hallways**: Connecting corridors that lead between different areas of the monastery.
+
 **Kitchen**: A room where meals are prepared and stored.
+
 **Dining room**: A big room where the meals are served in long benches.
+
 **Dungeon**: A dark and damp area where prisoners were held.
+
 **Guest quarters**: A place where visitors were received and accommodated.
+
 # Incinerator 
 The incinerator is a dimly lit, cavernous room with thick, concrete walls. The air is thick with the smell of smoke and ash, and the sound of crackling flames can be heard in the background. In the center of the room stands a large, industrial furnace, its door open and revealing the raging inferno inside. Around the furnace, there are several metal carts filled with debris, including charred bones and scraps of cloth. The floor is slick with a mixture of ash and soot, and the walls are blackened with smoke. The only source of light comes from a few flickering fluorescents overhead, giving everything an eerie, ghostly quality. The door of the room is made of metal and it is locked, you need a key to open it. you are trapped in this room and you have to find a way out.
 
