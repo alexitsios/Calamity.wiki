@@ -237,10 +237,12 @@ How is exploration encouraged?
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
 |Magazines|Reception|A stack of magazines on the reception table|prop_magazines.fbx|
 |Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx|Adrian|
+|Cross Tombstone|Cemetery|A different tombstone design with a cross|prop_cross_tombstone.fbx|Adrian|
 |Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|Adrian|
 |Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|Adrian|
 |Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|Adrian|
 |Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|Esso|
+|Grave|Cemetery|Graves in front of the tombstones|prop_grave.fbx|Adrian|
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
 |Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
 |Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
