@@ -318,6 +318,11 @@ The dining room is a spacious chamber, with rows of long wooden tables and bench
 * A sideboard or credenza for holding and serving food
 * A large kitchen window or skylight to let in natural light.
 
+## Indicative Dining Room SFX 
+* The sound of a fire crackling in a fireplace (if present)
+* The sound of footsteps on the hard floor
+* The sound of a door creaking open and closing
+
 # Dungeon
 The dungeon is a dark and damp area located deep beneath the monastery. The walls are made of rough stone and are covered in moss and mildew. The floor is made of cold, uneven flagstones and is slick with moisture. The air is thick with the smell of damp earth and mildew. The only light in the dungeon comes from dimly glowing torches mounted on the walls, casting long shadows and flickering light. The air is thick with the sound of dripping water and the faint cries of prisoners. The dungeon is divided into cells, each one with a heavy iron door and a small window, through which the prisoners can be seen and heard. The cells are damp, cold and infested with rats. The dungeon is a place of fear, despair and hopelessness.
 
