@@ -118,7 +118,9 @@ Athena was a highly respected revered mother in the Theoris Organization, who wa
 Athena was weakened and for the most part remained dormant, till she heard from one of her old subordinates (and scientist) that her daughter was deemed unworthy, was killed, and sent to the incinerator. Enraged and determined to take her revenge, Athena uses the last remnants of her powers to release herself, killing the scientists and releasing the parasites in the monastery.
 
 Inspirational references:
+
 https://static.wikia.nocookie.net/residentevil/images/1/1b/ChrisAFull.png/revision/latest?cb=20210523144246
+
 ![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
 
 
