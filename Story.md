@@ -52,6 +52,15 @@ The parasites are not limited to infecting humans, they can also infect animals 
 
 Theoris created the parasites as a means of achieving immortality, using them to transfer their consciousness into new host bodies and evade death. 
 
+### Behaviors of the Parasites
+
+**Movement & Animation:**
+* They run when they see the player.
+* When the player character runs, she can outpace the parasites.
+
+**Combat:**
+* The parasites try to avoid and escape the player character because they can't harm her.
+
 Inspirational references:
 
 https://www.deviantart.com/sketchytrav/art/Mushroom-creature-color-flatweb-363364033
@@ -80,6 +89,17 @@ https://lparchive.org/Parasite-Eve-2/Update%2005/3-capture_18072011_202940.jpg
 
 ## The Mutant Dog
 The infected dogs often exhibit physical mutations and changes in behavior. They may have increased strength, enhanced senses, and altered appearances such as increased size, altered limb structure, and a distorted snout or jaw. The infection also causes the dogs to become more aggressive and savage, often attacking and killing other animals and humans on sight. Despite their dangerous nature, the Organization sees the infected dogs as important components in their experiments, as they believe that the merging of animal and human brains will provide valuable insights into the development of the singularity. As a result, the infected dogs are often kept in controlled environments for observation and experimentation.
+
+### Behaviors of the Mutant Dogs
+
+**Movement & Animation:**
+* Their speed when walking is like that of a normal dog.
+* They walk on four legs.
+* When they spot a player, they start running.
+* They run fast, outpacing the player.
+
+**Combat:**
+* Bite attack while running and jumping at the player.
 
 Inspirational references:
 
