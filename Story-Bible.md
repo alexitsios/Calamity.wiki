@@ -113,9 +113,18 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 # NPCs
 
 ## Athena
+Type: Ally
+
 Athena was a highly respected revered mother in the Theoris Organization, who was in charge of the monastery. Despite her high standing, Athena had a secret – she had a secret relationship with a dark-skinned man, which was considered impure by the Organization's standards. Athena became pregnant eventually by that man. When Cassandra turned 6, Athena's subordinates had enough about her and rebelled against her. They imprisoned Athena in the laboratory and dungeon of the monastery and kept her there as a lab rat. Meanwhile, Cassandra was taken and raised in the same monastery, completely unaware of her mother's existence.
 
 Athena was weakened and for the most part remained dormant, till she heard from one of her old subordinates (and scientist) that her daughter was deemed unworthy, was killed, and sent to the incinerator. Enraged and determined to take her revenge, Athena uses the last remnants of her powers to release herself, killing the scientists and releasing the parasites in the monastery.
+
+Note: This character appears only in cutscenes or as stationary giving quests to Cassandra.
+
+### Behaviors of the Bear
+
+**Movement & Animation:**
+* Walks and runs on two feet.
 
 Inspirational references:
 
@@ -125,6 +134,8 @@ https://static.wikia.nocookie.net/residentevil/images/1/1b/ChrisAFull.png/revisi
 
 
 ## Dr. Laios (the bear)
+Type: Ally
+
 DR. Laios is a brilliant scientist widely recognized and respected for his groundbreaking research in the field of parasitology. Driven by curiosity and a passion for discovery, he never rested on his laurels and continued to push the boundaries of what is thought possible.
 
 Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping it a secret from the Organization as this is considered heresy.
@@ -133,11 +144,22 @@ During the incident, Laios is gravely wounded by the infected. Desperate to save
 
 He uses a shotgun and has a backpack with him.
 
+### Behaviors of the Bear
+
+**Movement & Animation:**
+* Walks and runs on two feet.
+* A normal human can outpace him.
+
+**Combat:**
+* Taking aim and shooting with a shotgun.
+* Claw hit with the left hand.
+
 Inspirational references:
 
 https://townsquare.media/site/622/files/2010/04/biomegabear.jpg
 
 ## Acolytes
+Type: neutral
 
 Various characters who are devoted to the general cause of Theoris cause or revered mothers, often serving as scientists, helpers, or henchmen, carrying out day-to-day duties. The acolytes can be found in various areas of the game, and when the Parasites find them, they infect them.
 
