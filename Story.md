@@ -123,3 +123,9 @@ DR. Laios is a brilliant scientist widely recognized and respected for his groun
 Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping it a secret from the Organization as this is considered heresy.
 
 During the incident, Laios is gravely wounded by the infected. Desperate to save himself, Laios uses one of the parasites he has studied and controlled to transfer his mind into it, then infests a bear from his lab for strength and resilience, hoping to escape.
+
+He uses a shotgun and has a backpack with him.
+
+Inspirational references:
+
+https://townsquare.media/site/622/files/2010/04/biomegabear.jpg
