@@ -156,18 +156,18 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
 ## Indicative Morgue Items
-Stainless steel autopsy table with drains and a hinged section for easy removal of organs
-Various surgical instruments such as scalpels, scissors, and forceps
-Mortuary refrigerator or freezer for storing bodies
-X-ray machine for examining bodies
-Embalming tools such as embalming fluid and needles for injection
-Identification tags and toe tags
-Personal protective equipment such as gloves, face masks, and gowns
-Body bags and shrouds for transport of remains
-Scale for weighing organs or bodies
-Computer with mortuary software for recording information and tracking bodies
-Security camera and alarm system
-Handwashing sink and disinfectant for maintaining cleanliness and preventing cross-contamination.
+* Stainless steel autopsy table with drains and a hinged section for easy removal of organs
+* Various surgical instruments such as scalpels, scissors, and forceps
+* Mortuary refrigerator or freezer for storing bodies
+* X-ray machine for examining bodies
+* Embalming tools such as embalming fluid and needles for injection
+* Identification tags and toe tags
+* Personal protective equipment such as gloves, face masks, and gowns
+* Body bags and shrouds for transport of remains
+* Scale for weighing organs or bodies
+* Computer with mortuary software for recording information and tracking bodies
+* Security camera and alarm system
+* Handwashing sink and disinfectant for maintaining cleanliness and preventing cross-contamination.
 
 ## Indicative Morgue SFX
 * The sound of metal drawers being opened and closed.
