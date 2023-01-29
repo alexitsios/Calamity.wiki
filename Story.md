@@ -109,6 +109,11 @@ https://alessandrobaldasseroni.com/#/habor-space-goblins/
 
 # Player Character (Cassandra)
 
+
 # NPCs
 
 ## Athena
+
+Athena was a highly respected revered mother in the Theoris Organization, who was in charge of the monastery. Despite her high standing, Athena had a secret – she had a secret relationship with a dark-skinned man, which was considered impure by the Organization's standards. Athena became pregnant eventually by that man. When Cassandra turned 6, Athena's subordinates had enough about her and rebelled against her. They imprisoned Athena in the laboratory and dungeon of the monastery and kept her there as a lab rat. Meanwhile, Cassandra was taken and raised in the same monastery, completely unaware of her mother's existence.
+
+Athena was weakened and for the most part remained dormant, till she heard from one of her old subordinates (and scientist) that her daughter was deemed unworthy, was killed, and sent to the incinerator. Enraged and determined to take her revenge, Athena uses the last remnants of her powers to release herself, killing the scientists and releasing the parasites in the monastery.
