@@ -230,7 +230,7 @@ How is exploration encouraged?
 |----------|-------|-----------|---------|------|
 |Oil Tank|Used in the oil tanker room|An oil container|prop_oil_Tank.fbx|Dimitris|
 |Pipe 1|Used in the oil tanker room|A long pipe|prop_pipe1.fbx|Dimitris|
-|Pipe 2|Used in the oil tanker room|A small length pipe with another one attached to the side|prop_pipe2.fbx|Dimitris|
+|Pipe 2|Used in the oil tanker room|A small length pipe an end attached|prop_pipe2.fbx|Dimitris|
 |Locker|Incinerator Square|Simply a locker that was requested from the old list|prop_locker.fbx|Dimitris|
 |Wall Light|Incinerator Square|A prop that can be used on a wall for lightning|prop_wall_light.fbx|Dimitris|
 |Door1|Incinerator Square|A door prop|prop_door1.fbx|Dimitris|
