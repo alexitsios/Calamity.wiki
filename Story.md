@@ -61,6 +61,17 @@ https://www.deviantart.com/typocity/art/Parasite-110799393
 ## The Infected
 The infected, also known as the "hive-mind controlled," are individuals who have been overtaken by the parasites. They have lost control of their own minds and bodies, with the parasites controlling their actions and movements. They have become aggressive and violent, attacking any uninfected individuals they come across. Their physical appearance changes, becoming twisted and distorted as the parasites take over. They may have elongated limbs, sharp claws, and an enlarged jaw or maw for biting and attacking. They may also have additional eyes or sensory organs, as the parasites use these to better control their host. The infected are also able to move at a much faster speed and are much stronger than normal humans, making them a formidable enemy for the protagonist. They also exhibit some level of intelligence, as they can coordinate and cooperate to achieve the objectives of the hive-mind.
 
+### Behaviors of the Infected
+
+**Movement & Animation:**
+* They walk sluggishly on two legs when walking slowly.
+* They run fast on four legs, outpacing the player.
+
+**Combat:**
+* Claw attack (one or two consecutive hits)
+* Headbutt when running and crashing on the player
+* Biting, using their maw. This causes the player poisoning along with dmg.
+
 Inspirational references:
 
 https://www.pinterest.com/pin/702491241845107816/
