@@ -59,7 +59,6 @@ https://www.deviantart.com/sketchytrav/art/Mushroom-creature-color-flatweb-36336
 https://www.deviantart.com/typocity/art/Parasite-110799393
 
 ## The Infected
-
 The infected, also known as the "hive-mind controlled," are individuals who have been overtaken by the parasites. They have lost control of their own minds and bodies, with the parasites controlling their actions and movements. They have become aggressive and violent, attacking any uninfected individuals they come across. Their physical appearance changes, becoming twisted and distorted as the parasites take over. They may have elongated limbs, sharp claws, and an enlarged jaw or maw for biting and attacking. They may also have additional eyes or sensory organs, as the parasites use these to better control their host. The infected are also able to move at a much faster speed and are much stronger than normal humans, making them a formidable enemy for the protagonist. They also exhibit some level of intelligence, as they can coordinate and cooperate to achieve the objectives of the hive-mind.
 
 Inspirational references:
@@ -69,7 +68,7 @@ https://www.pinterest.com/pin/702491241845107816/
 https://lparchive.org/Parasite-Eve-2/Update%2005/3-capture_18072011_202940.jpg
 
 ## The Mutant Dog
-
+The infected dogs often exhibit physical mutations and changes in behavior. They may have increased strength, enhanced senses, and altered appearances such as increased size, altered limb structure, and a distorted snout or jaw. The infection also causes the dogs to become more aggressive and savage, often attacking and killing other animals and humans on sight. Despite their dangerous nature, the Organization sees the infected dogs as important components in their experiments, as they believe that the merging of animal and human brains will provide valuable insights into the development of the singularity. As a result, the infected dogs are often kept in controlled environments for observation and experimentation.
 
 # Player Character (Cassandra)
 
