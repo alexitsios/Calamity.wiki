@@ -1,4 +1,4 @@
-# Overview
+# Summary
 
 In the game, the player takes on the role of Cassandra, an Unworthy One, who is a failed experiment of Theoris. She wakes up in the incinerator with no memory of her past and must escape while trying to uncover the truth about her past and the organization's plans. Along the way, she discovers that she is the "Ultimate Being" that Theoris has been trying to breed, and her powers and abilities far surpass those of the other members of the organization.
 
