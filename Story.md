@@ -70,6 +70,10 @@ https://lparchive.org/Parasite-Eve-2/Update%2005/3-capture_18072011_202940.jpg
 ## The Mutant Dog
 The infected dogs often exhibit physical mutations and changes in behavior. They may have increased strength, enhanced senses, and altered appearances such as increased size, altered limb structure, and a distorted snout or jaw. The infection also causes the dogs to become more aggressive and savage, often attacking and killing other animals and humans on sight. Despite their dangerous nature, the Organization sees the infected dogs as important components in their experiments, as they believe that the merging of animal and human brains will provide valuable insights into the development of the singularity. As a result, the infected dogs are often kept in controlled environments for observation and experimentation.
 
+Inspirational references:
+
+https://alessandrobaldasseroni.com/#/habor-space-goblins/
+
 # Player Character (Cassandra)
 
 # NPCs
