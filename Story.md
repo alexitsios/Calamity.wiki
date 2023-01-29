@@ -32,3 +32,21 @@ As a result, certain members, particularly those who were considered "unworthy" 
 These dogmas shaped the organization from the ground up, leading the organization to have a neo-Nazi approach even to this day.
 The organization is divided into two main groups, the Sisters and the Reverend Mothers. The Sisters are trained to have special abilities and are responsible for carrying out certain tasks within the organization. The Reverend Mothers, on the other hand, are the leaders and elders of the organization. They are even more powerful than the Sisters and have extra abilities that give them even more control over the organization.
 The ultimate goal of Theoris is to save humanity from itself by pushing it forward into a new age of greatness. They believe that by creating this new kind of human being, they can achieve this goal. However, their methods are controversial, and not everyone within the organization agrees with their methods.
+
+# Creatures
+
+## The Hunter
+
+## The Thing
+
+## The Parasite
+
+## The Infected
+
+## The Mutant Dog
+
+# Characters
+
+## Cassandra
+
+## Athena
