@@ -177,19 +177,15 @@ https://i.international.la-croix.com/550x0/prod/uploads/news/2021/06/what-is-an-
 # Weapons
 
 ## Combat Knife
-**Cosmetic suggestions:**
 * The knife has a silver shiny edge on its cutting side.
+* In the reference image of GERBER MARK II you may see the product name on the knife bottom of the blade. The name of "D. Marquez Combat Knife Jet-9" is written horizontally, in the middle of the blade (the part with the comb-like edges), and in much smaller letters. 
 
-![image](https://user-images.githubusercontent.com/92845232/213102184-628360a0-8033-4ce6-9fc2-9989156d279f.png)
-  
-* In the reference image of GERBER MARK II you may see the product name on the knife bottom of the blade. I am thinking of having the name of "D. Marquez Combat Knife Jet-9" written in horizontal, in middle of the blade (the part with the comb-like edges), and in much smaller letters.  
+Inspirational references:
+
+https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337.jpg
 
 ## Basic Pistol
-**Cosmetic suggestions:**
-* First of all, here is a map of all the parts of a pistol to refer to, in case you are not well versed with gun parts.
-![image](https://user-images.githubusercontent.com/92845232/212819839-da81986f-7431-4b4b-9841-1e84d1604a82.png)
-
-* The pistol is a semi-automatic pistol resembling closely to the real life SIG Sauer P226. Though the Disassembly lever resembles much closely to the above image than that of SIG Sauer P226. 
+* The pistol is a semi-automatic pistol resembling closely to the real-life SIG Sauer P226. 
 ![image](https://user-images.githubusercontent.com/92845232/212819763-12cc23b5-d1da-4854-abd3-04da214605d8.png)
 
 * At the grip of the pistol, which is a little scratched (considering it was picked up by Cassandra from a dead body, and the overall vibe of the area where she is supposed to get her first weapon from seems to have gone through a lot of destructions. So having few scratch marks on the pistol might not be a bad idea), we can make out a "THEORIS" logo.
