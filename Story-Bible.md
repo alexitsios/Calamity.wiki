@@ -124,7 +124,7 @@ https://static.wikia.nocookie.net/residentevil/images/1/1b/ChrisAFull.png/revisi
 ![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
 
 
-## Dr. Laios
+## Dr. Laios (the bear)
 DR. Laios is a brilliant scientist widely recognized and respected for his groundbreaking research in the field of parasitology. Driven by curiosity and a passion for discovery, he never rested on his laurels and continued to push the boundaries of what is thought possible.
 
 Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping it a secret from the Organization as this is considered heresy.
