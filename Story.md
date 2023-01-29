@@ -43,7 +43,7 @@ The parasites have central significance to the story and general lore of the gam
 
 ## The Thing (Boss)
 
-## The Parasite
+## The Parasites
 The parasites are highly intelligent and work together to achieve their goal of infecting and controlling a host. They are able to communicate with each other telepathically, allowing them to coordinate their attacks and take over their host as quickly and efficiently as possible. They can manipulate the host's body to suit their needs, causing them to mutate and become more monstrous in appearance. 
 
 They are also able to reproduce quickly, creating new parasites to infect new hosts. This allows them to spread rapidly and infect multiple people at once.
