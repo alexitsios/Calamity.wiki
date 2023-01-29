@@ -2,6 +2,10 @@
 
 In the game, the player takes on the role of Cassandra, an Unworthy One, who is a failed experiment of Theoris. She wakes up in the incinerator with no memory of her past and must escape while trying to uncover the truth about her past and the organization's plans. Along the way, she discovers that she is the "Ultimate Being" that Theoris has been trying to breed, and her powers and abilities far surpass those of the other members of the organization.
 
+As Cassandra tries to escape the monastery, she encounters various challenges and obstacles such as mutated creatures created by the Helios Cells. She must use her powers and abilities to fight or evade these obstacles as she makes her way through different locations such as a laboratory, a dungeon, and an incinerator.
+
+The game features a mix of exploration, combat, and puzzle-solving. The player will have to make choices that affect the outcome of the story and the fate of the other Unworthy Ones.
+
 # Lore
 The following section includes lore about the story of the game.
 
