@@ -136,3 +136,5 @@ He uses a shotgun and has a backpack with him.
 Inspirational references:
 
 https://townsquare.media/site/622/files/2010/04/biomegabear.jpg
+
+## Acolytes
