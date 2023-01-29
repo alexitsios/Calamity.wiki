@@ -33,6 +33,10 @@ These dogmas shaped the organization from the ground up, leading the organizatio
 The organization is divided into two main groups, the Sisters and the Reverend Mothers. The Sisters are trained to have special abilities and are responsible for carrying out certain tasks within the organization. The Reverend Mothers, on the other hand, are the leaders and elders of the organization. They are even more powerful than the Sisters and have extra abilities that give them even more control over the organization.
 The ultimate goal of Theoris is to save humanity from itself by pushing it forward into a new age of greatness. They believe that by creating this new kind of human being, they can achieve this goal. However, their methods are controversial, and not everyone within the organization agrees with their methods.
 
+## The parasites
+
+The parasites have central significance to the story and general lore of the game. Some Theoris scholars and scientists, disappointed by the lack of results from the selective breeding process, started believing that the ultimate goal of evolution is the creation of a singular entity that will possess all knowledge and power, effectively becoming a god-like being. This opinion gained popularity, and in the last two decades of the Organization's history, they started shifting their focus from the selective breeding approach --although this program is still continuing. Most Theoris scholars and scientsts believe that the parasites are a step towards this goal, as they can merge multiple brains together to create a hive mind that will possess the knowledge and experiences of all its hosts. These scholars also believe that the infected, with their monstrous forms, are the next step in human evolution, as they possess heightened strength and senses. Theoris and its followers believe that by merging all human brains together into a singular entity, they will be able to achieve true enlightenment and transcend the limitations of the human form. They believe that the singularity will be the ultimate messianic figurehead, leading humanity toward a new age of prosperity and enlightenment.
+
 # Creatures
 
 ## The Hunter (Boss)
@@ -40,8 +44,25 @@ The ultimate goal of Theoris is to save humanity from itself by pushing it forwa
 ## The Thing (Boss)
 
 ## The Parasite
+The parasites are highly intelligent and work together to achieve their goal of infecting and controlling a host. They are able to communicate with each other telepathically, allowing them to coordinate their attacks and take over their host as quickly and efficiently as possible. They can manipulate the host's body to suit their needs, causing them to mutate and become more monstrous in appearance. 
+
+They are also able to reproduce quickly, creating new parasites to infect new hosts. This allows them to spread rapidly and infect multiple people at once.
+
+The parasites are not limited to infecting humans, they can also infect animals and even plants to create monstrous versions of them. The most effective way to kill the parasites is by fire.
+
+Theoris created the parasites as a means of achieving immortality, using them to transfer their consciousness into new host bodies and evade death. 
+
+Inspirational references:
+https://www.deviantart.com/sketchytrav/art/Mushroom-creature-color-flatweb-363364033
+https://www.deviantart.com/typocity/art/Parasite-110799393
 
 ## The Infected
+
+The infected, also known as the "hive-mind controlled," are individuals who have been overtaken by the parasites. They have lost control of their own minds and bodies, with the parasites controlling their actions and movements. They have become aggressive and violent, attacking any uninfected individuals they come across. Their physical appearance changes, becoming twisted and distorted as the parasites take over. They may have elongated limbs, sharp claws, and an enlarged jaw or maw for biting and attacking. They may also have additional eyes or sensory organs, as the parasites use these to better control their host. The infected are also able to move at a much faster speed and are much stronger than normal humans, making them a formidable enemy for the protagonist. They also exhibit some level of intelligence, as they can coordinate and cooperate to achieve the objectives of the hive-mind.
+
+Inspirational references
+https://www.pinterest.com/pin/702491241845107816/
+https://lparchive.org/Parasite-Eve-2/Update%2005/3-capture_18072011_202940.jpg
 
 ## The Mutant Dog
 
