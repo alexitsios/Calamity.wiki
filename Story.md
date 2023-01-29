@@ -108,7 +108,7 @@ Inspirational references:
 https://alessandrobaldasseroni.com/#/habor-space-goblins/
 
 # Player Character (Cassandra)
-
+Cassandra grew up in the Theoris Organization's monastery, raised by the organization's leaders. She was told that her parents had died, but never learned the truth about her mother Athena. She was viewed as a messianic figurehead, but the Theoris Organization considered her impure due to her skin color, and never considered that she could be the  messianic figurehead or "Ultimate Being."
 
 # NPCs
 
