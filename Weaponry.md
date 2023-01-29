@@ -12,16 +12,6 @@ For any questions, you can ask me via DM or mention me on the server @baha
 * While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
 * While Cass is in an attack state pressing the "Z" button (O for the controller) reloads the equipped gun
 
-# Pyrokinesis 
-* The only type of somewhat "superpower" that is in the game. Is only seen in cutscenes for the first one or two episodes and becomes available later on.
-* It is not a power to be exploited or spammed, as every time Cassandra use it, she becomes extremely vulnerable for a while, as one attack could kill her. It will take a few seconds for her health to regenerate, or her to be able to use the power. In said time, the enemy could launch another attack her and kill her instantly. So it is advisable to switch back to weapons in case the player uses it. 
-* It would also be utilized to burn down thicker goo or ropes around unreachable areas.   
-* Every time Cassandra needs to use it, she will have to go to inventory, and unequip any weapon that she possess. Then she use to press the same button for aim (eg, R1), which will make Cassandra aim from her hand, and then HOLD the shoot button (eg, X) for a set amount of time (during which she would also be left vulnerable), and it will burn its target at cost of Cassandra becoming temporarily vulnerable to attacks.
-* This attack, when utilized correctly will deal a lot of damage to enemies, so outside of environmental puzzle, it is advisable to only use it as a last resort. 
-* Cassandra doesn't shoot fire out of her btw, basically whomever she aims at for a while, spontaneously catches fire. Smaller enemies may die at this, but more larger and tougher enemies, if at full health, will survive it at a cost of health dmg. Again she would have to keep her aim steady at that thing for a while, without getting hit, in order for it to go through.
-* So the animation will go something like this. An unequipped, empty handed Cassandra aims her right hand at the enemy -> The player has to hold the aim and fire button for a while, during which you can see her arms shaking -> The enemy aimed would have smoke raising on it show the aimed target -> When the attack button has been held for a while, Cassandra will let out a 'ha' or some other sort of yell from her mouth and it will burn the creature.
-   
-
 # Weapons
 ## Combat Knife
 **Fictional Name:** D. Marquez Combat Knife Jet-9
