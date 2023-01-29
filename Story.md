@@ -57,9 +57,11 @@ Theoris created the parasites as a means of achieving immortality, using them to
 **Movement & Animation:**
 * They run when they see the player.
 * When the player character runs, she can outpace the parasites.
+* Jumping to escape or infect normal humans.
 
 **Combat:**
 * The parasites try to avoid and escape the player character because they can't harm her.
+* The parasites infect a human or animal by attaching themselves at the back of the head, transforming them into The Infected.
 
 Inspirational references:
 
