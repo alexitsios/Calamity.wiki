@@ -113,7 +113,13 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 # NPCs
 
 ## Athena
-
 Athena was a highly respected revered mother in the Theoris Organization, who was in charge of the monastery. Despite her high standing, Athena had a secret – she had a secret relationship with a dark-skinned man, which was considered impure by the Organization's standards. Athena became pregnant eventually by that man. When Cassandra turned 6, Athena's subordinates had enough about her and rebelled against her. They imprisoned Athena in the laboratory and dungeon of the monastery and kept her there as a lab rat. Meanwhile, Cassandra was taken and raised in the same monastery, completely unaware of her mother's existence.
 
 Athena was weakened and for the most part remained dormant, till she heard from one of her old subordinates (and scientist) that her daughter was deemed unworthy, was killed, and sent to the incinerator. Enraged and determined to take her revenge, Athena uses the last remnants of her powers to release herself, killing the scientists and releasing the parasites in the monastery.
+
+## Dr. Laios
+DR. Laios is a brilliant scientist widely recognized and respected for his groundbreaking research in the field of parasitology. Driven by curiosity and a passion for discovery, he never rested on his laurels and continued to push the boundaries of what is thought possible.
+
+Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping it a secret from the Organization as this is considered heresy.
+
+During the incident, Laios is gravely wounded by the infected. Desperate to save himself, Laios uses one of the parasites he has studied and controlled to transfer his mind into it, then infests a lab bear for strength and resilience, hoping to escape.
