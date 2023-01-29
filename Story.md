@@ -35,9 +35,9 @@ The ultimate goal of Theoris is to save humanity from itself by pushing it forwa
 
 # Creatures
 
-## The Hunter
+## The Hunter (Boss)
 
-## The Thing
+## The Thing (Boss)
 
 ## The Parasite
 
