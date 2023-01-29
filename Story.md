@@ -6,7 +6,7 @@ As Cassandra tries to escape the monastery, she encounters various challenges an
 
 The game features a mix of exploration, combat, and puzzle-solving. The player will have to make choices that affect the outcome of the story and the fate of the other Unworthy Ones.
 
-# Lore
+# General Lore
 The following section includes lore about the story of the game.
 
 ## Helios Cells
