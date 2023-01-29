@@ -14,6 +14,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
 
 # Weapons
 ## Combat Knife
+![image (3)](https://user-images.githubusercontent.com/69505363/215360513-f34d4be0-6e40-4497-98b3-29f7a34e9f9c.png)
 **Fictional Name:** D. Marquez Combat Knife Jet-9
 
 **Real-life counterpart (for artist reference):**  GERBER MARK II FIXED BLADE KNIFE
@@ -33,6 +34,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
 
  
 ## Basic Pistol
+![image (4)](https://user-images.githubusercontent.com/69505363/215360575-018cb137-ee82-4022-a792-5b6e044e052d.png)
 **Fictional Name:** T-9 Aprodhite P-026
 
 **Real Life Counterpart (for artist reference):** SIG Sauer P226 (Germany/Switzerland)
@@ -51,6 +53,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
 * If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ## Shotgun
+![image (1)](https://user-images.githubusercontent.com/69505363/215360713-c4c47b9c-1a3d-49b0-894e-e09a6b5c4e42.png)
 **Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
 
 **Real life counterpart(for artist reference):** Mossberg 590 shotgun 12 gauge (see the image below)
@@ -72,6 +75,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
 * If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ## Submachine Gun
+![image](https://user-images.githubusercontent.com/69505363/215360725-ba314b6a-4b5b-4b3f-a1fe-96776da2e3f2.png)
 **Fictional Name:** Dame Tusad MT sub-90
 
 **Real-life counterpart (for artist reference):** MP40 submachine gun
@@ -93,6 +97,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
 * Holding "C" ("X") will keep firing the submachine gun continuously.
  
 ## Flamethrower
+![image (2)](https://user-images.githubusercontent.com/69505363/215360731-688043d7-d0f7-4d1b-b9b2-0f754150516a.png)
 **Fictional Name:** U Sam 1591
 
 **Real life counterpart (for artist reference):** M2-2 flamethrower
