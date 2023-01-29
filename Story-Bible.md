@@ -138,3 +138,16 @@ Inspirational references:
 https://townsquare.media/site/622/files/2010/04/biomegabear.jpg
 
 ## Acolytes
+
+Various characters who are devoted to the general cause of Theoris cause or revered mothers, often serving as scientists, helpers, or henchmen, carrying out day-to-day duties. The acolytes can be found in various areas of the game, and when the Parasites find them, they infect them.
+
+### Behaviors of the Acolytes
+
+**Movement & Animation:**
+* Their speed when walking is like that of a normal human.
+* When they spot an enemy, such as the parasites, they try to escape.
+* When the parasites attack them, they try to pull them apart but fail and transform into the Infected.
+
+Inspirational references:
+
+https://i.international.la-croix.com/550x0/prod/uploads/news/2021/06/what-is-an-acolyte-14431-44.jpeg
