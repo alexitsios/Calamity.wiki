@@ -45,8 +45,8 @@ The ultimate goal of Theoris is to save humanity from itself by pushing it forwa
 
 ## The Mutant Dog
 
-# Characters
+# Player Character (Cassandra)
 
-## Cassandra
+# NPCs
 
 ## Athena
