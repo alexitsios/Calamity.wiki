@@ -102,6 +102,7 @@ For any questions, you can ask me via DM or mention me on the server @baha
  
 ## Flamethrower
 ![image (2)](https://user-images.githubusercontent.com/69505363/215360731-688043d7-d0f7-4d1b-b9b2-0f754150516a.png)
+
 **Fictional Name:** U Sam 1591
 
 **Real life counterpart (for artist reference):** M2-2 flamethrower
