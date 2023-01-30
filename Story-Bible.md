@@ -174,6 +174,7 @@ Inspirational references:
 https://i.international.la-croix.com/550x0/prod/uploads/news/2021/06/what-is-an-acolyte-14431-44.jpeg
 
 # Weapons
+_The weapons section was written by Pseudo64_
 
 ## Combat Knife
 * The knife has a silver shiny edge on its cutting side.
@@ -184,29 +185,17 @@ Inspirational references:
 https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337.jpg
 
 ## Pistol
-* The pistol is a semi-automatic pistol resembling closely to the real-life SIG Sauer P226. 
-![image](https://user-images.githubusercontent.com/92845232/212819763-12cc23b5-d1da-4854-abd3-04da214605d8.png)
-
+* The pistol is a semi-automatic pistol resembling closely to the real-life SIG Sauer P226 - https://m.media-amazon.com/images/I/71mXzw4LDWL._AC_SX679_.jpg
 * At the grip of the pistol, we can make out a "THEORIS" logo.
 * The magazine release, hammer, and safety, have colors of copper/bronze. 
 * On the slide of the pistol is written with gold-plated marking, "Aprodhite, Theoris & Co., GPSX, kd. - Made in Yunkau-un"
 
 ## Shotgun
 ![image](https://user-images.githubusercontent.com/92845232/213094108-f123f9a9-0fe5-4493-b3da-467a685cfb66.png)
-* On the receiver part of the shotgun, the phrases "Aki-Aka" in Japanese Kanji are engraved. The first provided image is of the phrase "Aki" and the second of the phrase "Aka". They are to be written side by side, in the name order "Aki" and then "Aka".
-
-![image](https://user-images.githubusercontent.com/92845232/213097264-6574f3ac-00cd-4c2c-9fa8-2b143d4a2e4e.png)
-
- 
-![image](https://user-images.githubusercontent.com/92845232/213097455-5b92a3db-4076-4f68-b995-8728d190867d.png)
-
-* Under the engraved japanese markings of Aki-Aka, in smaller letters in english is written the phrase, "Series Z - 780"
-
+* On the receiver part of the shotgun, the phrase "Aki-Aka" in Japanese Kanji is engraved. The first provided image is of the phrase "Aki" and the second of the phrase "Aka". They are to be written side by side, in the name order "Aki" and then "Aka". https://user-images.githubusercontent.com/92845232/213097264-6574f3ac-00cd-4c2c-9fa8-2b143d4a2e4e.png https://user-images.githubusercontent.com/92845232/213097455-5b92a3db-4076-4f68-b995-8728d190867d.png
+* Under the engraved Japanese markings of Aki-Aka, in smaller letters in English is written the phrase, "Series Z - 780"
 * The entire shotgun is black, with the exception of its recoil pad and the pump (fore-end in the diagram) itself, which are more greyish in color. 
-
-* Around the muzzle of shotgun, there are some scratch marks, indicating heavy use. 
-
-* On the stock, there is a "THEORIS" logo in small letter, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
+* On the stock, there is a "THEORIS" logo in small letters, and beneath it, in even smaller letters is written, "Made in Ghasta-port, Colony A" 
 
 ## Submachine Gun
 ![image](https://user-images.githubusercontent.com/92845232/213230143-f0887cff-202b-44bc-b7e4-52ed7729165d.png)
