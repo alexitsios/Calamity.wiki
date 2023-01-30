@@ -22,6 +22,10 @@
 |Hanging Light|Cemetery|The hanging lightbulb prop at the front of the stairs|prop_lightbulb.fbx|Adrian|
 |Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|Esso|
 |Grave|Cemetery|Graves in front of the tombstones|prop_grave.fbx|Adrian|
+|Central Statue|Cemetery|A central monument or statue dedicated to the most important figureheads of the Theoris|prop_central_statue.fbx|Adrian|
+|Caretaker Shed|Cemetery|A caretaker's shed or tools for maintaining the cemetery|prop_caretaker_shed.fbx|Adrian|
+|Flowers and Plants|Cemetery|Flowers or other decorative plants placed on or around the graves|prop_flowers.fbx|Adrian|
+|Bench|Cemetery|Benches or seating areas for visitors to rest|prop_cemetery_bench.fbx|Adrian|
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
 |Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
 |Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
