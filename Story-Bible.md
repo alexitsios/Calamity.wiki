@@ -120,7 +120,7 @@ Athena was weakened and for the most part remained dormant, till she heard from 
 
 Note: This character appears only in cutscenes or as stationary giving quests to Cassandra.
 
-### Behaviors of the Bear
+### Behaviors of Athena
 
 **Movement & Animation:**
 * Walks and runs on two feet.
