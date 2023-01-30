@@ -19,6 +19,7 @@
 |Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|Adrian|
 |Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|Adrian|
 |Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|Adrian|
+|Hanging Light|Cemetery|The hanging lightbulb prop at the front of the stairs|prop_lightbulb.fbx|Adrian|
 |Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|Esso|
 |Grave|Cemetery|Graves in front of the tombstones|prop_grave.fbx|Adrian|
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
