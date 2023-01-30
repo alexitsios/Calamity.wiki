@@ -199,35 +199,15 @@ https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337
 
 ## Submachine Gun
 ![image](https://user-images.githubusercontent.com/92845232/213230143-f0887cff-202b-44bc-b7e4-52ed7729165d.png)
-
-**Cosmetic suggestions:** 
-* First of all here is an ancient looking map of MP40 I found. May help in determining some parts. (Though this one is rather too detailed, lol) 
-![image](https://user-images.githubusercontent.com/92845232/213232258-41b3251d-1788-4956-8433-c98ee738b7f1.png)
-
-* The entire gun has a different frame than an MP40. While the general shape and most parts are similar, the frame and barrels are black colored like any modern weapon. (Look at the image below)
-
-![image](https://user-images.githubusercontent.com/92845232/213233484-02517bc5-0dec-4399-80a3-a2c04c1705a1.png)
-
-* Instead of the loose looking magazine handle (written just as "magazine" in the detailed diagram) of MP40, this submachine gun's magazine handle is more sturdy, and thicker, that it almost doesn't look like a magazine handle, and has the same sturdiness as that of the handle of an uzi. 
-
+* The entire gun has a different frame than an MP40. While the general shape and most parts are similar, the frame and barrels are black-colored like any modern weapon, etc https://user-images.githubusercontent.com/92845232/213233484-02517bc5-0dec-4399-80a3-a2c04c1705a1.png
+* Instead of the loose-looking magazine handle of MP40, this submachine gun's magazine handle is more sturdy and thicker, so it almost doesn't look like a magazine handle, and has the same sturdiness as that of the handle of an uzi. 
 * At the barrel of the girl, the phrase, "MT sub-90" has been engraved.
-
-* The trigger is more straight than curve.
- 
-
+* The trigger is more straight than curved.
 
 ## Flamethrower
 ![image](https://user-images.githubusercontent.com/92845232/213242032-28d25595-485b-41df-841d-f747150db3ca.png)
-
-**Cosmetic suggestions:**
-* First of all, here is a detailed diagram to reference any parts. (I swear to god, I tried finding a less detailed diagram, but make your piece with this).
-![image](https://user-images.githubusercontent.com/92845232/213243954-a2c3b781-2063-4d4e-9367-566af5332f54.png)
-
-
-* First of all, unlike the M2-2 flamethrower, the frames are of red color, instead of the green of M2-2.
-
+* Unlike the M2-2 flamethrower above, the frames are of red color, instead of green.
 * The barrel in the middle is coated black.
-
 * At the fuel tank, there is a sticker that says, "Flamemable." (here is a reference, though make it different and use your own imagination)
 ![image](https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png)
 
