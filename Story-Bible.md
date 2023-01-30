@@ -208,10 +208,5 @@ https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337
 ![image](https://user-images.githubusercontent.com/92845232/213242032-28d25595-485b-41df-841d-f747150db3ca.png)
 * Unlike the M2-2 flamethrower above, the frames are of red color, instead of green.
 * The barrel in the middle is coated black.
-* At the fuel tank, there is a sticker that says, "Flamemable." (here is a reference, though make it different and use your own imagination)
-![image](https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png)
-
+* At the fuel tank, there is a sticker that says, "Flammable." Reference: https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png
 * The front grip, has the words "Sam 1591" engraved on them.
-
-* Regardless to say, if any of this doesn't work out well, and doesn't look good, you are free to change some details in line with your intuition.
- 
