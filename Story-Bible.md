@@ -118,25 +118,29 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 * Running
 
 **Combat animation:**
-* Aiming with a pistol and shooting
-* Aiming with a shotgun and shooting
-* Aiming with a submachine gun and shooting
-* Aiming with a flamethrower and shooting
-* Stabbing with knife
-* Stabbing with knife and knife breaking
-* Being bitten by a mutant dog
-* Clawmark hit by the Infected
-* Clawmark hit (twice) by the Infected
-* Dropping to the ground by 
+* Aiming with a pistol and shooting.
+* Aiming with a shotgun and shooting.
+* Aiming with a submachine gun and shooting.
+* Aiming with a flamethrower and shooting.
+* Stabbing with a knife.
+* Stabbing with a knife and knife breaking.
+* Being bitten by a mutant dog.
+* Clawmark hit by the Infected.
+* Clawmark hit (twice) by the Infected.
+* Falling to the ground when sustaining a headbutt hit by the Infected (front and back hits). 
+* Falling when being hit by the Hunter's cannon.
+* Being hit by the Hunter's blade.
+* Being punched by the hunter.
 
+**Interaction: **
+* Picking up and using items
+* Opening doors
+* Manipulating objects in the game world (etc combining ammo with a gun, combining puzzle items).
+* Decision-making and problem-solving (Making choices and puzzle-solving).
 
-Combat: This includes attacking, blocking, dodging, and using weapons, spells, or other abilities to defeat enemies.
-
-Interaction with objects and environments: This includes picking up and using items, opening doors, and manipulating objects in the game world.
-
-Decision-making and problem-solving: This includes using logic and reasoning to make choices, solve puzzles, and progress through the game.
-
-Dialogue and conversation: This includes interactions between characters, including dialogue options, branching conversations, and cutscenes.
+**Dialogue and conversation: **
+* Dialogue options
+* Cutscenes
 
 # NPCs
 
@@ -153,6 +157,9 @@ Note: This character appears only in cutscenes or as stationary giving quests to
 
 **Movement & Animation:**
 * Walks and runs on two feet.
+
+**Dialogue and conversation: **
+Cutscenes
 
 Inspirational references:
 
