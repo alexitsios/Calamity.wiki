@@ -79,7 +79,7 @@ The infected, also known as the "hive-mind controlled," are individuals who have
 
 **Combat:**
 * Claw attack (one or two consecutive hits)
-* Headbutt when running and crashing on the player
+* Headbutt when running and crashing on the player - see example https://www.youtube.com/watch?v=M_F2CU1hapk
 * Biting, using their maw. This causes the player poisoning along with dmg.
 
 Inspirational references:
@@ -110,6 +110,33 @@ https://alessandrobaldasseroni.com/#/habor-space-goblins/
 Cassandra grew up in the Theoris Organization's monastery, raised by the organization's leaders. She was told that her parents had died, but never learned the truth about her mother Athena. The Theoris Organization considered her impure due to her skin color, and never considered that she could be the  messianic figurehead or "Ultimate Being."
 
 ![IMG_0927](https://user-images.githubusercontent.com/122755939/215564568-38e4951e-9270-49e6-9445-f5abe168ad47.png)
+
+### Behaviors of Player Character
+
+**Basic movement and animation: **
+* Walking
+* Running
+
+**Combat animation:**
+* Aiming with a pistol and shooting
+* Aiming with a shotgun and shooting
+* Aiming with a submachine gun and shooting
+* Aiming with a flamethrower and shooting
+* Stabbing with knife
+* Stabbing with knife and knife breaking
+* Being bitten by a mutant dog
+* Clawmark hit by the Infected
+* Clawmark hit (twice) by the Infected
+* Dropping to the ground by 
+
+
+Combat: This includes attacking, blocking, dodging, and using weapons, spells, or other abilities to defeat enemies.
+
+Interaction with objects and environments: This includes picking up and using items, opening doors, and manipulating objects in the game world.
+
+Decision-making and problem-solving: This includes using logic and reasoning to make choices, solve puzzles, and progress through the game.
+
+Dialogue and conversation: This includes interactions between characters, including dialogue options, branching conversations, and cutscenes.
 
 # NPCs
 
