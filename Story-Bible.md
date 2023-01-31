@@ -190,7 +190,10 @@ He uses a shotgun and has a backpack with him.
 
 **Combat:**
 * Taking aim and shooting with a shotgun.
-* Claw hit with the left hand.
+
+**Dialogue and conversation:**
+Cutscenes
+
 
 Inspirational references:
 
