@@ -130,7 +130,7 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 * Falling to the ground when sustaining a headbutt hit by the Infected (front and back hits). 
 * Falling when being hit by the Hunter's cannon.
 * Being hit by the Hunter's blade.
-* Being punched by the hunter.
+* Being punched by the hunter with his right hand.
 
 **Interaction:**
 * Picking up and using items
