@@ -160,7 +160,8 @@ Note: This character appears only in cutscenes or as stationary giving quests to
 **Movement & Animation:**
 * Walks and runs on two feet.
 
-**Dialogue and conversation: **
+**Dialogue and conversation:**
+
 Cutscenes
 
 Inspirational references:
