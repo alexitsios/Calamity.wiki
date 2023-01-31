@@ -209,7 +209,7 @@ Various characters who are devoted to the general cause of Theoris cause or reve
 **Movement & Animation:**
 * Their speed when walking is like that of a normal human.
 * When they spot an enemy, such as the parasites, they try to escape.
-* When the parasites attack them, they try to pull them apart but fail and transform into the Infected.
+* When the parasites attack them, they try to pull them apart but fail and transform into the Infected. Check transformation example here - https://www.youtube.com/watch?v=B0-A1AnyA_o
 
 Inspirational references:
 
