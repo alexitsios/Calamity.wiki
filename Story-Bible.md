@@ -68,6 +68,9 @@ She's Cassandra's father, but has no memory of her. The only person who remember
 
 ## The Thing (Boss)
 
+![image](https://user-images.githubusercontent.com/11029768/215805943-358f9e53-b4ec-41b2-a276-53f3bbfb854d.png)
+
+
 ## The Parasites
 The parasites are highly intelligent and work together to achieve their goal of infecting and controlling a host. They are able to communicate with each other telepathically, allowing them to coordinate their attacks and take over their host as quickly and efficiently as possible. They can manipulate the host's body to suit their needs, causing them to mutate and become more monstrous in appearance. 
 
