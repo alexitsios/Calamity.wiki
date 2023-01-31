@@ -186,6 +186,9 @@ Note: This character appears only in cutscenes or as stationary giving quests to
 **Movement & Animation:**
 * Walks and runs on two feet.
 
+**Combat animation:**
+* Aiming with a pistol and shooting.
+
 **Dialogue and conversation:**
 
 Cutscenes
