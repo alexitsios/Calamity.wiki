@@ -59,6 +59,7 @@ She's Cassandra's father, but has no memory of her. The only person who remember
 * Being shot by a shotgun
 * Being shot by a submachine gun
 * Falls down (first knees, then collapses) when defeated.
+Note: pistol doesn't cause that big of damage to it, so I don't think we need an animation.
 
 **Interaction:**
 * Opening doors to chase the player.
@@ -79,6 +80,9 @@ She's Cassandra's father, but has no memory of her. The only person who remember
 * Bitting with maw
 * Claw hit with the front right foot.
 * Hitting victim with the tongue like a whip
+* Being hit by the shotgun
+* Being hit by the submachine gun
+Note: pistol doesn't cause that big of damage to it, so I don't think we need an animation.
 
 **Dialogue and conversation:**
 * Cutscenes
