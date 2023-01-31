@@ -1,0 +1,3 @@
+# Core Gameplay Loop
+Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face the boss... 
+
