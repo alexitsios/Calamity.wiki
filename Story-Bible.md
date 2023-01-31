@@ -113,7 +113,7 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 
 ### Behaviors of Player Character
 
-**Basic movement and animation: **
+**Basic movement and animation:**
 * Walking
 * Running
 
@@ -132,13 +132,13 @@ Cassandra grew up in the Theoris Organization's monastery, raised by the organiz
 * Being hit by the Hunter's blade.
 * Being punched by the hunter.
 
-**Interaction: **
+**Interaction:**
 * Picking up and using items
 * Opening doors
 * Manipulating objects in the game world (etc combining ammo with a gun, combining puzzle items).
 * Decision-making and problem-solving (Making choices and puzzle-solving).
 
-**Dialogue and conversation: **
+**Dialogue and conversation:**
 * Dialogue options
 * Cutscenes
 
