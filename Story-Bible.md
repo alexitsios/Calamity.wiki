@@ -40,6 +40,10 @@ The parasites have central significance to the story and general lore of the gam
 
 ## The Hunter (Boss)
 
+Corporal Alex A. Talos was the cream of the crop of the special forces. He was selected for a special experiment to enhance the physical abilities of their soldiers using a powerful parasitic organism. During the procedure, the parasite merged with his body, granting him incredible strength, speed, and agility. However, the side effects of the experiment caused the Hunter to become a monster, making him aggressive and violent. The parasite that was injected into him was an early variation of the parasite Dr. Laios created, thus the Hunter has kept some of his previous memories and personality. The Theoris scientists continued to modify his body, causing him to further deviate from his human form. The beaked mask he wears is to conceal his mutated face and protect others from the dangerous pathogens that now inhabit his body. Despite his monstrous appearance, the Hunter remains fiercely loyal to Theoris and is automatically released with the purpose to exterminate and quarantine everyone in the facility if an incident occurs. The hunter has a cybernetic left hand and a blade extends when he is to attack someone. His right hand has a cannon-like bio mechanism. 
+
+
+
 ## The Thing (Boss)
 
 ## The Parasites
@@ -176,7 +180,7 @@ Type: Ally
 
 DR. Laios is a brilliant scientist widely recognized and respected for his groundbreaking research in the field of parasitology. Driven by curiosity and a passion for discovery, he never rested on his laurels and continued to push the boundaries of what is thought possible.
 
-Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping it a secret from the Organization as this is considered heresy.
+Dr. Laios achieves a revolutionary breakthrough by becoming the first person to control a parasite, using his advanced knowledge to bend the tiny organism to his will, but keeping the full extent of his research a secret from the Organization as this is considered heresy.
 
 During the incident, Laios is gravely wounded by the infected. Desperate to save himself, Laios uses one of the parasites he has studied and controlled to transfer his mind into it, then infests a bear from his lab for strength and resilience, hoping to escape.
 
