@@ -72,13 +72,13 @@ The incinerator is a dimly lit, cavernous room with thick, concrete walls. The a
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
 
 ## Indicative Cemetery Items
-* Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization.
+* Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization. **Adrian**
 * A central monument or statue dedicated to the most important figureheads of the Theoris.
-* A caretaker's shed or tools for maintaining the cemetery.
-* A fence or wall surrounding the perimeter of the cemetery.
-* Pathways or walkways leading through the graves.
-* Flowers or other decorative plants placed on or around the graves.
-* Benches or seating areas for visitors to rest.
+* A caretaker's shed or tools for maintaining the cemetery. **Adrian**
+* A fence or wall surrounding the perimeter of the cemetery. **Adrian**
+* Pathways or walkways leading through the graves. **Adrian**
+* Flowers or other decorative plants placed on or around the graves. **Adrian**
+* Benches or seating areas for visitors to rest. **Adrian**
 * A gate or entrance to the cemetery, possibly locked or guarded for security purposes.
 
 ## Indicative Cemetery SFX
