@@ -30,4 +30,142 @@ Status has to change based on the character's HP
 * 10-1 Critical
 
 # Weaponary
+## General notes regarding the weapons and combat
+* Player has to equip weapons via inventory
+* Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
+* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
+* While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
+* While Cass is in an attack state pressing the "Z" button (O for the controller) reloads the equipped gun
 
+## Weapons
+### Combat Knife
+![image (3)](https://user-images.githubusercontent.com/69505363/215360513-f34d4be0-6e40-4497-98b3-29f7a34e9f9c.png)
+
+**Fictional Name:** D. Marquez Combat Knife Jet-9
+
+**Real-life counterpart (for artist reference):**  GERBER MARK II FIXED BLADE KNIFE
+
+**Basic Idea:** A killing knife, also known as a combat knife or fighting knife, is a specialized type of knife that is designed for use in close-quarters combat and self-defense. These knives are typically characterized by their sharp, double-edged blades, which are meant for penetration and cutting. They also have sturdy and durable construction, with a handle that is designed to provide a secure grip, even in wet or slippery conditions.
+
+--- Ammunition
+* No ammo (can't use if it has to be repaired)
+* Can be used up to 2 times (then turns into a broken knife and has to repair)
+--- Damage
+* Basic Damage 20
+* Can use automatically only in the dying status (When the player's health reaches 0) and kills the attacking enemy immediately (if it’s a boss stun)
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will swing the combat knife. 
+* Holding "C" ("X") will swing the combat knife continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+
+ 
+### Basic Pistol
+![image (4)](https://user-images.githubusercontent.com/69505363/215360575-018cb137-ee82-4022-a792-5b6e044e052d.png)
+
+**Fictional Name:** T-9 Aprodhite P-026
+
+**Real Life Counterpart (for artist reference):** SIG Sauer P226 (Germany/Switzerland)
+     
+**Basic notes:** A pistol, also known as a handgun, is a type of firearm that is designed to be held and operated with one hand. It typically has a shorter barrel and a smaller overall size compared to other types of firearms such as rifles and shotguns. Pistols are commonly used for self-defense and as a secondary weapon in military and law enforcement operations.
+
+--- Ammunition
+* Holding 12/36
+* Ammo Pack 12 *Can’t stack
+--- Damage
+* Basic Damage 34
+* Weak Spot 100
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the pistol. 
+* Holding "C" ("X") will keep firing the pistol continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+ 
+### Shotgun
+![image (1)](https://user-images.githubusercontent.com/69505363/215360713-c4c47b9c-1a3d-49b0-894e-e09a6b5c4e42.png)
+
+**Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
+
+**Real life counterpart(for artist reference):** Mossberg 590 shotgun 12 gauge (see the image below)
+
+**Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shots, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
+
+--- Ammunition
+* 8/24 (consume 2)
+* Ammo Pack 8 *Can’t stack
+--- Damage
+* Basic Damage 60x2 (2 projectile)
+* Weak Spot 120x2 (2 projectile)
+--- Weakness
+* Closer range compared to the other guns.
+* Slower reload time compared to the other guns.
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the shotgun. 
+* Holding "C" ("X") will keep firing the shotgun continuously.
+* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+ 
+### Submachine Gun
+![image](https://user-images.githubusercontent.com/69505363/215360725-ba314b6a-4b5b-4b3f-a1fe-96776da2e3f2.png)
+
+**Fictional Name:** Dame Tusad MT sub-90
+
+**Real-life counterpart (for artist reference):** MP40 submachine gun
+
+**Basic Idea:** A submachine gun, often shortened to SMG, is a type of firearm that typically fires smaller caliber rounds at a high rate of fire. They are designed for close-range engagements, with a compact size and a high magazine capacity.
+
+--- Ammunition
+* 40/120
+* Ammo Pack 40 *Can’t stack
+--- Damage
+* Basic Damage 5
+* Weak Spot 10
+--- Weakness
+* Closer range compared to the basic pistol.
+--- Strengths
+* Fast reload time compared to the other guns.
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the submachine gun. 
+* Holding "C" ("X") will keep firing the submachine gun continuously.
+ 
+### Flamethrower
+![image (2)](https://user-images.githubusercontent.com/69505363/215360731-688043d7-d0f7-4d1b-b9b2-0f754150516a.png)
+
+**Fictional Name:** U Sam 1591
+
+**Real life counterpart (for artist reference):** M2-2 flamethrower
+
+**Basic Idea:** A flamethrower is a type of weapon that projects a stream of fire at a target. It typically consists of a pressurized tank that holds a flammable liquid, such as gasoline or napalm, and a nozzle that sprays the liquid out in the form of a flame. The flame can be ignited by an electric spark or a pilot light.
+
+--- Ammunition
+* 100/100 (consume 10 per second)
+* Ammo Pack 1 Gas Tube (contains 100) *Can stack, up to 2
+--- Damage
+* Basic Damage 10 x 1.5per second
+--- Weakness
+* Triggers enemies to scream
+* 2-second delay after pressing the fire button
+--- Strengths
+* Group Damage
+* Burning status (deals damage -2/10second)
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Holding "C" ("X") will keep firing the flamethrower continuously.
+* Flamethrower has an open bolt delay.
+* Flamethrower creates a burning status. 
+ 
+### Rocket Launcher
+A rocket launcher is a type of weapon that fires a rocket-propelled projectile, typically in the form of a missile or grenade. It consists of a launcher tube, a trigger mechanism, and a sighting system. The projectile is inserted into the launcher and fired using a trigger, which initiates the rocket propulsion.
+--- Ammunition
+* 2/4
+* Missile pack 1 (contains 2) *Can’t stack
+--- Damage
+* Basic Damage 400
+* Area Damage
+--- Weakness
+* Slowest reload time
+--- Behaviour
+* Holding "X" ("R1") will change Cass's position to attack.
+* Pressing "C" ("X") will fire the rocket.
+* Rocket launcher has area damage.
