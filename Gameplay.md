@@ -30,7 +30,7 @@ Status has to change based on the character's HP
 * 10-1 Critical
 
 # **Weaponary**
-## **General notes regarding the weapons and combat**
+## **Combat**
 * Player has to equip weapons via inventory
 * Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
 * Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
