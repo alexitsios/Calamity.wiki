@@ -77,12 +77,11 @@ Status has to change based on the character's HP
 --- **Ammunition**
 
 * Holding 12/36
-* Ammo Pack 12 *Can’t stack
+* Ammo Pack 12
 
 --- **Damage**
 
 * Basic Damage 34
-* Weak Spot 100
 
 --- **Behaviour**
 
@@ -103,11 +102,11 @@ Status has to change based on the character's HP
 --- **Ammunition**
 
 * 8/24 (consume 2)
-* Ammo Pack 8 *Can’t stack
+* Ammo Pack 8
 
 --- **Damage**
+
 * Basic Damage 60x2 (2 projectile)
-* Weak Spot 120x2 (2 projectile)
 
 --- **Weakness**
 
@@ -133,12 +132,11 @@ Status has to change based on the character's HP
 --- **Ammunition**
 
 * 40/120
-* Ammo Pack 40 *Can’t stack
+* Ammo Pack 40
 
 --- **Damage**
 
 * Basic Damage 5
-* Weak Spot 10
 
 --- **Weakness**
 
@@ -166,7 +164,7 @@ Status has to change based on the character's HP
 --- **Ammunition**
 
 * 100/100 (consume 10 per second)
-* Ammo Pack 1 Gas Tube (contains 100) *Can stack, up to 2
+* Ammo Pack 1 Gas Tube (contains 100)
 
 --- **Damage**
 
@@ -174,7 +172,6 @@ Status has to change based on the character's HP
 
 --- **Weakness**
 
-* Triggers enemies to scream
 * 2-second delay after pressing the fire button
 
 --- **Strengths**
@@ -196,7 +193,7 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 --- **Ammunition**
 
 * 2/4
-* Missile pack 1 (contains 2) *Can’t stack
+* Missile pack 1 (contains 2)
 
 --- **Damage**
 
