@@ -15,8 +15,9 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 
 # **Inventory Screen**
 * Clicking the "Z" button (O for the controller) opens the inventory
-* The inventory screen also contains the status of the player (health) and current objective
+* The inventory screen contains the status of the player (health) and current objective
 * Inspect and equip are the options are options that the player can use in the inventory screen
+* Clicking the "C" button (X for the controller) opens the options for the selected item, the player can either inspect or use/equip the item (equip for weapons use for the other items) 
 
 ## **Current Objective**
 One sentence regarding the current objective, a task, that is saying what the player has to do next
