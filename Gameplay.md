@@ -24,10 +24,10 @@ The writer has to define these objectives
 
 ## Status
 Status has to change based on the character's HP
-100-80 Good
-80-50 Okay
-50-10 Bad
-10-1 Critical
+* 100-80 Good
+* 80-50 Okay
+* 50-10 Bad
+* 10-1 Critical
 
 # Weaponary
 
