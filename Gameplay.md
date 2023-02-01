@@ -210,3 +210,37 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 * Holding "X" ("R1") will change Cass's position to attack.
 * Pressing "C" ("X") will fire the rocket.
 * Rocket launcher has area damage.
+
+# **Enemies**
+(These behaviors will adjust regarding how many times we encounter the hunter and also the encounter locations)
+
+## **The Hunter**  
+
+### **Movement** 
+### **Punch** 
+### **Stab Blade** 
+### **Cannon Acid** 
+
+## **The Thing**
+
+### **Movement** 
+### **Bite**
+### **Claw**
+### **Swing, Whipping Tongue**
+
+## **The Parasites**
+
+### **Movement** 
+
+## **The Infected**
+
+### **Movement** 
+### **Claw**
+### **Charging Bull**
+### **Bite**
+
+
+## **The Mutant Dog**
+
+### **Movement** 
+### **Jump&Bite**
