@@ -33,7 +33,7 @@ NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS A
 # Incinerator 
 The incinerator is a dimly lit, cavernous room with thick, concrete walls. The air is thick with the smell of smoke and ash, and the sound of crackling flames can be heard in the background. In the center of the room stands a large, industrial furnace, its door open and revealing the raging inferno inside. Around the furnace, there are several metal carts filled with debris, including charred bones and scraps of cloth. The floor is slick with a mixture of ash and soot, and the walls are blackened with smoke. The only source of light comes from a few flickering fluorescents overhead, giving everything an eerie, ghostly quality. The door of the room is made of metal and it is locked, you need a key to open it. you are trapped in this room and you have to find a way out.
 
-## Indicative Incinerator Items
+## Indicative Incinerator Items (Taken by Dimitris)
 * Incinerator furnace
 * Ash and debris
 * Control panel for the furnace
