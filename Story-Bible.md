@@ -47,7 +47,7 @@ The parasites have central significance to the story and general lore of the gam
 Corporal Alex A. Talos was the cream of the crop of the special forces. He was selected for a special experiment to enhance the physical abilities of their soldiers using a powerful parasitic organism. During the procedure, the parasite merged with his body, granting him incredible strength, speed, and agility. However, the side effects of the experiment caused the Hunter to become a monster, making him aggressive and violent. The parasite that was injected into him was an early variation of the parasite Dr. Laios created, thus the Hunter has kept some of his previous memories and personality. The Theoris scientists continued to modify his body, causing him to further deviate from his human form. The beaked mask he wears is to conceal his mutated face and protect others from the dangerous pathogens that now inhabit his body. Despite his monstrous appearance, the Hunter remains fiercely loyal to Theoris and is automatically released with the purpose to exterminate and quarantine everyone in the facility if an incident occurs. The hunter has a cybernetic left hand and a blade extends when he is to attack someone. His right hand has a cannon-like bio mechanism. He can't speak, but only howl / scream.
 
 ### Trivia
-She's Cassandra's father, but has no memory of her. The only person who remembers is Athena (Cassandra's mother).
+He's Cassandra's father, but has no memory of her. The only person who remembers is Athena (Cassandra's mother).
 
 ### Behaviors of Player Character
 
