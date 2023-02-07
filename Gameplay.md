@@ -219,8 +219,6 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 ### **Movement** 
 * **Walking**: _The Hunter_ is able to "walk". "Walk" animation often use for patroling (when he is not alarmed, triggered).
 * **Running**: _The Hunter_ is able to "run". "Run" animation often use for getting closer to _Cass_ to attack.
-### **Punch** 
-
 ### **Stab Blade** 
 * _The Hunter_ will run through _Cass_ until he catches her and he will try to "stab the blade" to _Cass_. If the player is standing still _The Hunter_ will keep "stabbing the blade". If the player runs away _The Hunter_ will cast a "mask animation" and then he will start "acid projectile". (If _The Hunter_'s health goes below %50 without the "stabbing blade" then he will skip the stab blade and will start "acid projectile".)
 ### **Acid Projectile** 
