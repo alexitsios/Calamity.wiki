@@ -217,16 +217,18 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 ## **The Hunter**  
 (These behaviors are written before we have the encounters based on the story. So it may need changes after the outline)
 ### **Movement** 
-Walking: The Hunter is able to walk. Walk animation often use for patroling (when he is not alarmed, triggered).
-Running: The Hunter is able to run. Run animation often use for getting closer to Cass to attack.
+* **Walking**: The Hunter is able to walk. Walk animation often use for patroling (when he is not alarmed, triggered).
+
+* **Running**: The Hunter is able to run. Run animation often use for getting closer to Cass to attack.
 ### **Punch** 
 
 ### **Stab Blade** 
 
-### **Cannon Acid** 
-When Cass is far from The Hunter, he will send an acid projectile through the point where Cass stands (the Projectile will not hit Cass but it will hit the ground). When it touches the ground the portion of the ground will turn into an acid (it will be a circle acid I'm not sure if it has to be modeled or not.)
+### **Acid Projectile** 
+* When Cass is far from The Hunter, he will send an acid projectile through the point where Cass stands (the Projectile will not hit Cass but it will hit the ground). When it touches the ground the portion of the ground will turn into an acid (it will be a circle acid I'm not sure if it has to be modeled or not.)
 
-To cast this acid projectile, The Hunter has to stand still (based on the balance it may be a rapid cannon will consider this later on.)
+* To cast this acid projectile, The Hunter has to stand still (based on the balance it may be a rapid cannon will consider this later on.)
+
 ## **The Thing**
 
 ### **Movement** 
