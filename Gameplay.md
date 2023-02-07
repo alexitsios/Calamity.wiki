@@ -217,18 +217,16 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 ## **The Hunter**  
 (These behaviors are written before we have the encounters based on the story. So it may need changes after the outline)
 ### **Movement** 
-* **Walking**: The Hunter is able to walk. Walk animation often use for patroling (when he is not alarmed, triggered).
-
-* **Running**: The Hunter is able to run. Run animation often use for getting closer to Cass to attack.
+* **Walking**: _The Hunter_ is able to "walk". "Walk" animation often use for patroling (when he is not alarmed, triggered).
+* **Running**: _The Hunter_ is able to "run". "Run" animation often use for getting closer to _Cass_ to attack.
 ### **Punch** 
 
 ### **Stab Blade** 
-
+* _The Hunter_ will run through _Cass_ until he catches her and he will try to "stab the blade" to _Cass_. If the player is standing still _The Hunter_ will keep "stabbing the blade". If the player runs away _The Hunter_ will cast a "mask animation" and then he will start "acid projectile". (If _The Hunter_'s health goes below %50 without the "stabbing blade" then he will skip the stab blade and will start "acid projectile".)
 ### **Acid Projectile** 
-* When Cass is far from The Hunter, he will send an acid projectile through the point where Cass stands (the Projectile will not hit Cass but it will hit the ground). When it touches the ground the portion of the ground will turn into an acid (it will be a circle acid I'm not sure if it has to be modeled or not.)
+* After the "stab blade" attempt, If _Cass_ is far from _The Hunter_, he will send an "acid projectile" through the point where _Cass_ stands (the projectile will not hit _Cass_ but it will hit the ground). When it touches the ground the portion of the ground will turn into an acid (it will be a circle acid I'm not sure if it has to be modeled or not.)
 
-* To cast this acid projectile, The Hunter has to stand still (based on the balance it may be a rapid cannon will consider this later on.)
-
+* To cast this "acid projectile", _The Hunter_ has to stand still (based on the balancing and adjustments it may be a rapid cannon will consider this later on.)
 ## **The Thing**
 
 ### **Movement** 
