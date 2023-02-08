@@ -115,6 +115,10 @@ Theoris created the parasites as a means of achieving immortality, using them to
 
 Inspirational references:
 
+https://www.artstation.com/artwork/RYVDlr
+
+https://thedarkpictures.fandom.com/wiki/Alien_Parasites?file=Parasiteconcept.jpg
+
 https://www.deviantart.com/sketchytrav/art/Mushroom-creature-color-flatweb-363364033
 
 https://www.deviantart.com/typocity/art/Parasite-110799393
@@ -122,7 +126,7 @@ https://www.deviantart.com/typocity/art/Parasite-110799393
 ## The Infected
 The infected, also known as the "hive-mind controlled," are individuals who have been overtaken by the parasites. They have lost control of their own minds and bodies, with the parasites controlling their actions and movements. They have become aggressive and violent, attacking any uninfected individuals they come across. 
 
-Their physical appearance changes, becoming twisted and distorted as the parasites take over. They may have elongated limbs, sharp claws, and an enlarged jaw or maw for biting and attacking. They may also have additional eyes or sensory organs, as the parasites use these to better control their host. They connect with the nerves, but there's resistance, causing the body to jitter and twitch as the host attempts to regain control. It's almost as if the parasite is turning them into another creature altogether. The parts of the body these extra sensory organs are part of could enlarge to be able to accommodate. The infected are also able to move at a much faster speed and are much stronger than normal humans, making them a formidable enemy for the protagonist. They also exhibit some level of intelligence, as they can coordinate and cooperate to achieve the objectives of the hive-mind.
+When a character is bitten, their physical appearance start to change. Excruciating pain, drool and blood running from the mouth and loud screams are the basic indicators of the parasites taking over. And finally the character becomes so twisted and distorted as if the parasite is turning them into another creature altogether. They may have elongated limbs, sharp claws, and an enlarged jaw or maw for biting and attacking. They may also have additional eyes or sensory organs, as the parasites use these to better control their host. They attach themselves on the back of the host's head, in order to connect with the nerves, but there's resistance, causing the body to jitter and twitch as the host attempts to regain control. The parts of the body these extra sensory organs are part of could enlarge to be able to accommodate. The infected are also able to move at a much faster speed and are much stronger than normal humans, making them a formidable enemy for the protagonist. They also exhibit some level of intelligence, as they can coordinate and cooperate to achieve the objectives of the hive-mind.
 
 ### Behaviors of the Infected
 
@@ -136,6 +140,10 @@ Their physical appearance changes, becoming twisted and distorted as the parasit
 * Biting, using their maw. This causes the player poisoning along with dmg.
 
 Inspirational references:
+
+https://deadspace.fandom.com/wiki/Necromorphs?file=Early_concept.png#cite_note-5
+
+https://deadspace.fandom.com/wiki/Necromorphs?file=Ds2_slasher_concept_art.png#cite_note-5
 
 https://user-images.githubusercontent.com/98293024/217612598-069d5844-ac28-4cc1-9ea2-a19af0e9677a.png
 
