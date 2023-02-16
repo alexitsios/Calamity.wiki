@@ -33,7 +33,7 @@ NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS A
 # Incinerator 
 The incinerator is a dimly lit, cavernous room with thick, concrete walls. The air is thick with the smell of smoke and ash, and the sound of crackling flames can be heard in the background. In the center of the room stands a large, industrial furnace, its door open and revealing the raging inferno inside. Around the furnace, there are several metal carts filled with debris, including charred bones and scraps of cloth. The floor is slick with a mixture of ash and soot, and the walls are blackened with smoke. The only source of light comes from a few flickering fluorescents overhead, giving everything an eerie, ghostly quality. The door of the room is made of metal and it is locked, you need a key to open it. you are trapped in this room and you have to find a way out.
 
-## Indicative Incinerator Items (Taken by Dimitris)
+## Indicative Incinerator Items
 * Incinerator furnace
 * Ash and debris
 * Control panel for the furnace
@@ -119,7 +119,7 @@ The warehouse is a cramped and dimly lit space, with stacks of boxes and crates 
 * The sound of gusts of wind blowing through cracks in the walls
 * The sound of a creaky door opening and closing.
 
-# Laboratory
+# Laboratory (taken by cloudphobos)
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
 
 ## Indicative Laboratory Items
