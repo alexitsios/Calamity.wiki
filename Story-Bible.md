@@ -342,7 +342,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 ## Puzzles
 _The following puzzles are in order of appearance._
 * **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to: (a) find the missing lever to operate it, (b) Bring back the power to the morgue.
-* **Open the locked cabinet _(Morgue - Optional)_: ** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
+* **Open the locked cabinets _(Morgue - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
 
 Find the missing puzzles to open the main tomb.
 
