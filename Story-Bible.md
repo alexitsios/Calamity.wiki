@@ -332,7 +332,7 @@ The game is divided into episodes, with each episode being self-contained, givin
 
 Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a familiar voice crackle through the camera mic from a man named Dr. Laios who seems to know more than he's letting on. He tells her she's in grave danger and needs to find him in the laboratory's control room if she wants to make it out alive.
 
-### Episode's Limitations
+## Episode's Limitations
 * The only animations that can be used are the ones from the behaviors of each creature/character.
 * The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and the Acolytes.
 * Locations: Morgue, Laboratory, Cemetery.
