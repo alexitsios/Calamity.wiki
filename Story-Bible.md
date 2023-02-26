@@ -1,6 +1,6 @@
 # Summary
 
-The player takes on the role of Cassandra, an Unworthy One, who is a supposedly failed experiment of Theoris. She wakes up in the incinerator with no memory of her past and must escape while trying to uncover the truth about her past and the organization's plans. Along the way, she discovers that she is the "Ultimate Being" that Theoris has been trying to breed, and her powers and abilities far surpass those of the other members of the organization.
+The player takes on the role of Cassandra, an Unworthy One, who is a supposedly failed experiment of Theoris. She wakes up in the morgue with no memory of her past and must escape while trying to uncover the truth about her past and the organization's plans. Along the way, she discovers that she is the "Ultimate Being" that Theoris has been trying to breed, and her powers and abilities far surpass those of the other members of the organization.
 
 As Cassandra tries to escape the monastery, she encounters various challenges and obstacles such as mutated creatures created by the Helios Cells. She must use her powers and abilities to fight or evade these obstacles as she makes her way through different locations such as a laboratory, a dungeon, and an incinerator.
 
@@ -325,3 +325,21 @@ https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337
 * The barrel in the middle is coated black.
 * At the fuel tank, there is a sticker that says, "Flammable." Reference: https://user-images.githubusercontent.com/92845232/213243757-e015232f-3eff-42eb-82f9-e04d88e9b38d.png
 * The front grip, has the words "Sam 1591" engraved on them.
+
+# Outline
+The game is divided into episodes, with each episode being self-contained, giving the team the flexibility to end the game with that specific episode. Depending on the reception, more episodes can be released.
+
+## Episode 1 Blurb
+
+Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a familiar voice crackle through the camera mic from a man named Dr. Laios who seems to know more than he's letting on. He tells her she's in grave danger and needs to find him if she wants to make it out alive.
+
+### Episode's Limitations
+* The only animations that can be used are the ones from the behaviors of each creature/character.
+* The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and the Acolytes.
+* Locations: Morgue, Laboratory, Cemetery.
+
+## Puzzles
+Morgue: 
+
+
+
