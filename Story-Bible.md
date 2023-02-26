@@ -330,7 +330,7 @@ The game is divided into episodes, with each episode being self-contained, givin
 
 ## Episode 1 Blurb
 
-Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a familiar voice crackle through the camera mic from a man named Dr. Laios who seems to know more than he's letting on. He tells her she's in grave danger and needs to find him in the laboratory's control room if she wants to make it out alive.
+Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a voice crackle through the camera mic from a woman (Athena) who seems to know more than she's letting on. She tells her she's in grave danger and needs to find her in the laboratory's control room if she wants to make it out alive.
 
 ## Episode's Limitations
 * The only animations that can be used are the ones from the behaviors of each creature/character.
@@ -351,6 +351,13 @@ _The following puzzles are in order of appearance._
 Find the missing puzzles to open the main tomb.
 
 ## Suggested Events
+* Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
+* Cassandra encounters Dr. Laios in his laboratory in his bear form. His body is on a lab table.
+* The hunter appears early on and Cassandra has the option to (a) help Dr. Laios or (b) escape and let Dr. Laios in his fate. If Dr. Laios dies, the player can revisit the area and get the shotgun from him. 
+* If Dr. Laios survives, he can accompany Cassandra and kill the infected with her for a short period of time, then help her throughout the game (by leaving healing items and ammo near the save points as Barry from resident evil did).
+* Cassandra (and Dr. Laios) must head to the control room and unlock it to (a) gain access to the roof where the chopper is, (b) find her mother.
+* There should be a scene with the Hunter and Athena where the Hunter can kill her, but doesn't do so, suggesting it's because he remembers they were a couple once.
+* The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode.
 
 
 
