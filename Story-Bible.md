@@ -332,7 +332,7 @@ The game is divided into episodes, with each episode being self-contained, givin
 
 Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a voice crackle through the camera mic from a woman (Athena) who seems to know more than she's letting on. She tells her she's in grave danger and needs to find her in the laboratory's control room if she wants to make it out alive.
 
-## Episode's Limitations
+### Episode's Limitations
 * The only animations that can be used are the ones from the behaviors of each creature/character.
 * The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and Athena.
 * Locations: Morgue, Laboratory, Cemetery.
@@ -340,7 +340,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * Ending: There should be no cliffhanger since this will probably be the only episode we make.
 * Approximate Gameplay Duration: 1 hour.
 
-## Puzzles
+### Puzzles
 _The following puzzles are in order of appearance._
 * **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to: (a) find the missing lever to operate it, (b) Bring back the power to the morgue or find the battery to power the crane.
 
@@ -350,7 +350,7 @@ _The following puzzles are in order of appearance._
 
 Find the missing puzzles to open the main tomb.
 
-## Suggested Events
+### Suggested Events
 * Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
 * Cassandra encounters Dr. Laios in his laboratory in his bear form. His body is on a lab table.
 * The hunter appears early on and Cassandra has the option to (a) help Dr. Laios or (b) escape and let Dr. Laios in his fate. If Dr. Laios dies, the player can revisit the area and get the shotgun from him. 
@@ -359,7 +359,7 @@ Find the missing puzzles to open the main tomb.
 * There should be a scene with the Hunter and Athena where the Hunter can kill her, but doesn't do so, suggesting it's because he remembers they were a couple once.
 * The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode.
 
-## Episode 1 Story Beats
+### Episode 1 Story Beats
 
 
 
