@@ -340,10 +340,15 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 
 ## Puzzles
 _The following puzzles are in order of appearance._
-* **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to: (a) find the missing lever to operate it, (b) Bring back the power to the morgue.
-* **Open the locked cabinets _(Morgue - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
+* **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to: (a) find the missing lever to operate it, (b) Bring back the power to the morgue or find the battery to power the crane.
+
+**Gain access to the chopper _(Laboratory - Required)_:** The control room door of the laboratory's security system is locked. The player needs to gain access to it to unlock doors that will grant them access to the roof of the laboratory where the chopper is. In one of the rooms, the player comes across a [cipher wheel puzzle](https://i.etsystatic.com/15440100/r/il/9d3aa7/1384583488/il_1588xN.1384583488_6572.jpg) while in another one finds that the secret word to unlock the control room is "unlock".
+
+* **Open the locked cabinets _(Morgue & laboratory - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
 
 Find the missing puzzles to open the main tomb.
+
+## Suggested Events
 
 
 
