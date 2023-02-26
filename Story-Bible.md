@@ -348,7 +348,8 @@ _The following puzzles are in order of appearance._
 
 * **Open the locked cabinets _(Morgue & laboratory - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
 
-Find the missing puzzles to open the main tomb.
+Find the missing pieces to open the main tomb.
+optional: create acid to open a lock for the flamethrower 
 
 ### Suggested Events
 * Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
