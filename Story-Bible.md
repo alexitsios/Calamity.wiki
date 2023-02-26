@@ -338,7 +338,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * Locations: Morgue, Laboratory, Cemetery.
 * Weapons: Combat Knife, Pistol, Shotgun, and flame thrower.
 * Ending: There should be no cliffhanger since this will probably be the only episode we make.
-* Approximate Gameplay Duration: 45 mins.
+* Approximate Gameplay Duration: 1 hour.
 
 ## Puzzles
 _The following puzzles are in order of appearance._
