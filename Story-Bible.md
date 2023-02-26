@@ -337,6 +337,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * The only animations that can be used are the ones from the behaviors of each creature/character.
 * The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and the Acolytes.
 * Locations: Morgue, Laboratory, Cemetery.
+* Ending: There should be no cliffhanger since this will probably be the only episode we make.
 
 ## Puzzles
 Morgue: 
