@@ -340,7 +340,6 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * Ending: There should be no cliffhanger since this will probably be the only episode we make.
 
 ## Puzzles
-Morgue: 
-
+Escape the Morgue: The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates.
 
 
