@@ -359,7 +359,7 @@ Find the missing puzzles to open the main tomb.
 * There should be a scene with the Hunter and Athena where the Hunter can kill her, but doesn't do so, suggesting it's because he remembers they were a couple once.
 * The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode.
 
-### Episode 1 Story Beats
+### Story Beats
 
 
 
