@@ -214,9 +214,9 @@ The Player Character appears with the Robe & tactical version. The tactical vers
 # NPCs
 
 ## Athena
-![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
-
 Type: Ally
+
+![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
 
 Athena was a highly respected revered mother in the Theoris Organization, who was in charge of the monastery. Despite her high standing, Athena had a secret – she had a secret relationship with a dark-skinned man, which was considered impure by the Organization's standards. Athena became pregnant eventually by that man. When Cassandra turned 6, Athena's subordinates had enough about her and rebelled against her. They imprisoned Athena in the laboratory and dungeon of the monastery and kept her there as a lab rat. Meanwhile, Cassandra was taken and raised in the same monastery, completely unaware of her mother's existence.
 
