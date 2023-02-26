@@ -222,6 +222,9 @@ Athena was weakened and for the most part remained dormant, till she heard from 
 
 Note: This character appears only in cutscenes or as stationary giving quests to Cassandra.
 
+![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
+
+
 ### Behaviors of Athena
 
 **Movement & Animation:**
@@ -237,9 +240,6 @@ Cutscenes
 Inspirational references:
 
 https://static.wikia.nocookie.net/residentevil/images/1/1b/ChrisAFull.png/revision/latest?cb=20210523144246
-
-![image](https://user-images.githubusercontent.com/11029768/215355426-8fb3ce14-9075-479c-95b3-df394ec71ca0.png)
-
 
 ## Dr. Laios (the bear)
 Type: Ally
