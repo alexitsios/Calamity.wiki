@@ -9,7 +9,7 @@ Calamity is a FREE, episodic, retro (ps1-2) 3d survival horror game with fixed c
 
 https://github.com/alexitsios/Calamity/wiki/_Story-Bible-(depracated)
 
-https://github.com/alexitsios/Calamity/wiki/_Episode-1---Level-Design-Document-(depracated)
+https://github.com/alexitsios/Calamity/wiki/_Episode-1---Level-Design-Document
 
 https://github.com/alexitsios/Calamity/wiki/_Production
 
