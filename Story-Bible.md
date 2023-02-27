@@ -336,7 +336,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * The only animations that can be used are the ones from the behaviors of each creature/character.
 * The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and Athena.
 * Locations: Morgue, Laboratory, Cemetery.
-* Weapons: Combat Knife, Pistol, Shotgun, and flame thrower.
+* Weapons: Combat Knife, Pistol, and flame thrower.
 * Ending: There should be no cliffhanger since this will probably be the only episode we make.
 * Approximate Gameplay Duration: 1 hour.
 
@@ -346,7 +346,7 @@ _The following puzzles are in order of appearance._
 
 * **Gain access to the chopper _(Laboratory - Required)_:** The control room door of the laboratory's security system is locked. The player needs to gain access to it to unlock doors that will grant them access to the roof of the laboratory where the chopper is. In one of the rooms, the player comes across a [cipher wheel puzzle](https://i.etsystatic.com/15440100/r/il/9d3aa7/1384583488/il_1588xN.1384583488_6572.jpg) while in another one finds that the secret word to unlock the control room is "unlock" ;) .
 
-* **Find the key to the chopper _(Cemetery - Required)_:**
+* **Find the key to the chopper _(Cemetery - Required)_:** The players must find the five plaques throughout the game to open the door to the [small tomb](https://s3.amazonaws.com/architecture-org/files/pages/graceland-cemetery-02.jpg). When they do, an infected is right at the door and attacks them. When they kill them and search his corpse, they find the key to the chopper.
 
 * **Gain access to the armory _(Laboratory - Optional)_:** The door is jammed and the key is broken. Cassandra must find three (3) components to make an acid substance so that she can then use it on the door. The armory contains ammo and the flamethrower.
 
@@ -354,12 +354,13 @@ _The following puzzles are in order of appearance._
 
 ### Suggested Events
 * Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
+* Learning: the player gets the combat knife and learns how to use the life savior.
 * Cassandra encounters Dr. Laios in his laboratory in his bear form. His body is on a lab table.
-* The hunter appears early on and Cassandra has the option to (a) help Dr. Laios or (b) escape and let Dr. Laios in his fate. If Dr. Laios dies, the player can revisit the area and get the shotgun from him. 
-* If Dr. Laios survives, he can accompany Cassandra and kill the infected with her for a short period of time, then help her throughout the game (by leaving healing items and ammo near the save points as Barry from resident evil did).
+* The hunter appears early on and hunts Cassandra throughout the game.
+* Dr. Laios accompanies Cassandra in some areas and helps her kill the infected.
 * Cassandra (and Dr. Laios) must head to the control room and unlock it to (a) gain access to the roof where the chopper is, (b) find her mother.
 * There should be a scene with the Hunter and Athena where the Hunter can kill her, but doesn't do so, suggesting it's because he remembers they were a couple once.
-* The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode.
+* The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode, also suggesting that Athena will meet her end by the Hunter.
 
 ### Story Beats
 
