@@ -1,7 +1,5 @@
 The entire story takes place in a monastery on a remote / isolated island. Hereâ€™s a list with a short description of all the locations:
 
-* **Incinerator**: A room where bodies are disposed of through burning, often connected to a morgue or laboratory.
-
 * **Cemetery**: A small area where the remains of important figures within the monastery are buried.
 
 * **Warehouse**: A room or series of rooms where supplies and materials are stored.
@@ -29,44 +27,6 @@ The entire story takes place in a monastery on a remote / isolated island. Hereâ
 NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS AND LEVEL DESIGNERS ARE TO DECIDE WHAT IS TO BE CREATED.
 
 **NOTE 2 - IMPORTANT: ONLY INTERACTION ELEMENTS ARE REQUIRED TO BE CREATED BY THE ENVIRONMENTAL ARTISTS AND LEVEL DESIGNERS BECAUSE THEY ARE BINDED TO THE NARRATIVE OF THE GAME.**
-
-# Incinerator 
-The incinerator is a dimly lit, cavernous room with thick, concrete walls. The air is thick with the smell of smoke and ash, and the sound of crackling flames can be heard in the background. In the center of the room stands a large, industrial furnace, its door open and revealing the raging inferno inside. Around the furnace, there are several metal carts filled with debris, including charred bones and scraps of cloth. The floor is slick with a mixture of ash and soot, and the walls are blackened with smoke. The only source of light comes from a few flickering fluorescents overhead, giving everything an eerie, ghostly quality. The door of the room is made of metal and it is locked, you need a key to open it. you are trapped in this room and you have to find a way out.
-
-## Indicative Incinerator Items
-* Incinerator furnace
-* Ash and debris
-* Control panel for the furnace
-* Pipes and ducts for ventilation
-* Smoke and ash stack
-* Conveyor belt for loading corpses
-* Loading and unloading bay
-* Metal walls and flooring
-* Light fixtures
-* Safety equipment such as fire extinguishers and emergency shut off valves
-* Heavy steel doors for entry and exit
-* Large industrial fans for air circulation
-* Furnace controls and monitoring equipment
-* Protective gear such as gloves and masks
-* Tool storage and workbench
-* Protective clothing storage
-* Loading carts and equipment
-* Garbage bins
-* Warning signs and safety posters
-* Fire alarms
-* CCTV cameras
-* A small office or break room for the workers
-
-## Indicative Incinerator SFX
-* Crackling and popping sounds of fire
-* Whirring and mechanical noises of the cremation process
-* The sound of heavy metal doors opening and closing
-* Echoes of footsteps on the concrete floor
-* The sound of metal gears turning and machinery being operated
-* Distant screams and moans
-* Hissing steam from the cooling process
-* Ambient background noise of the surrounding area
-* The sound of a distant alarm or siren
 
 # Cemetery
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
