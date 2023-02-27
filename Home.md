@@ -12,3 +12,5 @@ https://github.com/alexitsios/Calamity/wiki/_Story-Bible-(depracated)
 https://github.com/alexitsios/Calamity/wiki/_Episode-1---Level-Design-Document-(depracated)
 
 https://github.com/alexitsios/Calamity/wiki/_Production
+
+https://github.com/alexitsios/Calamity/wiki/_Code-Standards
