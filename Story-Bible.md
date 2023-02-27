@@ -346,10 +346,11 @@ _The following puzzles are in order of appearance._
 
 * **Gain access to the chopper _(Laboratory - Required)_:** The control room door of the laboratory's security system is locked. The player needs to gain access to it to unlock doors that will grant them access to the roof of the laboratory where the chopper is. In one of the rooms, the player comes across a [cipher wheel puzzle](https://i.etsystatic.com/15440100/r/il/9d3aa7/1384583488/il_1588xN.1384583488_6572.jpg) while in another one finds that the secret word to unlock the control room is "unlock" ;) .
 
-* **Open the locked cabinets _(Morgue & laboratory - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
+* Find the key to the chopper.
 
-Find the missing pieces to open the main tomb.
-optional: create acid to open a lock for the flamethrower 
+**Gain access to the armory _(Laboratory - Optional)_:** The door is jammed and the key is broken. Cassandra must find three (3) components to make an acid substance so that she can then use it on the door. The armory contains ammo and the flamethrower.
+
+* **Open the locked cabinets _(Morgue & laboratory - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
 
 ### Suggested Events
 * Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
