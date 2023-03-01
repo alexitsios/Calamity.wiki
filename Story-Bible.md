@@ -34,6 +34,8 @@ The ultimate goal of Theoris is to save humanity from itself by pushing it forwa
 
 ## The parasites
 
+![image](https://user-images.githubusercontent.com/11029768/222150459-f9f70c37-574f-4db3-9369-85239b5cfaee.png)
+
 The parasites have central significance to the story and general lore of the game. Some Theoris scholars and scientists, disappointed by the lack of results from the selective breeding process, started believing that the ultimate goal of evolution is the creation of a singular entity that will possess all knowledge and power, effectively becoming a god-like being. This opinion gained popularity, and in the last two decades of the Organization's history, this new program is their main focus; however, the selective breeding project continues, since other scientists believe that for the singularity to happen, they need an entity powerful enough to control it, and here's where the messianic figure comes in place since it could act in a way as the frontal lobe of the hive mind. Additionally, most Theoris scholars and scientists believe that the parasites are a step towards this goal, as they can merge multiple brains together to create a hive mind that will possess the knowledge and experiences of all its hosts. Some scholars also believe that the infected, with their monstrous forms, are the next step in human evolution, as they possess heightened strength and senses. Theoris and its followers believe that by merging all human brains together into a singular entity, they will be able to achieve true enlightenment and transcend the limitations of the human form. They believe that the singularity will be the ultimate messianic figurehead, leading humanity toward a new age of prosperity and enlightenment.
 
 # Creatures
