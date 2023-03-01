@@ -4,7 +4,8 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 # **Gameplay Mechanics**
 * Walk
 * Run
-* Inspect
+* Interaction-Inspect/Take
+* Aim
 * Shoot
 * Equip/Unequip (Inventory)
 * Use (Inventory)
