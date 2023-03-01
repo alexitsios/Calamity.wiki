@@ -16,13 +16,10 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 
 # **Inventory Screen**
 * Clicking the "Z" button (O for the controller) opens the inventory
-* The inventory screen contains the status of the player (health). The player has 3 different health status (Good, Okay, Bad) based on the status avatar's background color has to change (Green, Yellow, Red).
-* The inventory screen contains the Map. (If the player doesn't have the map yet It has to indicates that the player hasn't acquired the info of the map yet).
-* The inventory screen has two panels that can interact with. The files and the inventory panels. The player can navigate between this two options. When the player has select one panel the navigation is locked to that panel spesifcly (for example if the player is clicks the inventory panel, the player is starts to navigate in the inventory panel only.).
-* The player can click the any item in the inventory panel to interaction. Clicking the "C" button (X for the controller) opens the interactions for the selected item. The interactions being use, equip, unequip. The mini images in the panel has the equiped indicator for currently equipped item. Also for the stackablşe items the mini images has the number that indicates the amount of stack.
-
-* Life Saviour how to repair? How to indicate? Will it be always equipped mark or is it better to make a new panel spesifily for it?
-* The player can navigate both horizontal and vertical in the inventory panel but can only move horizontal in the files panel.
+* The inventory screen contains the statuses of the player (health). The player has 3 different health status (Good, Okay, Bad) based on the status avatar's background color has to change (Green, Yellow, Red).
+* The inventory screen contains the Map. (If the player doesn't have the map yet It has to indicate that the player hasn't acquired the info in the map yet).
+* The inventory screen has two panels that can interactable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
+* The player can click any item in the inventory panel to interaction. Clicking the "C" button (X for the controller) opens the interactions for the selected item. The interactions being use, equip, unequip. The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items the mini images have a number that indicates the amount of stack.
 
 
 ## **Current Objective**
