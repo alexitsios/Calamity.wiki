@@ -330,11 +330,11 @@ https://www.sharpinvestments.net/wp-content/uploads/2020/01/77-MARK-2-P1-510x337
 # Outline
 The game is divided into episodes, with each episode being self-contained, giving the team the flexibility to end the game with that specific episode. Depending on the reception, more episodes can be released.
 
-## Episode 1 Blurb
+## Blurb
 
 Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels disoriented, unsure of how she ended up there. She hears a voice crackle through the camera mic from a woman (Athena) who seems to know more than she's letting on. She tells her she's in grave danger and needs to find her in the laboratory's control room if she wants to make it out alive.
 
-### Episode's Limitations
+## Limitations
 * The only animations that can be used are the ones from the behaviors of each creature/character.
 * The first cluster/episode features the following creatures: The Infected, the parasites, and the hunter; and the following characters: Cassandra, Dr. Laios, and Athena.
 * Locations: Morgue, Laboratory, Cemetery.
@@ -342,7 +342,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * Ending: There should be no cliffhanger since this will probably be the only episode we make.
 * Approximate Gameplay Duration: 1 hour.
 
-### Puzzles
+## Puzzles
 * **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to: (a) find the missing lever to operate it, (b) Bring back the power to the morgue or find the battery to power the crane.
 
 * **Gain access to the chopper _(Laboratory - Required)_:** The control room door of the laboratory's security system is locked. The player needs to gain access to it to unlock doors that will grant them access to the roof of the laboratory where the chopper is. In one of the rooms, the player comes across a [cipher wheel puzzle](https://i.etsystatic.com/15440100/r/il/9d3aa7/1384583488/il_1588xN.1384583488_6572.jpg) while in another one finds that the secret word to unlock the control room is "unlock" ;) .
@@ -353,7 +353,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 
 * **Open the locked cabinets _(Morgue & laboratory - Optional)_:** The players can find keys or notes of passwords (such as birthdates) for padlocks to open them.
 
-### Suggested Events
+## Suggested Events
 * Cassandra wakes up in the morgue after Athena, her mother, tries to wake her up.
 * Learning: the player gets the combat knife and learns how to use the life savior.
 * Cassandra encounters Dr. Laios in his laboratory in his bear form. His body is on a lab table.
@@ -363,7 +363,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * There should be a scene with the Hunter and Athena where the Hunter can kill her, but doesn't do so, suggesting it's because he remembers they were a couple once.
 * The hunter tries to kill Cassandra (and Dr. Laios) on the roof. When Cassandra defeats the hunter, Athena appears and tries to distract him while she and Dr. Laios make their escape, marking the ending of the episode, also suggesting that Athena will meet her end by the Hunter.
 
-### Story Beats
+## Story Beats
 
 
 
