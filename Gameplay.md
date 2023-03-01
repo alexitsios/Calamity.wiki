@@ -22,10 +22,6 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 * The player can click any item in the inventory panel to interaction. Clicking the "C" button (X for the controller) opens the interactions for the selected item. The interactions being use, equip, unequip. The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items the mini images have a number that indicates the amount of stack.
 
 
-## **Current Objective**
-One sentence regarding the current objective, a task, that is saying what the player has to do next
-The writer has to define these objectives
-
 ## **Status**
 Status has to change based on the character's HP
 * 100-80 Good
