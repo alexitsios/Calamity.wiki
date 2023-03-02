@@ -15,6 +15,7 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 
 # **Inventory Screen**
 Clicking the "I" button (O for the controller) opens the inventory.
+
 There are 4 different panels in the inventory screen "Avatar, Map, Inventory, and Files".
 * **Avatar:** The player has 3 different health statuses (Good, Okay, Bad) based on the status avatar's background color has to change (Green, Yellow, Red).
 * **Map:** (If the player doesn't have the map yet It has to indicate that the player hasn't acquired the info on the map yet).
