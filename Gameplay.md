@@ -9,17 +9,16 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 * Shoot
 * Equip/Unequip (Inventory)
 * Use (Inventory)
-* ~~Inspect (Inventory)~~
 
 # **Controls**
 ![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
 # **Inventory Screen**
-* Clicking the "Z" button (O for the controller) opens the inventory
+* Clicking the "I" button (O for the controller) opens the inventory
 * The inventory screen contains the statuses of the player (health). The player has 3 different health status (Good, Okay, Bad) based on the status avatar's background color has to change (Green, Yellow, Red).
 * The inventory screen contains the Map. (If the player doesn't have the map yet It has to indicate that the player hasn't acquired the info in the map yet).
 * The inventory screen has two panels that can interactable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
-* The player can click any item in the inventory panel to interaction. Clicking the "C" button (X for the controller) opens the interactions for the selected item. The interactions being use, equip, unequip. The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items the mini images have a number that indicates the amount of stack.
+* The player can click any item in the inventory panel to interaction. Clicking the "E" button (X for the controller) opens the interactions for the selected item. The interactions being use, equip, unequip. The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items the mini images have a number that indicates the amount of stack.
 
 
 ## **Status**
@@ -32,9 +31,8 @@ Status has to change based on the character's HP
 ## **Combat**
 * Player has to equip weapons via inventory
 * Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
-* Holding the "X" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
-* While Cass is in an attack state pressing the "C" button (X for the controller) fires the equipped item
-* While Cass is in an attack state pressing the "Z" button (O for the controller) reloads the equipped gun
+* Holding the "RMB" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
+* While Cass is in an attack state pressing the "LMB" button (X for the controller) fires the equipped item
 
 ## **Weapons**
 ### **Combat Knife**
@@ -58,10 +56,10 @@ Status has to change based on the character's HP
 
 --- **Behaviour**
 
-* Holding "X" ("R1") will change Cass's position to attack.
-* Pressing "C" ("X") will swing the combat knife. 
-* Holding "C" ("X") will swing the combat knife continuously.
-* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+* Holding "RMB" ("R1") will change Cass's position to attack.
+* Pressing "LMB" ("X") will swing the combat knife. 
+* Holding "LMB" ("X") will swing the combat knife continuously.
+* If the player press "LMB" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
 
  
 ### **Basic Pistol**
@@ -84,10 +82,10 @@ Status has to change based on the character's HP
 
 --- **Behaviour**
 
-* Holding "X" ("R1") will change Cass's position to attack.
-* Pressing "C" ("X") will fire the pistol. 
-* Holding "C" ("X") will keep firing the pistol continuously.
-* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+* Holding "RMB" ("R1") will change Cass's position to attack.
+* Pressing "LMB" ("X") will fire the pistol. 
+* Holding "LMB" ("X") will keep firing the pistol continuously.
+* If the player press "LMB" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ### **Shotgun**
 ![image (1)](https://user-images.githubusercontent.com/69505363/215360713-c4c47b9c-1a3d-49b0-894e-e09a6b5c4e42.png)
@@ -114,10 +112,10 @@ Status has to change based on the character's HP
 
 --- **Behaviour**
 
-* Holding "X" ("R1") will change Cass's position to attack.
-* Pressing "C" ("X") will fire the shotgun. 
-* Holding "C" ("X") will keep firing the shotgun continuously.
-* If the player press "C" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
+* Holding "RMB" ("R1") will change Cass's position to attack.
+* Pressing "LMB" ("X") will fire the shotgun. 
+* Holding "LMB" ("X") will keep firing the shotgun continuously.
+* If the player press "LMB" ("X") at the correct time rather than holding it. It will attack faster. (if the animation is 3 seconds while holding and pressing the button at the correct times (you can call it an animation cancel) it will reduce it to 2.5 sec (numbers are given just for the example))
  
 ### **Submachine Gun**
 ![image](https://user-images.githubusercontent.com/69505363/215360725-ba314b6a-4b5b-4b3f-a1fe-96776da2e3f2.png)
@@ -180,8 +178,8 @@ Status has to change based on the character's HP
 
 --- **Behaviour**
 
-* Holding "X" ("R1") will change Cass's position to attack.
-* Holding "C" ("X") will keep firing the flamethrower continuously.
+* Holding "RMB" ("R1") will change Cass's position to attack.
+* Holding "LMB" ("X") will keep firing the flamethrower continuously.
 * Flamethrower has an open bolt delay.
 * Flamethrower creates a burning status. 
  
@@ -205,8 +203,8 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 
 --- **Behaviour**
 
-* Holding "X" ("R1") will change Cass's position to attack.
-* Pressing "C" ("X") will fire the rocket.
+* Holding "RMB" ("R1") will change Cass's position to attack.
+* Pressing "LMB" ("X") will fire the rocket.
 * Rocket launcher has area damage.
 
 # **Enemies**
