@@ -12,7 +12,3 @@ To help each member enhance their portfolio and see the process when making a 3d
 Survival Horror
 
 ## Theme & Setting
-
-
-# Design Process
-![image](https://user-images.githubusercontent.com/11029768/215598441-c911dd1f-0488-4a93-a6dc-eb5043acb9ad.png)
