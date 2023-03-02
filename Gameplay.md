@@ -24,10 +24,9 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 
 ## **Status**
 Status has to change based on the character's HP
-* 100-80 Good
-* 79-50 Okay
-* 49-10 Bad
-* 9-1 Critical
+* 100-70 Good
+* 69-30 Okay
+* 29-1 Critical
 
 # **Weaponary**
 ## **Combat**
