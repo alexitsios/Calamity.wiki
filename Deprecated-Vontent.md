@@ -1,5 +1,3 @@
-# Deprecated Content
-
 https://github.com/alexitsios/Calamity/wiki/_Story-Bible-(depracated)
 
 https://github.com/alexitsios/Calamity/wiki/_Episode-1---Level-Design-Document
