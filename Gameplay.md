@@ -12,7 +12,7 @@ Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face
 * ~~Inspect (Inventory)~~
 
 # **Controls**
-![Controls](https://user-images.githubusercontent.com/69505363/213844451-c408f11d-fa52-4a6f-9c23-4f27e1c827f6.png)
+![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
 # **Inventory Screen**
 * Clicking the "Z" button (O for the controller) opens the inventory
