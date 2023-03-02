@@ -11,7 +11,7 @@ To help each member enhance their portfolio and see the process when making a 3d
 ## Genre
 Survival Horror
 
-## Theme & Setting.
+## Theme & Setting
 
 
 # Design Process
