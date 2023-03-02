@@ -48,13 +48,11 @@ Status has to change based on the character's HP
 
 --- **Ammunition**
 
-* No ammo (can't use if it has to be repaired)
-* Can be used up to 2 times (then turns into a broken knife and has to repair)
+* No ammo 
 
 --- **Damage**
 
 * Basic Damage 20
-* Can use automatically only in the dying status (When the player's health reaches 0) and kills the attacking enemy immediately (if it’s a boss stun)
 
 --- **Behaviour**
 
