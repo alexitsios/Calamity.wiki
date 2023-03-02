@@ -67,7 +67,7 @@ Status has to change based on the character's HP
 
 **Fictional Name:** T-9 Aprodhite P-026
 
-**Real Life Counterpart (for artist reference):** SIG Sauer P226 (Germany/Switzerland)
+**Real-life Counterpart (for artist reference):** SIG Sauer P226 (Germany/Switzerland)
      
 **Basic notes:** A pistol, also known as a handgun, is a type of firearm that is designed to be held and operated with one hand. It typically has a shorter barrel and a smaller overall size compared to other types of firearms such as rifles and shotguns. Pistols are commonly used for self-defense and as a secondary weapon in military and law enforcement operations.
 
@@ -92,7 +92,7 @@ Status has to change based on the character's HP
 
 **Fictional name:** Aki-Aka Series Z - 780 (12 Gauge- Pump Action)
 
-**Real life counterpart(for artist reference):** Mossberg 590 shotgun 12 gauge (see the image below)
+**Real-life counterpart(for artist reference):** Mossberg 590 shotgun 12 gauge (see the image below)
 
 **Basic Idea:** A shotgun is a type of firearm that is designed to fire multiple small projectiles, known as pellets or shots, at once. The projectiles are housed in a shell, which is inserted into the chamber of the shotgun before being fired. The shot spreads out as it travels through the barrel of the shotgun, making it an effective weapon for close-range engagements.
 
@@ -154,7 +154,7 @@ Status has to change based on the character's HP
 
 **Fictional Name:** U Sam 1591
 
-**Real life counterpart (for artist reference):** M2-2 flamethrower
+**Real-life counterpart (for artist reference):** M2-2 flamethrower
 
 **Basic Idea:** A flamethrower is a type of weapon that projects a stream of fire at a target. It typically consists of a pressurized tank that holds a flammable liquid, such as gasoline or napalm, and a nozzle that sprays the liquid out in the form of a flame. The flame can be ignited by an electric spark or a pilot light.
 
