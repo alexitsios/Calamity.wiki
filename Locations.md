@@ -48,38 +48,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 * The sound of distant footsteps on gravel or stone paths.
 * Slight wind blowing through trees or rustling of leaves.
 
-# Warehouse
-The warehouse is a cramped and dimly lit space, with stacks of boxes and crates lining the walls. The air is musty and thick with the smell of damp wood and mold. The narrow corridors between the stacks are tight and claustrophobic, making it easy to get disoriented. It's clear that the warehouse hasn't been used in some time, as cobwebs hang from the ceiling and dust covers the floor. The only light comes from a few flickering bulbs hanging from the ceiling, casting eerie shadows on the walls. The sound of dripping water can be heard in the distance, adding to the eerie atmosphere. The limited space and close corridors make it easy for enemies to ambush the player.
 
-## Indicative Warehouse Items
-* Rows of metal shelving units
-* Wooden crates and boxes
-* Forklift
-* Pallets
-* Industrial lighting fixtures
-* Concrete flooring
-* Metal roll-up door
-* Dusty and cobweb-covered tools and equipment
-* Stack of old newspapers or documents
-* Rusty chain and lock
-* Pipes and ductwork on the ceiling
-* Warning signs and caution tape
-* Holes or gaps in the walls and roof.
-* Exposed electrical wiring
-* Stacks of empty and/or broken furniture
-* Piles of debris, such as broken glass or metal scraps
-* Maintenance equipment, such as a ladder or tool box
-* Pest control materials
-* Safety signs, such as fire extinguisher or emergency exit
-* Discarded personal items like gloves, hats, or shoes.
-
-## Indicative Warehouse SFX
-* Creaking and groaning of old wooden beams and metal pipes
-* The sound of footsteps on concrete floors
-* The sound of dripping water from leaks in the roof
-* The sound of rats scurrying around in the walls
-* The sound of gusts of wind blowing through cracks in the walls
-* The sound of a creaky door opening and closing.
 
 # Laboratory (taken by cloudphobos)
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
@@ -136,6 +105,39 @@ The morgue is a dimly lit room, with a chill in the air that seems to permeate t
 * The sound of a cold room's door opening and closing.
 * The sound of dripping water.
 * The sound of footsteps echoing on tile flooring.
+
+# Warehouse
+The warehouse is a cramped and dimly lit space, with stacks of boxes and crates lining the walls. The air is musty and thick with the smell of damp wood and mold. The narrow corridors between the stacks are tight and claustrophobic, making it easy to get disoriented. It's clear that the warehouse hasn't been used in some time, as cobwebs hang from the ceiling and dust covers the floor. The only light comes from a few flickering bulbs hanging from the ceiling, casting eerie shadows on the walls. The sound of dripping water can be heard in the distance, adding to the eerie atmosphere. The limited space and close corridors make it easy for enemies to ambush the player.
+
+## Indicative Warehouse Items
+* Rows of metal shelving units
+* Wooden crates and boxes
+* Forklift
+* Pallets
+* Industrial lighting fixtures
+* Concrete flooring
+* Metal roll-up door
+* Dusty and cobweb-covered tools and equipment
+* Stack of old newspapers or documents
+* Rusty chain and lock
+* Pipes and ductwork on the ceiling
+* Warning signs and caution tape
+* Holes or gaps in the walls and roof.
+* Exposed electrical wiring
+* Stacks of empty and/or broken furniture
+* Piles of debris, such as broken glass or metal scraps
+* Maintenance equipment, such as a ladder or tool box
+* Pest control materials
+* Safety signs, such as fire extinguisher or emergency exit
+* Discarded personal items like gloves, hats, or shoes.
+
+## Indicative Warehouse SFX
+* Creaking and groaning of old wooden beams and metal pipes
+* The sound of footsteps on concrete floors
+* The sound of dripping water from leaks in the roof
+* The sound of rats scurrying around in the walls
+* The sound of gusts of wind blowing through cracks in the walls
+* The sound of a creaky door opening and closing.
 
 # Library
 The library is a dimly lit room filled with rows upon rows of ancient books, their leather bindings worn with age. The musty scent of paper and ink permeates the air. The walls are lined with shelves reaching up to the high ceiling, each one stacked with books of various sizes and colors. A large wooden ladder on wheels sits at the end of one aisle, allowing access to the upper shelves. A long wooden table sits in the center of the room, surrounded by comfortable looking armchairs. A few oil lamps, casting a flickering light, sit on the table, providing the only source of light in the room. The floor is made of polished stone, and the room is kept cool by the thick stone walls. A door on one side leads to a small room where the librarian works, and another door on the opposite side leads to a balcony overlooking the courtyard.
