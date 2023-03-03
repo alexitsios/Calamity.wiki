@@ -1,12 +1,14 @@
-The entire story takes place in a monastery on a remote / isolated island. Here’s a list with a short description of all the locations:
+The entire story takes place in the laboratory of Theoris' monastery on a remote / isolated island. Here’s a list with a short description of all the locations:
 
 * **Cemetery**: A small area where the remains of important figures within the monastery are buried.
-
-* **Warehouse**: A room or series of rooms where supplies and materials are stored.
 
 * **Laboratory**: A room or series of rooms where scientific research and experimentation is conducted.
 
 * **Morgue**: A room where corpses are stored and examined.
+
+The following locations are under consideration, provided we proceed with creating two more episodes for the game, but should be ignored for now.
+
+* **Warehouse**: A room or series of rooms where supplies and materials are stored.
 
 * **Library**: A room where books, manuscripts, and other historical documents are kept.
 
