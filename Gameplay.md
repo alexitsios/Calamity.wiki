@@ -35,10 +35,10 @@ Status has to change based on the character's HP
 * 29-1 Critical
 
 # **Items**
-* Weapons
-* Ammunation for each weapon 
-* Med-Kit
-* Bandage
+* [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
+* Ammunation for each weapon (this is also mentioned on the weapons section) 
+* Med-Kit (Heal 100)
+* Bandage (Heal 30) 
 * Puzzle items
 
 # **Weaponary**
