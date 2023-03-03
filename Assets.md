@@ -1,14 +1,5 @@
 |Asset Name|Used In|Description|File Name|Artist|
 |----------|-------|-----------|---------|------|
-|Oil Tank|Used in the oil tanker room|An oil container|prop_oil_Tank.fbx|Dimitris|
-|Pipe 1|Used in the oil tanker room|A long pipe|prop_pipe1.fbx|Dimitris|
-|Pipe 2|Used in the oil tanker room|A small length pipe an end attached|prop_pipe2.fbx|Dimitris|
-|Locker|Incinerator Square|Simply a locker that was requested from the old list|prop_locker.fbx|Dimitris|
-|Wall Light|Incinerator Square|A prop that can be used on a wall for lightning|prop_wall_light.fbx|Dimitris|
-|Table|Used in the Incinerator Square|worn out table|prop_table.fbx|Dimitris|
-|Door1|Incinerator Square|A door prop|prop_door1.fbx|Dimitris|
-|Door2|Incinerator Square|A rusty door|prop_door2.fbx|Dimitris|
-|Door3|Incinerator Square|A wooden door|prop_door3.fbx|Dimitris|
 |Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|Esso|
 |Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|Adrian|
 |Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
