@@ -3,8 +3,8 @@
 
  
 # **Gameplay Mechanics**
-* Walk
 * Run
+* Walk
 * Interaction-Inspect/Take
 * Aim
 * Shoot
