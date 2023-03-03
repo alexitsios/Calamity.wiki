@@ -1,5 +1,6 @@
 # **Core Gameplay Loop**
-Kill enemies ---> Find clues ---> Solve puzzles ---> Find a new weapon ---> Face the boss ---> Repeat
+![Untitled Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
+
  
 # **Gameplay Mechanics**
 * Walk
