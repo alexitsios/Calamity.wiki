@@ -6,7 +6,7 @@ The entire story takes place in the laboratory of Theoris' monastery on a remote
 
 * **Morgue**: A room where corpses are stored and examined.
 
-The following locations are under consideration, provided we proceed with creating two more episodes for the game, but should be ignored for now.
+**The following locations are under consideration, provided we proceed with creating two more episodes for the game, but should be ignored for now.**
 
 * **Warehouse**: A room or series of rooms where supplies and materials are stored.
 
