@@ -93,7 +93,7 @@ Note: pistol doesn't cause that big of damage to it, so I don't think we need an
 * Cutscenes
 
 
-## The Parasites
+## The xenoparasites
 ![image](https://user-images.githubusercontent.com/11029768/222150459-f9f70c37-574f-4db3-9369-85239b5cfaee.png)
 
 The parasites are highly intelligent and work together to achieve their goal of infecting and controlling a host. They are able to communicate with each other telepathically, allowing them to coordinate their attacks and take over their host as quickly and efficiently as possible. They can manipulate the host's body to suit their needs, causing them to mutate and become more monstrous in appearance. 
