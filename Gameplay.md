@@ -14,6 +14,11 @@
 # **Controls**
 ![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
+# **Settings Screen**
+Pressing "ESC" (Options for the controller) pause the game and opens the settings screen.
+
+**Note:** Programmers can define the necessary part of the Settings Screen.
+
 # **Inventory Screen**
 Clicking the "I" button (O for the controller) opens the inventory.
 
