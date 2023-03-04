@@ -51,7 +51,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 
 
 
-# Laboratory (taken by cloudphobos)
+# Laboratory (Taken by C_P)
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
 
 ## Indicative Laboratory Items
@@ -84,7 +84,7 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 * Sound of doors opening and closing
 * Sound of papers rustling or being shuffled.
 
-# Morgue
+# Morgue (Taken by Spell)
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
 ## Indicative Morgue Items
