@@ -26,7 +26,7 @@ The entire story takes place in the laboratory of Theoris' monastery on a remote
 
 * **Guest quarters**: A place where visitors were received and accommodated.
 
-NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS AND LEVEL DESIGNERS ARE TO DECIDE WHAT IS TO BE CREATED, EXCEPT FOR THE INTERACTION ELEMENTS, WHICH ARE REQUIRED FOR THE NARRATIVE OF THE GAME.**
+**NOTE 1: ALL DESCRIPTIONS, ITEMS, AND SFX ARE INDICATIVE. ENVIRONMENTAL ARTISTS AND LEVEL DESIGNERS ARE TO DECIDE WHAT IS TO BE CREATED, EXCEPT FOR THE INTERACTION ELEMENTS, WHICH ARE REQUIRED FOR THE NARRATIVE OF THE GAME.**
 
 # Cemetery
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
