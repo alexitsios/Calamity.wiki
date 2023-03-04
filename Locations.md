@@ -34,7 +34,7 @@ The entire story takes place in the laboratory of Theoris' monastery on a remote
 # Cemetery
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
 
-## Indicative Cemetery Items (Taken by Adrian)
+## Indicative Cemetery Items (Assigned to Adrian)
 * Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization. **Adrian**
 * A central monument or statue dedicated to the most important figureheads of the Theoris.
 * A caretaker's shed or tools for maintaining the cemetery. **Adrian**
@@ -54,7 +54,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 # Laboratory
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
 
-## Indicative Laboratory Items (Taken by C_P)
+## Indicative Laboratory Items (Assigned to C_P)
 * Laboratory tables
 * Beakers, flasks, and test tubes
 * Bunsen burners
@@ -87,7 +87,7 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 # Morgue
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
-## Indicative Morgue Items (Taken by Spell)
+## Indicative Morgue Items (Assigned to Spell)
 * Stainless steel autopsy table with drains and a hinged section for easy removal of organs
 * Various surgical instruments such as scalpels, scissors, and forceps
 * Mortuary refrigerator or freezer for storing bodies
