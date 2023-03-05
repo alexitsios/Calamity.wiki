@@ -87,6 +87,7 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 * Sound of papers rustling or being shuffled.
 
 # Morgue
+![](https://gyazo.com/44214f32ad9dd19d2dc07c2ad51fe408)
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
 ## Indicative Morgue Items (Assigned to Spell)
