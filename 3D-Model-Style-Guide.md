@@ -33,5 +33,5 @@ When exporting, remember to:
 
 ![Example](https://i.imgur.com/0qjPIKh.png)
 
-#Texture Parameters
+# Texturing Parameters
 Each object needs to have a 256x256 texture attached to it. For smaller objects, it is possible to combine them into a single "kit" so that multiple objects can have the same texture map. That way we don't have small objects with too high of a pixel density. 
