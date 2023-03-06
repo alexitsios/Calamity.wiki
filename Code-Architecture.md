@@ -1,4 +1,7 @@
-_This document is in development and nothing is set in stone._
+### Update March 6, 2023
+This document is currently being redone and the information is not representative of our ongoing game architecture.
+
+Check back in a few days. It should be more accurate by the end of the week (3/10/23 - 3/12/23).
 
 # Monsters
 ## Monster Factory Module
