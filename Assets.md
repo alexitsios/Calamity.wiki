@@ -5,14 +5,12 @@
 |Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
 |Magazines|Reception|A stack of magazines on the reception table|prop_magazines.fbx|
+|Bigger Tombstone|Cemetery|A more elaborate tombstone|prop_tombstone2.fbx|Adrian|
 |Tombstone|Cemetery|A simple gray tombstone|prop_tombstone.fbx|Adrian|
-|Dirt Mound|Cemetery|A mound of dirt in front of the gravestones|prop_dirt_mound.fbx|Adrian|
 |Gate|Cemetery|A Gate texture used around the cemetery|prop_gate.fbx|Adrian|
 |Broken Gate|Cemetery|A rusted up and broken part of the gate in the cemetery|prop_broken_gate.fbx|Adrian|
 |Hanging Light|Cemetery|The hanging lightbulb prop at the front of the stairs|prop_lightbulb.fbx|Adrian|
-|Dead Nurse|Cemetery|A dead nurse laying on the ground in front of tombstones|prop_nurse.fbx|Esso|
 |Grave|Cemetery|Graves in front of the tombstones|prop_grave.fbx|Adrian|
-|Central Statue|Cemetery|A central monument or statue dedicated to the most important figureheads of the Theoris|prop_central_statue.fbx|Adrian|
 |Caretaker Shed|Cemetery|A caretaker's shed or tools for maintaining the cemetery|prop_caretaker_shed.fbx|Adrian|
 |Flowers and Plants|Cemetery|Flowers or other decorative plants placed on or around the graves|prop_flowers.fbx|Adrian|
 |Bench|Cemetery|Benches or seating areas for visitors to rest|prop_cemetery_bench.fbx|Adrian|
