@@ -89,7 +89,7 @@ The laboratory is a dimly lit room filled with various scientific equipment and 
 * Sound of papers rustling or being shuffled.
 
 # Morgue
-![Calamity_Morgue_Layout (1)](![image](https://user-images.githubusercontent.com/11029768/223048847-4c88a6e0-4ff9-43f2-a120-e5a2e593e64d.png))
+![image](https://user-images.githubusercontent.com/11029768/223048942-d4d4ba20-afd6-41c7-971f-965cab59ffbe.png)
 
 The morgue is a dimly lit room, with a chill in the air that seems to permeate the very walls. The floor is made of cold, gray tile and the walls are lined with shelves filled with jars containing various body parts floating in preservatives. In the center of the room sits a long, stainless steel table, surrounded by bright overhead lights, and various tools and instruments. Along one wall is a row of stainless steel drawers, each labeled with a name or number. The room is silent, save for the hum of the refrigeration unit keeping the bodies inside at a constant, chilly temperature. The atmosphere is one of death and decay, with the overwhelming smell of formaldehyde and other chemicals used to preserve the bodies.
 
