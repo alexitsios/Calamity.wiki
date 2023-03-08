@@ -40,7 +40,7 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 
 **Video**
 
-* **Resolution** - 
+* **Resolution** 
 
 **16:9**
 2560x1440
