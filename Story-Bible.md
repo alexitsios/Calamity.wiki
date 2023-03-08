@@ -345,7 +345,7 @@ Cassandra finds herself in a cold and dark morgue. Her head aches, and she feels
 * Approximate Gameplay Duration: 1 hour.
 
 ## Puzzles
-* **Power the Portable Patient Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable patient crane](https://img.interempresas.net/FotosArtProductos/P100325.jpg) to move the heavy crates. Cassandra needs to power the morgue by finding fuses and doing a small puzzle, then getting the lever from one of the rooms unlocked by the power turning on.
+* **Power the Portable Crane _(Morgue - Required)_:** The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby portable crane (https://www.topregal.us/out/pictures/generated/product/1/1600_1100_75/207170_220633_Motorkran_MHK2000_Beine-seitlich-vorne.jpg) to move the heavy crates. Cassandra needs to power the morgue by finding fuses and doing a small puzzle, then getting the lever from one of the rooms unlocked by the power turning on.
 
 * **Gain access to the chopper _(Laboratory - Required)_:** The control room door of the laboratory's security system is locked. The player needs to gain access to it to unlock doors that will grant them access to the roof of the laboratory where the chopper is. In one of the rooms, the player comes across a [cipher wheel puzzle](https://i.etsystatic.com/15440100/r/il/9d3aa7/1384583488/il_1588xN.1384583488_6572.jpg) while in another one finds that the secret word to unlock the control room is "unlock" ;) .
 
