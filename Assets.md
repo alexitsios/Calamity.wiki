@@ -17,3 +17,9 @@
 |Letter|Main Working Area|A small envelope|prop_letter.fbx|
 |Key|Main Working Area|A silver key that unlocks the final room of the episode|prop_key.fbx|
 |Table|Main Working Area|Round reception table for center of reception room|prop_reception_table.fbx|
+
+|Cassandra Robe|Main Player Character|The player character Cassandra in her robe outfit|cassandra_robe.fbx|Esso|
+|Cassandra Tactical|Main Player Character|The player character Cassandra in her tactical outfit|cassandra_tactical.fbx|Esso|
+|The Hunter|Boss|A boss called The Hunter|hunter.fbx|Esso|
+|Infected Advanced|Enemy|The advanced mutation version of the Infected enemy|infected_advanced.fbx|Esso|
+
