@@ -22,7 +22,9 @@
 
 # **Settings Menu**
 The player can open settings menu from main menu
+
 or
+
 Pressing "ESC" (Options for the controller) pause the game and opens the settings screen. 
 
 
