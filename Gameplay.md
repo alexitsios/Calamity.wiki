@@ -20,10 +20,10 @@ The player can navigate with navigation buttons (WASD for keyboard, D-pad for th
 or
 
 The Player can navigate with the mouse pressing LMB will activate the buttons.
-* Continue - Clicking this button starts the last save. (if there's not any saved game it can't be clicked)
-* New Game - Clicking this button starts game from the beginning. (if there's any saved game the player gets warning pop-up that warns about the creating new save will delete the existing progress).
-* Settings - Clicking this button opens the settings menu.
-* Exit - Clicking this button closes the game.
+* **Continue** - Clicking this button starts the last save. (if there's not any saved game it can't be clicked)
+* **New Game** - Clicking this button starts game from the beginning. (if there's any saved game the player gets warning pop-up that warns about the creating new save will delete the existing progress).
+* **Settings** - Clicking this button opens the settings menu.
+* **Exit** - Clicking this button closes the game.
 
 # **Settings Menu**
 The player can open settings menu from main menu
