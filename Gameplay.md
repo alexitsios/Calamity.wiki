@@ -21,9 +21,11 @@
 * Exit - Clicking this button closes the game.
 
 # **Settings Menu**
-Pressing "ESC" (Options for the controller) pause the game and opens the settings screen.
+The player can open settings menu from main menu
+or
+Pressing "ESC" (Options for the controller) pause the game and opens the settings screen. 
 
-**Note:** Programmers can define the necessary part of the Settings Screen.
+
 
 # **Game Menu**
 Clicking the "I" button (O for the controller) opens the inventory.
