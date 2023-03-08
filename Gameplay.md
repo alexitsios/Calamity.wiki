@@ -15,6 +15,11 @@
 ![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
 # **Main Menu**
+The player can navigate with navigation buttons (WASD for keyboard, D-pad for the controllers) pressing action button (E for keyboard, X for controllers) will activate the buttons. 
+
+or
+
+The Player can navigate with the mouse pressing LMB will activate the buttons.
 * Continue - Clicking this button starts the last save. (if there's not any saved game it can't be clicked)
 * New Game - Clicking this button starts game from the beginning. (if there's any saved game the player gets warning pop-up that warns about the creating new save will delete the existing progress).
 * Settings - Clicking this button opens the settings menu.
