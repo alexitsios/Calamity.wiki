@@ -39,7 +39,6 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 **Video**
 
 * **Resolution**
-
 * **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default Full-Screen)
 * **Brightness** - The Player can move the slider from 100 to 0 (it effects the brightness of the game) (default 50)
 
