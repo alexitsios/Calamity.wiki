@@ -1,6 +1,4 @@
-# Code Standards and Guidelines
-
-Ignore this page for the moment. It's in development.
+**This page is in development. Ignore for now.**
 
 # C# Unity Coding Standards
 
