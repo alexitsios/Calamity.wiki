@@ -1,6 +1,5 @@
 |Asset Name|Used In|Description|File Name|Artist|
 |----------|-------|-----------|---------|------|
-|Burnt Corpse|Incinerator Square|Burnt corpses of clones (different to Cassandra) which fill the room|prop_corpse_burnt.fbx|Esso|
 |Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|Adrian|
 |Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
