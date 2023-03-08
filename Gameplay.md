@@ -32,6 +32,10 @@ or
 
 Pressing "ESC" (Options for the controller) pause the game and opens the settings screen. 
 
+*Master Volume
+*SFX Volume
+*Music Volume
+
 
 
 # **Game Menu**
