@@ -34,19 +34,42 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 
 **Controls**
 
-* **Controls** - The player can't change the controls but can see the control scheme. 
+* **Current Controls** - The player can see the current control scheme.
+* **Changing Controls** - The Player can click each of the controls to config the buttons.
+* **Reset Button** - Resets config to original control scheme.
 
 **Video**
 
-* **Resolution**
+* **Resolution** - 
+
+**16:9**
+2560x1440
+1920x1080
+1366x768
+1280x720
+
+**16:10**
+1920x1200
+1680x1050
+1440x900
+1280x800
+
+**4:3**
+1024x768
+800x600
+640x480
+
 * **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default Full-Screen)
 * **Brightness** - The Player can move the slider from 100 to 0 (it effects the brightness of the game) (default 50)
+* **Contrast** - The Player can move the slider from 100 to 0 (it effects the contrast of the game) (default 50)
+* **Gamma** - The Player can move the slider from 100 to 0 (it effects the gamma value of the game) (default 50)
 
 **Audio**
 
 * **Master Volume** - The Player can move the slider from 100 to 0 (it effects all sounds in the game) (default 100)
 * **SFX Volume** - The Player can move the slider from 100 to 0 (it effects only SFX sounds in the game) (default 100)
 * **Music Volume** - The Player can move the slider from 100 to 0 (it effects only musics in the game) (default 100)
+* **Dialogue Volume** - The Player can move the slider from 100 to 0 (it effects only dialogues in the game) (default 100)
 * **Subtitles** - The Player can open or close the subtitles (any narration will show up as a subtitle if it's on) (default off)
 
 
