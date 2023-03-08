@@ -33,12 +33,18 @@ or
 Pressing "ESC" (Options for the controller) pause the game and opens the settings screen. 
 
 **Controls**
+
 * **Controls** - The player can't change the controls but can see the control scheme. 
+
 **Video**
+
 * **Resolution**
+
 * **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default Full-Screen)
 * **Brightness** - The Player can move the slider from 100 to 0 (it effects the brightness of the game) (default 50)
+
 **Audio**
+
 * **Master Volume** - The Player can move the slider from 100 to 0 (it effects all sounds in the game) (default 100)
 * **SFX Volume** - The Player can move the slider from 100 to 0 (it effects only SFX sounds in the game) (default 100)
 * **Music Volume** - The Player can move the slider from 100 to 0 (it effects only musics in the game) (default 100)
