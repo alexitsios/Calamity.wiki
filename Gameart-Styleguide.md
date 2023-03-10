@@ -97,17 +97,3 @@ We still largely have to rely on similar inspiration sources used by the old gam
 ### Let's leave shading to the machine.
      Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
 ## PBR Textures (PBR TEXTURES FOR DUMMIES? EVERYTHING FROM NORMALS TO HEIGHTMAPS? MAKE IT SOUND APPROACHABLE FOR ANYONE)
-
-# Section 3: Environments
-## How do we design for a fixed camera angle?
-## When do start thinking about transitions between scenes?
-The answer is now. This isn't exactly on the people in the asset pipeline, but concerns keeping track of the assets. Moving between scenes means unloading and loading resources. We have to strike a balance between fast loading times and not taking up too many resources.
-
-In an ideal world, we could keep all assets loaded in at all times, but that's a huge waste of resources in real life applications and would make initial loading times a nightmare.
-
-If we keep track of what assets we use in any given scene, we can make predictions of which assets to keep or load into memory and which ones to dump to free up space.
-
-Hold on, who does that information concern? It's not quite for level designers, doesn't that concern the programmers? - It's best to figure it out early. Who holds what knowledge is not always clear cut. The designers might have never considered the idea, the programmers may not have thought of it, it might be up to you to bring it up.
-## Do we care what's behind that wall?
-Depending on the art direction, the outside of a castle doesn't have to be as big as the inside. Just like entry and exit points of dungeons don't have to line up perfectly with the overworld if you're transitioning between independent scenes.
-Spatial awareness is good, but depending on the requirements, you may not have a layout to work with or even have to manage 
