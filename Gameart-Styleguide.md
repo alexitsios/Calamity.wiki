@@ -79,6 +79,22 @@ THIS MADE BETTER SENSE IN THE ORIGINAL ORDER, EDIT/REWRITE WITH NEW ORDER IN MIN
 First off, it means that where we want to set limitations isn't as clear cut as saying we need to make the game with the same limitations as on original hardware. But we can and should still take inspiration by the quality achievable using minimal resources.
 We still largely have to rely on similar inspiration sources used by the old games.
 
+Stylistic choices are made when we're abstracting the visuals of a real life object and decide on how to represent it.
+
+Important questions to answer before these choices can be made are:
+* What type of object is it?
+Is it part of the ambience? Clutter? An interactible? An item to be picked up? A game character?
+Parts of the ambience are scene defining objects. Usually only used a small handful of times to define a scene.
+Interactibles are often scene defining objects of similar detail, but might make use of animations, like pulling a lever, pushing a button.
+Clutter entails bottles, dirt piles, small objects. They are usually used many times throughout many scenes.
+Items are usually small objects meant to be picked up and looked at closely.
+Game characters are some of the most detailed models we use, seen from many angles and sides.
+* How much screen space will the object take up?
+Ambience objects can take up a majority of a screen. It can be an entire room, it can also just be a lantern.
+YOU LEFT OFF HERE
+* How often is the object used, and from how many angles is it visible?
+* 
+
 # Section 1: 3D models
 ## What are effective low poly shapes?
 ## When to use polys and when to use tris?
