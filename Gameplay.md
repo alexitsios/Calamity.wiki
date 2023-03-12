@@ -87,6 +87,7 @@ Status has to change based on the character's HP
 
 # **Save System**
 * The game has auto save system. The auto saves will be triggered by the checkpoints. 
+
 **Note**: For now the writers defining the checkpoints for the auto saves. But this has to be balanced by me later on.
 
 # **Weaponary**
