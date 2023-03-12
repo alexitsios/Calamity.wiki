@@ -88,6 +88,11 @@ Status has to change based on the character's HP
 # **Save System**
 * The game has auto save system. The auto saves will be triggered by the checkpoints. 
 
+1. The player comes to the checkpoint (it can be a new location or completing a new objective, which is predefined by writers.)
+2. The game automatically saves the progress. (There can be a logo, animation on the bottom right corner that indicates the game is saving.)
+3. If the player quits the game there will be a warning pop up that is saying "unsaved progress will be lost".
+4. When the player comes back and clicks the continue button it will boot the last save automatically.
+
 **Note**: For now the writers defining the checkpoints for the auto saves. But this has to be balanced by me later on.
 
 # **Weaponary**
