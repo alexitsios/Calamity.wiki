@@ -48,17 +48,6 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 1366x768
 1280x720
 
-**16:10**
-1920x1200
-1680x1050
-1440x900
-1280x800
-
-**4:3**
-1024x768
-800x600
-640x480
-
 * **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default Full-Screen)
 * **Brightness** - The Player can move the slider from 100 to 0 (it effects the brightness of the game) (default 50)
 * **Contrast** - The Player can move the slider from 100 to 0 (it effects the contrast of the game) (default 50)
