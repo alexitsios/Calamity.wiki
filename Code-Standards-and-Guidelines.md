@@ -10,7 +10,7 @@ The terms `Standards`, `Guidelines`, and `Conventions` are used interchangeably 
   - Suggested changes will be discussed and finalized after consensus with the team.
   - Let's make something that works best for all of us.
 
-# What are coding standards and guidelines and why do we need them?
+# What are coding guidelines and why do we need them?
 
 Coding guidelines help ensure that code is consistent and easy to understand, regardless of which team member wrote it. This leads to faster code comprehension and improved productivity, especially for team members with less experience. The goal is to be able to read and understand code at a glance. It should be easily understandable even by those who do not know programming. The guidelines also serve as a good starting point for new team members to quickly understand our code structure. Additionally, adhering to coding guidelines can reduce the time spent on reading and understanding code, which can ultimately lower maintenance costs and development time. Overall, coding guidelines benefit both individuals and the team as a whole.
 
