@@ -96,7 +96,7 @@ float jumpHeight = 2.5f * EarthGravity;
 - Follow a Gitflow branching model (details below).
 - Use descriptive commit messages with a summary log of changes you've implemented.
 - Pull frequently and merge changes regularly to avoid merge conflicts.
-- Use code reviews to ensure quality and consistency.
+- Have other members of the team review your work to ensure quality and consistency.
 
 **Gitflow branching model:**
 - This model is based on two main branches: `master` and `develop`. 
