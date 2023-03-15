@@ -58,6 +58,11 @@ Some of our textures will require us to delve into the uncomfortable. **There ar
 ## What makes our graphics immersive?
    Getting the player immersed is the most important precursor to setting the mood. Even though a seasoned gamer may have an easy time immersing themself in any fantasy world, we have to understand the environments and objects we're creating well enough to give the player the illusion that real world rules apply. Decorating a room in an abandoned military facility with broken furniture may serve the theme, but we also have to be clear as to "why" it is broken so players won't start asking too many questions. An undisturbed room can stay in pristine condition and it can take many years for any sort of decay to occur. So when in doubt, ask questions about the context the object will be in before applying weathering effects, blood splatter or similar effects.
 
+All that being said, we will want to create visually realistic depictions of real life objects and materials and not leave the player wondering what they are looking at or complaining something doesn't look right.
+
+Creating realistic assets may sometimes require us to study objects more thoroughly by looking at pictures and videos, breaking them down into simple shapes, learning about their uses and details and sometimes making educated guesses about their makeup.
+Does an object look like metal? If yes, does it look more like iron, aluminum or something else? It's always best to gather a detailed description of what the surfaces of that object look like. However, descriptions like "tumbled steel revolver with ivory handle" are completely sufficient and contain good terms to look up examples for on the internet.
+
 ## When emotion redefines everything.
 Setting the player up to experience certain emotions is HARD. Making the player feel with the characters is mostly in the hands of the writing team, but immersion, the most important part of it all, depends on the delivery. This includes us, bringing across emotions visually.
 There's a reason the main character usually won't run through a field of flowers right after tragedy.
