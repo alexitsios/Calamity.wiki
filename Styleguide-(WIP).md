@@ -1,0 +1,157 @@
+# Preamble
+## What defined the PS1 artstyles?
+As we all know, the PlayStation was able to produce some **mind-boggling effects**.
+
+<details> 
+  <summary>Example mind boggling effects</summary>
+
+   ![https://www.reddit.com/r/psx/comments/fkcsly/%EF%BD%8D%EF%BD%89%EF%BD%8E%EF%BD%84%EF%BD%82%EF%BD%8F%EF%BD%87%EF%BD%87%EF%BD%8C%EF%BD%89%EF%BD%8E%EF%BD%87_%EF%BD%85%EF%BD%86%EF%BD%86%EF%BD%85%EF%BD%83%EF%BD%94%EF%BD%93/?sort=top](https://preview.redd.it/9ar8p1gfpan41.jpg?width=960&crop=smart&auto=webp&v=enabled&s=701cb0a0c9585eb6a5ba7016c15673cb16756d4d)
+
+</details>
+
+But even though we can now identify its games were often very blocky and in low resolution, the truth is, monitors and TVs used to blend colors in ways that sometimes made them look **fairly realistic** even by modern standards. The images were more vibrant and hard edges were harder to make out, which is still **not** perfectly replicable with modern shaders.
+
+<details> 
+  <summary>Example LCD vs CRT</summary>
+
+   ![Comparison by NewbornfromHell on reddit](https://preview.redd.it/a4l7u40yscf91.png?width=960&crop=smart&auto=webp&v=enabled&s=4363ee9d9d0ad38b1648098669991f1512ad4c2f)
+
+</details>
+
+In fact, a lot of environments seemingly had complex lighting effects, realistic sheen of various surfaces, **high poly models** and sometimes even **complex reflections**!
+
+<details> 
+  <summary>Example high detail environment</summary>
+
+![https://www.reddit.com/r/PS4/comments/8qjdu9/resident_evil_2_screenshot_a_little_silly_that/](https://preview.redd.it/tji0z2b2zk311.jpg?width=960&crop=smart&auto=webp&v=enabled&s=04d291ed52b0b33c940c5cd4cb44836bce05bcc5)
+
+</details>
+<details> 
+  <summary>Example complex light transport effects</summary>
+
+![https://www.youtube.com/watch?v=Hu1fL69k2-0](https://i.imgur.com/yJJI3sU.png)
+
+</details>
+
+Games with fixed camera positions were especially beautiful for the time, being often way ahead of what was possible to render on consumer hardware. This was achieved through **prerendering**, a process in which images and scenes can be rendered at much higher resolutions using effects that might only become available to us in the future for use in real time. Fortunately we are in the future and these effects come fairly cheap using much less effort.
+
+## What styles are associated with horror?
+Common themes in horror explore the eerie, mysterious, surreal and overwhelming, sometimes unknowable, threats. A successful horror medium is in large part defined by its ability to instill fear in the observer.
+Causing fear in a safe game environment is no easy task, as we're limited to a small subset of things that make us afraid. For instance, the horror of being met with an eviction notice and the anticipation of becoming homeless, while realistic and something we can empathize with, is extremely hard to replicate in a game, let alone visually, but more primal fears are hard wired to our senses, making them perfect candidates for us to represent graphically.
+
+Some of our textures will require us to delve into the uncomfortable. **There are about three main ways** we can instill **discomfort** into an observer using simple graphics (without delving into the far more vague territory that is the uncanny). We can use **filth, gore and the darkness**. Noteworthy is that none of these are necessarily scary given the wrong context.
+
+**Filth** is the hardest to describe as to how it makes you uncomfortable, so let's look at some **real life examples**.
+<details> 
+  <summary>Example 1</summary>
+
+![https://www.nbcnews.com/id/wbna34112617](https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1120w,f_auto,q_auto:best/MSNBC/Components/Photo/_new/091123-horarding-hmed-456p.jpg)
+
+</details>
+<details> 
+  <summary>Example 2</summary>
+
+![https://www.walesonline.co.uk/news/uk-news/inside-filthy-home-swamped-rubbish-23756228](https://i2-prod.walesonline.co.uk/incoming/article23756604.ece/ALTERNATES/s810/0_KNM_BIOHAZARD_HOARDER_HOUSE_2.jpg)
+
+</details>
+
+## What makes our graphics immersive?
+   Getting the player immersed is the most important precursor to setting the mood. Even though a seasoned gamer may have an easy time immersing themself in any fantasy world, we have to understand the environments and objects we're creating well enough to give the player the illusion that real world rules apply. Decorating a room in an abandoned military facility with broken furniture may serve the theme, but we also have to be clear as to "why" it is broken so players won't start asking too many questions. An undisturbed room can stay in pristine condition and it can take many years for any sort of decay to occur. So when in doubt, ask questions about the context the object will be in before applying weathering effects, blood splatter or similar effects.
+
+## When emotion redefines everything.
+Setting the player up to experience certain emotions is HARD. Making the player feel with the characters is mostly in the hands of the writing team, but immersion, the most important part of it all, depends on the delivery. This includes us, bringing across emotions visually.
+There's a reason the main character usually won't run through a field of flowers right after tragedy.
+As artists, it is in our power to accompany emotional scenes with art that feels right for the moment. Beyond that, it is in our power to guide the players' subconscious and invoke emotions.
+
+You can find great examples for visual representations of emotions by looking up paintings depicting these emotions. For instance, what do paintings depicting depression have in common? People lowering their heads or cowering, lots of pictures playing with draining colors or a complete lack of them, abstract depictions of peoples' faces, their hands covering them or no faces at all.
+And here's where we can also see, that it's not necessarily the most realistic looking paintings that make us relate the most. Abstract depictions can guide us on a search for meaning while opening ourselves to the raw emotions of a scene. But that doesn't mean "abstractness" is the end all be all of visual communication. As with real languages, there needs to be meaning behind our art.
+
+Games like Silent Hill change their surroundings to get us emotionally closer to what the characters are feeling. Silent Hill can look simply run down and depressing, it can also be engulfed in fog or darkness. But it can also look like a nightmare. What these visual changes mean to the story or how literal they are don't matter. The game is visually clear on what it wants you to **feel**. The sun might be up, but searching a loved one in a foggy, empty city can be an interpretation of how it might feel to search for a loved one, blind to everything but what's immediately in front of you and losing orientation.
+
+## Visually inspiring games to ~~steal~~ learn from
+
+### Escape the Ayuwoki DEMAKE
+
+![https://store.steampowered.com/app/1946310/Escape_the_Ayuwoki_DEMAKE/](https://cdn.akamai.steamstatic.com/steam/apps/1946310/ss_c82e54ddd070936de275f994d76d306f186cb653.600x338.jpg?t=1657134004)
+
+Retro style reimagination of Escape the Ayuwoki going for a 90ies game feel.. Visually, this is closest to what we want our game to be like. What sets it apart from games from the actual 90ies is that nothing is prerendered, lighting is done in real time, allowing for the use of a flashlight to illuminate parts of the room. It's making use of modern PBR materials to make the game look more realistic, even though it's set to a very low resolution.
+It strikes a perfect balance between readability and horror like occlusion of the surroundings because of its flashlight mechanic.
+
+### Pathologic 2
+
+![https://store.steampowered.com/app/505230/Pathologic_2/](https://cdn.akamai.steamstatic.com/steam/apps/505230/ss_311a12f71b4530981ba89c32769ebe7bf02f557c.600x338.jpg?t=1667318006)
+
+A story heavy uphill battle to fighting a plague. Very surreal. Graphically, it plays in the early 20th century during fall. Heavy on sepia colors and shades of dark gray/black. Notable are its visual effects symbolizing a spreading disease of unknown origin infecting people, buildings and entire districts. It makes extremely good use of making you afraid of its environment by keeping deadly threats occluded at night, in thick fogs and other effects and particles. It effectively takes classic visual horror methods to the maximum.
+
+
+Visually, those two games cover pretty much all of our bases, believe it or not. We could spend days or weeks finding more games that visually speak the language we're going for, only to end up back here, confirming the same ideas. Let's use the saved time to visually dissect these further. :)... Or I'll do it and lay out how to achieve that look for you.
+
+## What does all that mean for our style?
+
+First off, it means that where we want to set limitations isn't as clear cut as saying we need to make the game with the same limitations as on original hardware. But we can and should still take inspiration by the quality achievable using minimal resources.
+We largely have to rely on similar inspiration sources used by all games, no matter if old or new.
+
+Stylistic choices are made when we're abstracting the visuals of a real life object and decide on how to represent it.
+
+### Important questions to answer before these choices can be made are:
+#### What type of object is it?
+Let's roughly categorize all assets we may have to create.
+- Ambience
+Unmoving objects. Like rooms and mountains, lamp posts. Anything specific that isn't reused heavily elsewhere.
+Usually heavily defines the looks of an area, tailored to one or more specific viewing angles.
+- Interactibles
+Special objects, usually heavily defining the rooms they are in. and often animated.
+- Decoration
+Reusable objects that can be placed many times. Usually don't have a too striking look to them. Used to break up blank spaces in a scene.
+Could be light fixtures, furniture, small plants.
+- Clutter
+Decoration with less detail.
+Dirt and grime, ambiguously looking junk to break up otherwise too sterile looking areas.
+Piles or dirt, rubble, broken bottles, faded flyers on the ground.
+- Items
+Highly detailed small things to carry in your inventory.
+Keys, picture frames, letters and notes, other important thingamajics.
+- Characters
+Highly detailed and animated models.
+Easily the most complex models.
+#### How much screen space will the object take up?
+- Ambience objects usually make up a majority of the screen. They are both the areas the characters move in, aswell as any defining characteristics about those areas.
+- Interactibles take up the same amount of space as other ambience objects.
+- Decorations are usually smaller objects in a scene.
+- Clutter is roughly the same size as other decorations.
+- Items can take up huge parts of the screen if viewed in the inventory
+- Characters can at times take up a majority of the screen space.
+#### How often is the object used, and from how many angles is it visible?
+- If it's used only once or a few times, we should spend less time making it look good from many angles
+- Can we maybe even get away with modeling only the side of it that's facing the camera?
+#### Will the object need several variations?
+- How many variations should we make so reuse isn't as obvious?
+- Can we get away with only doing a texture swap, or do we need several altered models?
+#### Does it require special textures for non-standard effects?
+- Does it need to visibly decay fast?
+- Can what we are doing be done with textures, or do we even need a shader?
+
+# Section 1: 3D models
+This section is about tips for creating effective 3D models and making sure we pour "just the right amount of love" into an asset before moving on.
+An individual style here would be hard to define. For all intents and purposes, we go with realistic proportions and use as little amount of polys as possible without impacting an objects believability.
+
+Our resolution of 480x270 pixels helps enormously with making low poly assets look higher poly.
+
+## What are effective low poly shapes?
+## When to use polys and when to divide them into tris?
+## What are smoothing groups for?
+## How does the model tell a story?
+## Why context defines the level of detail.
+
+# Section 2: Textures
+## How do we decide the resolution?
+## What colors should we use?
+### Why boring colors aren't boring, but moody.
+### What HSV does for us that RGB doesn't.
+### How hue holds history.
+### Saturation serves sensation.
+### Value verifies value.
+### Tying them together to intent.
+### Let's leave shading to the machine.
+     Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
+## PBR Textures (PBR TEXTURES FOR DUMMIES? EVERYTHING FROM NORMALS TO HEIGHTMAPS? MAKE IT SOUND APPROACHABLE FOR ANYONE)
