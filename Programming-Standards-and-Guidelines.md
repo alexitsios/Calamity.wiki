@@ -1,4 +1,4 @@
-The terms `Standards`, `Guidelines`, and `Conventions` are used interchangeably throughout this document.
+The terms `Standards` and `Guidelines` are used interchangeably throughout this document.
 
 # Introduction
 
