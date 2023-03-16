@@ -145,12 +145,28 @@ Our resolution of 480x270 pixels helps enormously with making low poly assets lo
 ## What are effective low poly shapes?
 ## When to use polys and when to divide them into tris?
 ## What are smoothing groups for?
-## How does the model tell a story?
+Smoothing groups are used to average the normals of adhering polygons and tris to prevent hard edges. Hard edges aren't something we need to avoid all costs, but they can look jarring on a leg or across a face. So we usually try to avoid them on organic shapes. The reason we're using them is to make the surfaces of our models look much higher definition than they are.
+
+## How does a model tell a story?
+
+
 ## Why context defines the level of detail.
+To limit development time, ensure the games run reasonably well and keep some level of consistency, assets are sometimes grouped up, both to more easily assign artists, and to make quick decisions on the level of detail. For instance, if all items are viewable in the same context, aka. in the inventory, it's reasonable to put the same effort into them and possibly even assign them to the same artist.
 
 # Section 2: Textures
 ## How do we decide the resolution?
+
+Take this as a rule of thumb, you don't have to do the math for every single model. However, doing it at least a couple of times will get you on track.
+Our resolution is 480x270 pixels. If an object, takes up 80% of the screen by height (216 pixels tall), double its height and round up to the next higher potency of 2 (numbers like 32, 64, 128, 256, 512...), which in this case will be 512 and you've figured out the size of texture to use.
+Deciding texture sizes this way will make sure they are roughly uniform and individual pixels aren't as easy to make out due to our resolution. We also limit texture sizes to a healthy middle between bare minimum and too big to be noticable.
+
 ## What colors should we use?
+
+For the sake of all of us getting on the same page, let's forget everything you've learned about color theory, color harmonies and all that.
+We're going to severely limit our palette and aim for a look that's not always the aesthetically most pleasing. The horror genre comes with its own set of rules. 
+
+It may be hard to believe, but colors are easily one of the more complex topics for us to tackle. It's easier to pinpoint when colors aren't right, but broken down into their components, they turn into a powerful tool to underline whatever message you're going for.
+
 ### Why boring colors aren't boring, but moody.
 ### What HSV does for us that RGB doesn't.
 ### How hue holds history.
