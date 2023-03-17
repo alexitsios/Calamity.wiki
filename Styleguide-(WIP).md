@@ -167,11 +167,48 @@ We're going to severely limit our palette and aim for a look that's not always t
 
 It may be hard to believe, but colors are easily one of the more complex topics for us to tackle. It's easier to pinpoint when colors aren't right, but broken down into their components, they turn into a powerful tool to underline whatever message you're going for.
 
+### Vision is our finest developed sense
+
+Its often being speculated that our brains evolved the way they did to process images better. ELABORATE FURTHER, GET SOURCES
+
 ### Why boring colors aren't boring, but moody.
+
+Context is actually always the defining factor and can't be judged by itself. Olive green may not be color you may immediately pick when painting or making textures, but if you have brick red and ocher, aswell as different shades of gray and sepia colors, what you have in your hand are perfect colors to paint a low light, low saturation picture with some somber tones.
+
+The key is, you can't and never should judge individual colors. This is also why at this point, if you're having troubles finding applications for colors outside the high saturation spectrum, to dig a little into color theory and learn some of the principles, because what we're doing in the following sections builds on the understanding of the relation between darkness and desaturation and what how colors mix. Which can be significantly more complex than it first seems.
+
 ### What HSV does for us that RGB doesn't.
+
+We all know what RGB does. It's Red, Green and Blue in ranges of 0-255 and it makes up all colors our computers can output. But if you have experience making digital art using all kinds of different color spaces, you may have noticed some are more straightforward and precise to use than others. While RGB provides access to 16 581 375 colors, and HSV only gives access to 3 600 000, which is roughly just a fifth, the HSV colorspace makes picking your colors less ambiguous and lays our colors out by what we care about most in art.
+
+Contrary to what HSV might imply, Value, the last one, is the most important. What value is is the difference between light and dark. Our retinas (not including "some" people with colorblindness colorblind) have two different kinds of photoreceptors, called cones and rods.
+
+<details> 
+  <summary>Photoreceptor cells broken down</summary>
+
+![https://en.wikipedia.org/wiki/Photoreceptor_cell](https://upload.wikimedia.org/wikipedia/commons/e/e8/1414_Rods_and_Cones.jpg)
+
+</details>
+
+You might be asking, what the **f***** does it have to do with making textures for a game we put in our portfolio?
+Here's the thing, just about every artist working in AAA knows this or has at some point learned it. It's the one of the most relevant pieces of information an artist has to be aware of and studying artists are encouraged to master the use of value before they delve into the use of color.
+
+More on value later.
+
+
+
 ### How hue holds history.
 ### Saturation serves sensation.
 ### Value verifies value.
+
+Let's think about the word highlight for a moment in the context of games. Do you think about something of importance or something in focus being lit up?
+
+To get back to those cones and rods mentioned earlier. We have significantly more rods in our retinas than cones. I know, boring theory again? Just hang on for a minute, if you remember one thing, remember this. We could navigate our world without colors, but without light, we'd see nothing.
+
+Because of our perception of light, we can make out objects. If an object is brighter, we also see it easier and it pulls our attention.
+
+
+
 ### Tying them together to intent.
 ### Let's leave shading to the machine.
      Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
