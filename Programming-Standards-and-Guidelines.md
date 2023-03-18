@@ -48,14 +48,27 @@ D - Dependency Inversion Principle (DIP)
 ```
 - Utilize Unity's component system and our ScriptableObject architecture for a Composition over Inheritance design pattern.
 - Use namespaces, grouped by system or similar-functionality. Our namespace prefix is `Calamity`, e.g. `namespace Calamity.NameOfAFramework{}`
-- Always denote access modifier scope. Generally, keep it to `public`, `protected`, and `private`.
-  - Only allow the lowest level of access needed, e.g. only ever `public` when necessary. Default to `private`.
+- Always denote access modifier scope. Generally, keep it to `protected`, `private`, and `public`.
+- Only allow the lowest level of access needed, e.g. Default to `private`.
+- Use `properties` over `public` variables, e.g.
+```c#
+//Another script cares about this
+public float boo;    // Standard public variable    
+
+//Can be read by anything but only set locally
+public float Boo {get; private set; }    // Property
+
+// If it's to be accessible from the inspector add SerializeField attribute
+[SerializeField]
+public float Boo {get; private set; }
+```
 - Avoid "hard-coding" data whenever possible. Serialize data and set values through the Unity inspector to be designer-friendly.
   - Use the `[SerializeField]` attribute to expose private fields to the Unity Inspector.
   - Use the `[HideInInspector]` attribute to hide public fields from the Unity Inspector.
 - Don't abbreviate. Use descriptive names for classes, methods, and variables. Describe things accurately so anyone can understand at a glance.
 - Rename things often, whenever needed to more accurately describe something.
   - Do so with right click and “rename” in Visual Studio. This will update all references.
+  - Add [FormerlySerializedAs] attribute when renaming serialized fields. Avoids breaking references in the Inspector.
 - Use enums and constants with descriptive names instead of magic strings and numbers, e.g.
 ```c#
 // Unclear 'Magic' variables (bad)
