@@ -1,8 +1,37 @@
-# Update March 6, 2023
-This document is currently being redone and the information is not representative of our ongoing game architecture.
+This page is a work in progress.
 
-Check back in a few days. It should be more accurate by the end of the week (3/10/23 - 3/12/23).
+# Custom Namespaces
+Our namespace prefix is `Calamity`, e.g.
+```c#
+using Calamity.AssetOrganization;
 
+namespace Calamity.EventSystem
+{
+    // class
+}
+```
+Wrap classes in namespaces starting with the prefix followed by the related system. Add new namespaces as needed. Note them in your pull request description.
+
+Our custom namespaces _(so far)_:
+```c#
+// Include the namespaces you need
+using Calamity.AssetOrganization;
+using Calamity.CommandSystem;
+using Calamity.EventSystem;
+using Calamity.SceneManagement;
+
+// external namespaces
+using Seeker.StringMarkupEncapsulation;
+using Seeker.Emojis;
+```
+
+# Imported Packages
+* Ink
+* Poly perfect
+* TextMeshPro
+* Toolbar extender
+
+<!-- Under Review -->
 # Monsters
 ## Monster Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
