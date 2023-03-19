@@ -29,7 +29,7 @@ The **Main Menu** is the first menu the player encounters when starting the game
 
 # Game Menu
 
-The **Game Menu** is a menu that appears during gameplay and contains options related to the ongoing game session, such as Resume Game, Settings, and Exit Game. It can be accessed by pressing the Esc key during the game.
+The **Game Menu** is the menu that appears during gameplay and contains options related to the ongoing game session, such as Resume Game, Settings, and Exit Game. It can be accessed by pressing the Esc key during the game.
 
 ![game_menu](https://user-images.githubusercontent.com/11029768/226206966-3f6d8a0b-9b0b-4016-afb2-8efe7f0ae80c.png)
 
