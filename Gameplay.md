@@ -25,7 +25,10 @@ The Player can navigate with the mouse pressing LMB will activate the buttons.
 * **Settings** - Clicking this button opens the settings menu.
 * **Exit** - Clicking this button closes the game.
 
+[Click Here](https://user-images.githubusercontent.com/11029768/226187778-ea7e25e7-d610-4463-8b81-3c242a1df0cb.png) to magnify Main Menu
 ![main_menu](https://user-images.githubusercontent.com/11029768/226187778-ea7e25e7-d610-4463-8b81-3c242a1df0cb.png)
+
+[Click Here](https://user-images.githubusercontent.com/11029768/226187879-36b833f6-1f4e-45a7-819b-9de23487ad7c.png) to magnify Exit Popup
 ![exit](https://user-images.githubusercontent.com/11029768/226187879-36b833f6-1f4e-45a7-819b-9de23487ad7c.png)
 
 # **Settings Menu**
