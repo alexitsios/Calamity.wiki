@@ -75,7 +75,7 @@ The player has two ways of navigating the main/game menu:
 
 ![audio_settings](https://user-images.githubusercontent.com/11029768/226188332-de2dbeb7-dddb-4d47-91b0-0ae544c6f15d.png)
 
-# **Game Menu**
+# Inventory Menu
 Clicking the "I" button (O for the controller) opens the inventory.
 
 There are 4 different panels in the inventory screen "Avatar, Map, Inventory, and Files".
