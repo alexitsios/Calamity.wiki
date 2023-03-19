@@ -25,11 +25,8 @@ The Player can navigate with the mouse pressing LMB will activate the buttons.
 * **Settings** - Clicking this button opens the settings menu.
 * **Exit** - Clicking this button closes the game.
 
-[Click Here](https://user-images.githubusercontent.com/11029768/226187778-ea7e25e7-d610-4463-8b81-3c242a1df0cb.png) to magnify Main Menu
-![main_menu](https://user-images.githubusercontent.com/11029768/226187778-ea7e25e7-d610-4463-8b81-3c242a1df0cb.png)
-
-[Click Here](https://user-images.githubusercontent.com/11029768/226187879-36b833f6-1f4e-45a7-819b-9de23487ad7c.png) to magnify Exit Popup
-![exit](https://user-images.githubusercontent.com/11029768/226187879-36b833f6-1f4e-45a7-819b-9de23487ad7c.png)
+![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
+![exit](https://user-images.githubusercontent.com/11029768/226188300-de15b955-bda4-4d71-a9a1-24c73f76a7cd.png)
 
 # **Settings Menu**
 The player can open settings menu from main menu
@@ -59,7 +56,7 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 * **Contrast** - The Player can move the slider from 100 to 0 (it effects the contrast of the game) (default 50)
 * **Gamma** - The Player can move the slider from 100 to 0 (it effects the gamma value of the game) (default 50)
 
-![visual_settings](https://user-images.githubusercontent.com/11029768/226187802-660cfc7a-2500-4469-a6a3-7de1d4f8571a.png)
+![visual_settings](https://user-images.githubusercontent.com/11029768/226188321-6e1adea2-e725-4a7c-9844-95c1c75b8ef8.png)
 
 **Audio**
 
@@ -69,7 +66,7 @@ Pressing "ESC" (Options for the controller) pause the game and opens the setting
 * **Dialogue Volume** - The Player can move the slider from 100 to 0 (it effects only dialogues in the game) (default 100)
 * **Subtitles** - The Player can open or close the subtitles (any narration will show up as a subtitle if it's on) (default off)
 
-![audio_settings](https://user-images.githubusercontent.com/11029768/226187912-f79b6aa3-6a12-426d-9279-664c7319b10b.png)
+![audio_settings](https://user-images.githubusercontent.com/11029768/226188332-de2dbeb7-dddb-4d47-91b0-0ae544c6f15d.png)
 
 # **Game Menu**
 Clicking the "I" button (O for the controller) opens the inventory.
