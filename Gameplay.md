@@ -46,12 +46,12 @@ The player has two ways of navigating the main/game menu:
 
 # Settings Menu
 
-**Controls**
+## Control Option
 * **Current Controls** - The player can see the current control scheme.
 * **Changing Controls** - The Player can click each of the controls to config the buttons.
 * **Reset Button** - Resets config to original control scheme.
 
-**Video**
+## Visual Option
 * **Resolution** 
 
 **16:9**
@@ -67,7 +67,7 @@ The player has two ways of navigating the main/game menu:
 
 ![visual_settings](https://user-images.githubusercontent.com/11029768/226188321-6e1adea2-e725-4a7c-9844-95c1c75b8ef8.png)
 
-**Audio**
+# Audio Option
 
 * **Master Volume** - The Player can move the slider from 100 to 0 (it effects all sounds in the game) (default 100)
 * **SFX Volume** - The Player can move the slider from 100 to 0 (it effects only SFX sounds in the game) (default 100)
