@@ -17,13 +17,13 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 ![Cemetery Layout](https://user-images.githubusercontent.com/11029768/224166939-d0d35099-aa1f-4565-a856-fce93a71b7cb.png)
 
 ## Indicative Cemetery Items (Assigned to Adrian)
-* Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization. **Adrian**
+* Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization. 
 * A central monument or statue dedicated to the most important figureheads of the Theoris.
-* A caretaker's shed or tools for maintaining the cemetery. **Adrian**
-* A fence or wall surrounding the perimeter of the cemetery. **Adrian**
-* Pathways or walkways leading through the graves. **Adrian**
-* Flowers or other decorative plants placed on or around the graves. **Adrian**
-* Benches or seating areas for visitors to rest. **Adrian**
+* A caretaker's shed or tools for maintaining the cemetery. 
+* A fence or wall surrounding the perimeter of the cemetery. 
+* Pathways or walkways leading through the graves. 
+* Flowers or other decorative plants placed on or around the graves. 
+* Benches or seating areas for visitors to rest. 
 * A gate or entrance to the cemetery, possibly locked or guarded for security purposes.
 
 ## Indicative Cemetery SFX
