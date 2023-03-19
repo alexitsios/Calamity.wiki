@@ -42,7 +42,7 @@ The **Game Menu** is the menu that appears during gameplay and contains options 
 # Navigation
 The player has two ways of navigating the main/game menu:
 * The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
-* The mouse. When the player hovers over an option and presses the left mouse, the option is activated.
+* The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
 # Settings Menu
 
