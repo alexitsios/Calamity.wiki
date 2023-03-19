@@ -278,6 +278,9 @@ https://townsquare.media/site/622/files/2010/04/biomegabear.jpg
 ## Acolytes
 Type: neutral
 
+![Acolytes](https://user-images.githubusercontent.com/11029768/226207458-38a7d02f-887f-4fd4-bf94-e2ffb3b2c09b.png)
+
+
 Various characters who are devoted to the general cause of Theoris cause or revered mothers, often serving as scientists, helpers, or henchmen, carrying out day-to-day duties. The acolytes can be found in various areas of the game, and when the Parasites find them, they infect them.
 
 ### Behaviors of the Acolytes
