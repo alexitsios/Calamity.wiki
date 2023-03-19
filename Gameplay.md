@@ -39,10 +39,7 @@ The **Game Menu** is the menu that appears during gameplay and contains options 
 * **Settings** - Activating this option opens the Settings Menu.
 * **Exit** - Activating this option exits the player to the game, but a popup appears first, asking the player if they want to exit since all progress will be lost.
 
-# Navigation
-The player has two ways of navigating the main/game menu:
-* The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
-* The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
+Note: when the player activates the game menu, the game pauses.
 
 # Settings Menu
 
@@ -76,26 +73,27 @@ The player has two ways of navigating the main/game menu:
 ![audio_settings](https://user-images.githubusercontent.com/11029768/226188332-de2dbeb7-dddb-4d47-91b0-0ae544c6f15d.png)
 
 # Inventory Menu
-Clicking the "I" button (O for the controller) opens the inventory.
-
-There are 4 different panels in the inventory screen "Avatar, Map, Inventory, and Files".
-* **Avatar:** The player has 3 different health statuses (Good, Okay, Bad) based on the status avatar's background color has to change (Green, Yellow, Red).
-* **Map:** (If the player doesn't have the map yet It has to indicate that the player hasn't acquired the info on the map yet).
-* The inventory screen has two panels that can be intractable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
-* The player can click any item in the inventory panel to interact. Clicking the "E" button (X for the controller) opens the interactions for the selected item. The interactions being "use, equip, and unequip". The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items, the mini images have a number that indicates the amount of stack.
+The player can activate the inventory menu by pressing the "I" Key (O for the controller).
+When the player activates the inventory menu, the game pauses.
 
 ![inventorymapactive](https://user-images.githubusercontent.com/11029768/226200988-2467868c-448f-4800-aa75-1b50849ef06c.png)
 
 ![inventoryfileactive](https://user-images.githubusercontent.com/11029768/226200992-c7816a84-3e63-4f06-9b9f-2e3b84785fce.png)
 
+* **Avatar:** A static image with Cassandra's name and her face/head.
+* **Health Bar:** This is represented both as a text description: Fine, Caution, Danger, and Poisoned and visually as a bar that displays the current level of health. The color of the health bar changes based on the health's status: 100-70 Fine - Green, 69-30 Caution - Yellow, 29-1 Critical - Red, Poisoned - purple (overrides other statuses).
+* **Map:** If the player has not yet obtained a map for a particular area, the map will only show the rooms and areas that the player has explored so far. As the player continues to explore, the map will gradually expand to include new areas and reveal the layout of the environment. Once the player obtains a map for a particular area, the entire map will be displayed in the map section of the inventory. The player's position and direction is shown with a navigation marker on the map.
+
+
+* The inventory screen has two panels that can be intractable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
+* The player can click any item in the inventory panel to interact. Clicking the "E" button (X for the controller) opens the interactions for the selected item. The interactions being "use, equip, and unequip". The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items, the mini images have a number that indicates the amount of stack.
+
 ![equip](https://user-images.githubusercontent.com/11029768/226206402-b17299bc-4d7c-4f2d-adfc-0b98db7081b1.png)
 
-
-## **Status**
-Status has to change based on the character's HP
-* 100-70 Good
-* 69-30 Okay
-* 29-1 Critical
+# Navigation
+The player has two ways of navigating the menus:
+* The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
+* The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
