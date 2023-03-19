@@ -52,20 +52,18 @@ The player has two ways of navigating the main/game menu:
 * **Reset Button** - Resets config to original control scheme.
 
 ## Visual Option
-* **Resolution** 
-
-**16:9**
+* **Resolution**  (16:9 only)
 2560x1440
 1920x1080
 1366x768
 1280x720
 
-* **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default Full-Screen)
-* **Brightness** - The Player can move the slider from 100 to 0 (it effects the brightness of the game) (default 50)
-* **Contrast** - The Player can move the slider from 100 to 0 (it effects the contrast of the game) (default 50)
-* **Gamma** - The Player can move the slider from 100 to 0 (it effects the gamma value of the game) (default 50)
+* **Display Mode** - The player can change the display mode (Full-Screen, Borderless, Windowed) (default mode is the Full-Screen)
+* **Brightness** - The Player can move the slider from 100 to 0 (it affects the brightness of the game) (default 50)
+* **Contrast** - The Player can move the slider from 100 to 0 (it affects the contrast of the game) (default 50)
+* **Gamma** - The Player can move the slider from 100 to 0 (it affects the gamma value of the game) (default 50)
 
-![visual_settings](https://user-images.githubusercontent.com/11029768/226188321-6e1adea2-e725-4a7c-9844-95c1c75b8ef8.png)
+![visual_settings](https://user-images.githubusercontent.com/11029768/226208569-74dd3f4b-1f3c-4ea7-b820-9ccec5d1cb89.png)
 
 # Audio Option
 
