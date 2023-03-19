@@ -4,7 +4,7 @@ This page is a work in progress.
 
 **What is this?**
 
-- The Code Architecture page will provide details of how to use our systems, and our included external systems.
+- The Game Architecture page will provide details of how to use our systems, and our included external systems.
 
 ## Design Principles
 - We're aiming for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and will help us make a better game. Our code will be maintainable and flexible so its easy to adapt if designs change.
