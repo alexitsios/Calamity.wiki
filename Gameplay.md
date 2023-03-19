@@ -19,9 +19,11 @@
 The **Main Menu** is the first menu the player encounters when starting the game and contains options for starting a new game, continuing a saved game, accessing the game settings, and exiting the game.
 
 ![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
+
 _Main Menu Screen_
 
 ![new_game_notification](https://user-images.githubusercontent.com/11029768/226207517-654e1b35-6e84-4bb8-8caf-688cac84ff0d.png)
+
 _Warning Popup_
 
 * **Continue** - Activating this option starts the last saved checkpoint. If there's no saved game, this option doesn't appear at all.
