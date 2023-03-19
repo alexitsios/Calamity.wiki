@@ -37,14 +37,12 @@ The game menu is a menu that appears during gameplay and contains options relate
 * **Settings** - Clicking this button opens the settings menu.
 * **Exit** - Clicking this button exits the game. A popup appears asking the player if they want to exit.
 
-The player can navigate with navigation buttons (WASD for keyboard, D-pad for the controllers) pressing the action button (E for the keyboard, X for the controller) will activate the buttons. 
-
-or
-
-The Player can navigate with the mouse pressing LMB will activate the buttons.
+The player has two options to navigate the main/game menu:
+* The navigation buttons (WASD for keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
+* The mouse. When the player presses the left mouse, the option is activated.
 
 # **Settings Menu**
-The player can open settings menu from main menu
+The player can open the settings menu from the main menu
 
 or
 
