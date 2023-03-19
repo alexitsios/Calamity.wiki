@@ -77,10 +77,9 @@ There are 4 different panels in the inventory screen "Avatar, Map, Inventory, an
 * The inventory screen has two panels that can be intractable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
 * The player can click any item in the inventory panel to interact. Clicking the "E" button (X for the controller) opens the interactions for the selected item. The interactions being "use, equip, and unequip". The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items, the mini images have a number that indicates the amount of stack.
 
-![inventorymapactive](https://user-images.githubusercontent.com/11029768/226200765-8bf7d975-5f18-4a8b-bef1-5207ff539f9a.png)
+![inventorymapactive](https://user-images.githubusercontent.com/11029768/226200988-2467868c-448f-4800-aa75-1b50849ef06c.png)
 
-![inventoryfileactive](https://user-images.githubusercontent.com/11029768/226200756-c06db3d7-8f53-4f24-b169-e0ca6e485718.png)
-
+![inventoryfileactive](https://user-images.githubusercontent.com/11029768/226200992-c7816a84-3e63-4f06-9b9f-2e3b84785fce.png)
 
 ## **Status**
 Status has to change based on the character's HP
