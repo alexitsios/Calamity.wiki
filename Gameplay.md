@@ -63,7 +63,7 @@ Note: when the player activates the game menu, the game pauses.
 
 ![visual_settings](https://user-images.githubusercontent.com/11029768/226208569-74dd3f4b-1f3c-4ea7-b820-9ccec5d1cb89.png)
 
-# Audio Menu Option
+## Audio Menu Option
 
 * **Master Volume** - The Player can move the slider from 100 to 0 (it effects all sounds in the game) (default 100)
 * **SFX Volume** - The Player can move the slider from 100 to 0 (it effects only SFX sounds in the game) (default 100)
