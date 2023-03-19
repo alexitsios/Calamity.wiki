@@ -1,5 +1,5 @@
 # **Core Gameplay Loop**
-![Untitled Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
+![game loop Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
 
  
 # **Gameplay Mechanics**
@@ -12,13 +12,15 @@
 * Use (Inventory)
 
 # **Controls**
-![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
+![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
 # **Main Menu & Game Menu**
 
 The main menu is the first menu the player encounters when starting up the game and contains options for starting a new game, continuing a saved game, accessing game settings, and exiting the game.
 
 ![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
+
+![new_game_notification](https://user-images.githubusercontent.com/11029768/226207517-654e1b35-6e84-4bb8-8caf-688cac84ff0d.png)
 
 * **Continue** - Clicking this button starts the last save. (if there's not any saved game it's inactive and can't be clicked)
 * **New Game** - Clicking this button starts a new game. (if there's any saved game the player gets a warning pop-up that warns about creating a new save will delete the existing progress).
