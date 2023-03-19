@@ -81,6 +81,9 @@ There are 4 different panels in the inventory screen "Avatar, Map, Inventory, an
 
 ![inventoryfileactive](https://user-images.githubusercontent.com/11029768/226200992-c7816a84-3e63-4f06-9b9f-2e3b84785fce.png)
 
+![equip](https://user-images.githubusercontent.com/11029768/226206402-b17299bc-4d7c-4f2d-adfc-0b98db7081b1.png)
+
+
 ## **Status**
 Status has to change based on the character's HP
 * 100-70 Good
