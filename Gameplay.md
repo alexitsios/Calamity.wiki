@@ -103,6 +103,7 @@ Status has to change based on the character's HP
 * Med-Kit (Heal 100)
 * Bandage (Heal 30) 
 * Puzzle items
+* Files
 
 # **Save System**
 * The game has auto save system. The auto saves will be triggered by the checkpoints. 
