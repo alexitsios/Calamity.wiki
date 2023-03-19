@@ -3,7 +3,6 @@
 
 ![game loop Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
 
- 
 # Gameplay Mechanics
 * Run
 * Walk
@@ -35,7 +34,7 @@ The **Game Menu** is the menu that appears during gameplay and contains options 
 
 ![game_menu](https://user-images.githubusercontent.com/11029768/226206966-3f6d8a0b-9b0b-4016-afb2-8efe7f0ae80c.png)
 
-![exit](https://user-images.githubusercontent.com/11029768/226188300-de15b955-bda4-4d71-a9a1-24c73f76a7cd.png)
+![exit](https://user-images.githubusercontent.com/11029768/226214576-01e3786a-0eea-46de-b2cb-eaad0b111069.png)
 
 * **Resume Game** - Selecting this option resumes the player back to the game.
 * **Settings** - Selecting this option opens the Settings Menu.
