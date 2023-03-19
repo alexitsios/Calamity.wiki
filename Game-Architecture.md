@@ -66,8 +66,7 @@ using Ink;    // And it's sub-namespaces
 - 
 - 
 
-# Monsters
-## Monster Factory Module
+## Monsters Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
 * Scriptable Object Template script	
 * Single Monster Prefab with mesh, animator and behavior script
@@ -77,7 +76,6 @@ using Ink;    // And it's sub-namespaces
 * A default animator will be fine for most monsters. 
 * A default behavior script will be fine for most monsters | This script will include the monster’s stats, populated by the SO. 
  
-# Weapons
 ## Inventory Controller
 * All weapons subscribe to this singleton. 
 * Scriptable Object Template script 	
@@ -88,12 +86,12 @@ using Ink;    // And it's sub-namespaces
 * Depending on the weapons, we may need an animator per weapon. This can follow the same naming conventions and folder placement as weapon meshes. 
 * A default shooting script will be fine for most if not all weapons. | This script will include the weapon’s stats, populated by the SO. 
 
-# Camera Controller
+## Camera Controller
 * Automatically switching to cameras by room proxy. 
 * Prefab for each camera area. A large hitbox with inspector sliders to adjust size, camera location and pitch/angle. 
 * An editor script to run a check that all camera area's are touching. All walkable area must have exactly one camera hitbox. 
 
-# Character Controller
+## Character Controller
 ## Stats
 ## Movement
 Tank controls
@@ -101,11 +99,11 @@ Tank controls
 ## Shooting
 ## Inventory
 
-# Bestiary
+## Bestiary
 * Bestiary definitions can live in the monster and weapon SOs. 
 * Possibly use Ink or a similar function to manage large volumes of text data. 
 
-# Level structure
+## Level structure
 * Level design is abstract
 * Each level will need to be custom build
 * Instead of a level creating script, we will need something to handle transitioning from one area to another. 
