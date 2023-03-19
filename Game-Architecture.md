@@ -1,6 +1,22 @@
 This page is a work in progress.
 
-# Custom Namespaces
+# Introduction
+
+**What is this?**
+
+- The Code Architecture page will provide details of how to use our systems, and our included external systems.
+
+## Design Principles
+- We're aiming for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and will help us make a better game. Our code will be maintainable and flexible so its easy to adapt if designs change.
+- We make use of the modularity of Unity's component injection with ScriptableObjects.
+  - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
+  - Each primitive data type is stored as a ScriptableObject.
+
+### AssetMenuSortOrders
+- Check _AssetMenuSortOrders.cs_ for the list of menu paths.
+
+## Custom Namespaces
+Use namespaces to avoid conflicts for packages that we may import later. 
 Our namespace prefix is `Calamity`, e.g.
 ```c#
 using Calamity.AssetOrganization;
@@ -10,28 +26,46 @@ namespace Calamity.EventSystem
     // class
 }
 ```
-Wrap classes in namespaces starting with the prefix followed by the related system. Add new namespaces as needed. Note them in your pull request description.
+* Wrap classes in namespaces starting with the prefix followed by the related system. 
+* Add new namespaces as needed. 
+* Remove any unused namespaces. 
+* Note any added namespaces in your pull request description.
 
 Our custom namespaces _(so far)_:
 ```c#
-// Include the namespaces you need
+// Add the namespaces you need
 using Calamity.AssetOrganization;
+using Calamity.Attributes;
+using Calamity.Audio;
 using Calamity.CommandSystem;
 using Calamity.EventSystem;
+using Calamity.Math;
+using Calamity.Primitives;
 using Calamity.SceneManagement;
 
 // external namespaces
 using Seeker.StringMarkupEncapsulation;
 using Seeker.Emojis;
+using RoboRyanTron.Unite2017.Events;
+using Ink;    // And it's sub-namespaces
 ```
 
-# Imported Packages
+## Imported Packages
 * Ink
 * Poly perfect
 * TextMeshPro
 * Toolbar extender
 
-<!-- Under Review -->
+# Components 
+* Components of the architecture, including their purpose, functionality, and relationships with other components.
+
+## Audio System
+- To open the mixer panel in unity go to Window > Audio > Audio mixer.
+- We have a few mixers setup as placeholders. The Audio Designers should modify the mixers, add effects, and adjust any audio settings they need.
+  - Audio designers should consider a file and mixer naming convention that's consistent between anyone whose working on audio. e.g. adding `Sfx` to the end of sound effects files. 
+- 
+- 
+
 # Monsters
 ## Monster Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
