@@ -14,19 +14,32 @@
 # **Controls**
 ![image](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
-# **Main Menu**
-The player can navigate with navigation buttons (WASD for keyboard, D-pad for the controllers) pressing action button (E for keyboard, X for controllers) will activate the buttons. 
+# **Main Menu & Game Menu**
+
+The main menu is the first menu the player encounters when starting up the game and contains options for starting a new game, continuing a saved game, accessing game settings, and exiting the game.
+
+![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
+
+* **Continue** - Clicking this button starts the last save. (if there's not any saved game it's inactive and can't be clicked)
+* **New Game** - Clicking this button starts a new game. (if there's any saved game the player gets a warning pop-up that warns about creating a new save will delete the existing progress).
+* **Settings** - Clicking this button opens the settings menu.
+* **Exit** - Clicking this button closes the game.
+
+The game menu is a menu that appears during gameplay and contains options related to the ongoing game session, including settings, etc.
+
+![game_menu](https://user-images.githubusercontent.com/11029768/226206966-3f6d8a0b-9b0b-4016-afb2-8efe7f0ae80c.png)
+
+![exit](https://user-images.githubusercontent.com/11029768/226188300-de15b955-bda4-4d71-a9a1-24c73f76a7cd.png)
+
+* **Resume Game** - Clicking this button resumes back to the game.
+* **Settings** - Clicking this button opens the settings menu.
+* **Exit** - Clicking this button exits the game. A popup appears asking the player if they want to exit.
+
+The player can navigate with navigation buttons (WASD for keyboard, D-pad for the controllers) pressing the action button (E for the keyboard, X for the controller) will activate the buttons. 
 
 or
 
 The Player can navigate with the mouse pressing LMB will activate the buttons.
-* **Continue** - Clicking this button starts the last save. (if there's not any saved game it can't be clicked)
-* **New Game** - Clicking this button starts game from the beginning. (if there's any saved game the player gets warning pop-up that warns about the creating new save will delete the existing progress).
-* **Settings** - Clicking this button opens the settings menu.
-* **Exit** - Clicking this button closes the game.
-
-![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
-![exit](https://user-images.githubusercontent.com/11029768/226188300-de15b955-bda4-4d71-a9a1-24c73f76a7cd.png)
 
 # **Settings Menu**
 The player can open settings menu from main menu
