@@ -91,6 +91,7 @@ using Ink;    // And it's sub-namespaces
 * Prefab for each camera area. A large hitbox with inspector sliders to adjust size, camera location and pitch/angle. 
 * An editor script to run a check that all camera area's are touching. All walkable area must have exactly one camera hitbox. 
 
+<!--
 ## Character Controller
 ## Stats
 ## Movement
@@ -98,6 +99,7 @@ Tank controls
 ## Hiding
 ## Shooting
 ## Inventory
+-->
 
 ## Bestiary
 * Bestiary definitions can live in the monster and weapon SOs. 
