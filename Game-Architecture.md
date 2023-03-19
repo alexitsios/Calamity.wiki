@@ -12,7 +12,7 @@ This page is a work in progress.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
   - Each primitive data type is stored as a ScriptableObject.
 
-### AssetMenuSortOrders
+## AssetMenuSortOrders
 - Check _AssetMenuSortOrders.cs_ for the list of menu paths.
 
 ## Custom Namespaces
