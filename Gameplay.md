@@ -24,10 +24,10 @@ The **Main Menu** is the first menu the player encounters when starting the game
 
 ![new_game_notification](https://user-images.githubusercontent.com/11029768/226207517-654e1b35-6e84-4bb8-8caf-688cac84ff0d.png)
 
-* **Continue** - Activating this option starts the last saved checkpoint. If there's no saved game, this option doesn't appear at all.
-* **New Game** - Activating this option starts a new game. If there's a saved game already, the player gets a warning that existing progress will be lost.
-* **Settings** - Activating this option opens the Settings Menu.
-* **Exit** - Activating this option exits the game and takes the user to the desktop.
+* **Continue** - Selecting this option starts the last saved checkpoint. If there's no saved game, this option doesn't appear at all.
+* **New Game** - Selecting this option starts a new game. If there's a saved game already, the player gets a warning that existing progress will be lost.
+* **Settings** - Selecting this option opens the Settings Menu.
+* **Exit** - Selecting this option exits the game and takes the user to the desktop.
 
 # Game Menu
 
@@ -37,9 +37,9 @@ The **Game Menu** is the menu that appears during gameplay and contains options 
 
 ![exit](https://user-images.githubusercontent.com/11029768/226188300-de15b955-bda4-4d71-a9a1-24c73f76a7cd.png)
 
-* **Resume Game** - Activating this option resumes the player back to the game.
-* **Settings** - Activating this option opens the Settings Menu.
-* **Exit** - Activating this option exits the player to the game, but a popup appears first, asking the player if they want to exit since all progress will be lost.
+* **Resume Game** - Selecting this option resumes the player back to the game.
+* **Settings** - Selecting this option opens the Settings Menu.
+* **Exit** - Selecting this option exits the player to the game, but a popup appears first, asking the player if they want to exit since all progress will be lost.
 
 Note: when the player activates the game menu, the game pauses.
 
@@ -83,13 +83,10 @@ When the player activates the inventory menu, the game pauses.
 ![inventoryfileactive](https://user-images.githubusercontent.com/11029768/226200992-c7816a84-3e63-4f06-9b9f-2e3b84785fce.png)
 
 * **Avatar:** A static image with Cassandra's name and her face/head.
-* **Health Bar:** This is represented both as a text description: Fine, Caution, Danger, and Poisoned and visually as a bar that displays the current level of health. The color of the health bar changes based on the health's status: 100-70 Fine - Green, 69-30 Caution - Yellow, 29-1 Critical - Red, Poisoned - purple (overrides other statuses).
-* **Map:** If the player has not yet obtained a map for a particular area, the map will only show the rooms and areas that the player has explored so far. As the player continues to explore, the map will gradually expand to include new areas and reveal the layout of the environment. Once the player obtains a map for a particular area, the entire map will be displayed in the map section of the inventory. The player's position and direction is shown with a navigation marker on the map.
-
-
-* The inventory screen has two panels that can be intractable. The files and the inventory panels. The player can navigate between these two options. When the player has selected one panel the navigation is locked to that panel specifically (for example if the player clicks the inventory panel, the player starts to navigate in the inventory panel only.).
-* The player can click any item in the inventory panel to interact. Clicking the "E" button (X for the controller) opens the interactions for the selected item. The interactions being "use, equip, and unequip". The mini images in the panel have the equipped indicator for the currently equipped item. Also for the stackable items, the mini images have a number that indicates the amount of stack.
-
+* **Health Bar & Status:** This is represented both as a text description: Fine, Caution, Danger, and Poisoned and visually as a bar that displays the current level of health. The color of the health bar changes based on the health's status: 100-70 Fine - Green, 69-30 Caution - Yellow, 29-1 Critical - Red, Poisoned - purple (overrides other statuses).
+* **Map:** The map is displayed by default on the main panel when the player opens the inventory. If the player has not yet obtained a map for a particular area, the map will only show the rooms and areas that the player has explored so far. As the player continues to explore, the map will gradually expand to include new areas and reveal the layout of the environment. Once the player obtains a map for a particular area, the entire map will be displayed in the map section of the inventory. The player's position and direction are shown with a navigation marker on the map. There's a label with the name of the location somewhere on the map.
+* **Files:** When the player activates the Files option, the main panel area changes from the map to the files. The files are presented in slots in the inventory menu, arranged in the order they were collected, with the most recently acquired files at the bottom of the list. The player can navigate through the slots to view the files they have collected.
+* **Item Inventory:** The player can select one of the items by pressing the action key. If the item is a weapon or a usable item, a popup option appears with the button equip or use. If the item can't be used, no popup option appears. Items that can be equipped can also be unequipped by selecting the weapon by pressing the action key. When the popup option appears with the unequip button, they can select it again to unequip the weapon entirely.
 ![equip](https://user-images.githubusercontent.com/11029768/226206402-b17299bc-4d7c-4f2d-adfc-0b98db7081b1.png)
 
 # Navigation
