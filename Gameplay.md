@@ -1,8 +1,8 @@
-# **Core Gameplay Loop**
+# Core Gameplay Loop
 ![game loop Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
 
  
-# **Gameplay Mechanics**
+# Gameplay Mechanics
 * Run
 * Walk
 * Interaction-Inspect/Take
@@ -11,25 +11,23 @@
 * Equip/Unequip (Inventory)
 * Use (Inventory)
 
-# **Controls**
+# Controls
 ![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
-# **Main Menu & Game Menu**
+# Main Menu
 
 The **Main Menu** is the first menu the player encounters when starting the game and contains options for starting a new game, continuing a saved game, accessing the game settings, and exiting the game.
 
 ![main_menu](https://user-images.githubusercontent.com/11029768/226188299-883f60ea-0e8a-4176-9fea-a440d067b7ed.png)
 
-_Main Menu Screen_
-
 ![new_game_notification](https://user-images.githubusercontent.com/11029768/226207517-654e1b35-6e84-4bb8-8caf-688cac84ff0d.png)
-
-_Warning Popup_
 
 * **Continue** - Activating this option starts the last saved checkpoint. If there's no saved game, this option doesn't appear at all.
 * **New Game** - Activating this option starts a new game. If there's a saved game already, the player gets a warning that existing progress will be lost.
 * **Settings** - Activating this option opens the Settings Menu.
 * **Exit** - Activating this option exits the game and takes the user to the desktop.
+
+# Game Menu
 
 The **Game Menu** is a menu that appears during gameplay and contains options related to the ongoing game session, such as Resume Game, Settings, and Exit Game. It can be accessed by pressing the Esc key during the game.
 
@@ -41,20 +39,19 @@ The **Game Menu** is a menu that appears during gameplay and contains options re
 * **Settings** - Activating this option opens the Settings Menu.
 * **Exit** - Activating this option exits the player to the game, but a popup appears first, asking the player if they want to exit since all progress will be lost.
 
+# Main/Game Menu Navigation
 The player has two ways of navigating the main/game menu:
-* The navigation buttons (WASD for keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
-* The mouse. When the player hovers on an option and presses the left mouse, the option is activated.
+* The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
+* The mouse. When the player hovers over an option and presses the left mouse, the option is activated.
 
-# **Settings Menu**
+# Settings Menu
 
 **Controls**
-
 * **Current Controls** - The player can see the current control scheme.
 * **Changing Controls** - The Player can click each of the controls to config the buttons.
 * **Reset Button** - Resets config to original control scheme.
 
 **Video**
-
 * **Resolution** 
 
 **16:9**
