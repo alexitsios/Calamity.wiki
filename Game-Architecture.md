@@ -83,7 +83,7 @@ _// This system could be extended to include feedback events that provide feedba
   - A ScriptableObject is a serializable class type, it is not a category of assets.
 
 # Packages
-- Don't add additional packages to the project unless necessary. 
+- Only add additional packages to the project if absolutely necessary. 
 - Keep external dependencies to a minimum. 
 - Consult the team before adding new packages!
 - Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
