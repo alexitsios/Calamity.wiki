@@ -14,6 +14,26 @@ This page is a work in progress.
   - Each primitive data type is stored as a ScriptableObject.
   - References to assets are abstracted through ScriptableObjects to give them more practical use.
 
+## Folders and Asset Structure
+- Conform new systems to our existing folder structures whenever possible.
+- Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
+- No loose files. Everything should be organized into their proper project folders.
+- Don't put every ScriptableObject under one asset menu or folder when using [CreateAssetMenu()]. 
+  - A ScriptableObject is a serializable class type, it is not a category of assets.
+
+## Packages
+- Only add additional packages to the project if absolutely necessary. 
+- Keep external dependencies to a minimum. 
+- Consult the team before adding new packages!
+- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
+  - https://docs.unity3d.com/Manual/CustomPackages.html
+
+### Imported Packages
+* Ink
+* Poly perfect
+* TextMeshPro
+* Toolbar extender
+
 # Audio System
 
 ## Unity Documentation
@@ -25,7 +45,7 @@ Official Documentation
 - https://docs.unity3d.com/Manual/AudioOverview.html
 - https://docs.unity3d.com/352/Documentation/Manual/AudioFiles.html
 
-## Working With Audio Files In Our System
+## Working with Audio Files in Calamity
 ### Adding New Audio Files
 - Our AudioFiles stored in containers that expand their properties and gives us greater control over the sound.
 - Export your audio files as `.ogg` extension.
@@ -48,7 +68,7 @@ Official Documentation
     - Use the `Preview` button to test. Note: Use it sparingly, it's been finicky. To be safe press Play in Unity before previewing. Unity needs to compile.
 - The file is now successfully setup to work with our system.
 
-****How the Audio will be used****
+****How Audio is Used:****
 - When should the audio be played and how?
   - Instead of being a fixed to a single use, we tie the `AudioFileContainer` to an `AudioEvent`.
   - An AudioEvent is a feedback response to something that happens in the game.
@@ -69,37 +89,46 @@ Official Documentation
   - Consider a File and Mixer naming convention that's consistent between all involved parties. e.g. PascalCase and adding a title suffix like `Sfx`, etc. 
 
 # Command System
-- Player Commands are scripts that carry out a specific function.
-- Each Command is stored as a ScriptableObject to be easily modifiable in Unity.
-- Commands can trigger a series of callback events.
+- `Player Commands` are C# scripts that carry out a specific function then trigger callback events as needed.
+- Each Command is stored as a ScriptableObject so callback events are easily modifiable in Unity.
+- Commands can trigger a series of callback events at once.
+  - _// This system could be extended to include `FeedbackEvents` that provide feedback to the player when a command is invoked._
 
-_// This system could be extended to include feedback events that provide feedback to the player when a command is invoked._
+## Creating New Commands
+- An empty Command that has no functionality other than to trigger callback events and catalog the command is available from the CreateAssetMenu.
+  - Add it to the Commands folder in the Assets folder. Add new paths as needed.
+  - Right Click, select Create > Player Commands > `EmptyCommand` to create a new empty command.
+  - Set it up with callbacks.
 
-# Folders and Asset Structure
-- Conform new systems to our existing folder structures whenever possible.
-- Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
-- No loose files. Everything should be organized into their proper project folders.
-- Do not put every ScriptableObject under one asset menu or folder when using [CreateAssetMenu()]. 
-  - A ScriptableObject is a serializable class type, it is not a category of assets.
+## Command Callbacks
+- Commands can trigger a group of callback events when invoked.
+- Our callback events are stored as ScriptableObjects called GameEvents.
 
-# Packages
-- Only add additional packages to the project if absolutely necessary. 
-- Keep external dependencies to a minimum. 
-- Consult the team before adding new packages!
-- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
-  - https://docs.unity3d.com/Manual/CustomPackages.html
-
-## Imported Packages
-* Ink
-* Poly perfect
-* TextMeshPro
-* Toolbar extender
+# Event System
+- GameEvents invoke a wide range of functionality in the game.
 
 # Technical Details
-## AssetMenuSortOrders
-- Check _AssetMenuSortOrders.cs_ for the list of menu paths.
 
-## Custom Namespaces
+## Menus and Code Organization
+### AssetMenuSortOrders
+  - Our asset menu organization class is called `AssetMenuSortOrders`
+    - They're preset file paths that keep new objects in order.
+  - The order is alphabetized. You can find the correct order in your IDE by searching for all the references to the paths you're using.
+    - // If anyone would like to contribute a simple alphabetize algorithm for the menus that the works on editor load, that'd be cool.
+  - In the script, set the file path with [CreateAssetMenu]    
+    - Direct new command scripts to the following directory, add sub-directories as needed,
+```c#
+[CreateAssetMenu(menuName = AssetMenuSortOrders.CommandsPath + "Empty Command", fileName = "EmptyCommand", order = AssetMenuSortOrders.CommandsOrder + 2)]
+```
+- Check _AssetMenuSortOrders.cs_ for the list of existing menu paths.
+ 
+### MenuItemSortOrders
+  - MenuItemSortOrders are similar to _AssetMenuSortOrders_ but it has less organization functionality.
+  - It's used for organizing new menus in Unity, e.g.
+```c#
+[MenuItem(MenuItemSortOrders.SceneSettings + Emoji.EmojiConstants.Recycle + "Refresh Scene List Menu", priority = 50)]
+```
+### Custom Namespaces
 Use namespaces to avoid conflicts for packages that we may import later. 
 Our namespace prefix is `Calamity`, e.g.
 ```c#
@@ -133,6 +162,7 @@ using RoboRyanTron.Unite2017.Events;
 using Ink;    // And it's sub-namespaces
 ```
 
+# Additional Gameplay Details
 ## Monsters Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
 * Scriptable Object Template script	
