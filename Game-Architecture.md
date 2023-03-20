@@ -4,10 +4,11 @@ This page is a work in progress.
 
 **What is this?**
 
-- The Game Architecture page will provide details of how to use our systems, and our included external systems.
+- The Game Architecture page is a technical document that will provide details of how to use our systems, and the external systems we're using.
 
 ## Design Principles
-- We're aiming for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and will help us make a better game. Our goal for our project assets is maintainable, flexible systems that allows for easy adoption of new designs.
+- We aim for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and help us make a better game. 
+- Our goal for our project assets are to be maintainable, flexible systems that allow for easy adoption of new designs.
 - We make use of the modularity of Unity's component injection with ScriptableObjects.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
   - Each primitive data type is stored as a ScriptableObject.
@@ -38,7 +39,7 @@ Official Documentation
   - This enables you to do final adjustments to the audio files before committing them to the projects assets.
   - Select the audio file in the project window to adjust its base settings.
 
-### Audio File Container
+### AudioFileContainers
 - To integrate the audio file into the game, create a new `AudioFileContainer` from the CreateAssetMenu.
   - Right click in the project folder window, select Create > Audio > AudioFileContainer.
   - Drag your audio file onto the Source (Audio Clip) section.
@@ -53,7 +54,7 @@ Official Documentation
   - An AudioEvent is a feedback response to something that happens in the game.
   - We pair the audio file to an event to say _that sound_ will play when _this_ happens through event listeners.
 
-### Audio Events
+### AudioEvents
   - There's a placeholder `_TestAudioEvent` to start with and use for testing AudioFilesContainers.
   - Create new AudioEvents in the AudioEvents folder or the test folder from the CreateAssetMenu.
     - Right click in the project window Create > Audio > SimpleAudioEvent
@@ -66,6 +67,33 @@ Official Documentation
 - We have a few Mixers as placeholders, they can be changed as needed. 
 - Audio Designers should modify or add to the Mixers, add effects, adjust any audio settings as needed.
   - Consider a File and Mixer naming convention that's consistent between all involved parties. e.g. PascalCase and adding a title suffix like `Sfx`, etc. 
+
+# Command System
+- Player Commands are scripts that carry out a specific function.
+- Each Command is stored as a ScriptableObject to be easily modifiable in Unity.
+- Commands can trigger a series of callback events.
+
+_// This system could be extended to include feedback events that provide feedback to the player when a command is invoked._
+
+# Folders and Asset Structure
+- Conform new systems to our existing folder structures whenever possible.
+- Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
+- No loose files. Everything should be organized into their proper project folders.
+- Do not put every ScriptableObject under one asset menu or folder when using [CreateAssetMenu()]. 
+  - A ScriptableObject is a serializable class type, it is not a category of assets.
+
+# Packages
+- Don't add additional packages to the project unless necessary. 
+- Keep external dependencies to a minimum. 
+- Consult the team before adding new packages!
+- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
+  - https://docs.unity3d.com/Manual/CustomPackages.html
+
+## Imported Packages
+* Ink
+* Poly perfect
+* TextMeshPro
+* Toolbar extender
 
 # Technical Details
 ## AssetMenuSortOrders
@@ -104,12 +132,6 @@ using Seeker.Emojis;
 using RoboRyanTron.Unite2017.Events;
 using Ink;    // And it's sub-namespaces
 ```
-
-## Imported Packages
-* Ink
-* Poly perfect
-* TextMeshPro
-* Toolbar extender
 
 ## Monsters Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
