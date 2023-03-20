@@ -4,7 +4,7 @@ This page is a work in progress.
 
 **What is this?**
 
-- The Game Architecture page is a technical document that will provide details of how to use our systems, and the external systems we're using.
+- The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
 ## Design Principles
 - We aim for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and help us make a better game. 
@@ -13,20 +13,22 @@ This page is a work in progress.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
   - Each primitive data type is stored as a ScriptableObject.
   - References to assets are abstracted through ScriptableObjects to give them more practical use.
+    - Examples are given in relevant areas of this documentation.
 
 ## Folders and Asset Structure
 - Conform new systems to our existing folder structures whenever possible.
 - Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
 - No loose files. Everything should be organized into their proper project folders.
-- Don't put every ScriptableObject under one asset menu or folder when using [CreateAssetMenu()]. 
-  - A ScriptableObject is a serializable class type, it is not a category of assets.
+- Don't put every ScriptableObject in the same asset menu or folder when using [CreateAssetMenu()]. 
+  - A ScriptableObject is a serializable class type, not a category of assets.
+- Reference the [#MenuOrganization](#menus-and-code-organization) section for technical details.
 
 ## Packages
 - Only add additional packages to the project if absolutely necessary. 
 - Keep external dependencies to a minimum. 
 - Consult the team before adding new packages!
 - Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
-  - https://docs.unity3d.com/Manual/CustomPackages.html
+  - Unity Documentation: https://docs.unity3d.com/Manual/CustomPackages.html
 
 ### Imported Packages
 * Ink
@@ -47,13 +49,13 @@ Official Documentation
 
 ## Working with Audio Files in Calamity
 ### Adding New Audio Files
-- Our AudioFiles stored in containers that expand their properties and gives us greater control over the sound.
+- Our AudioFiles are stored in ScriptableObject containers that expand the audio files properties and it gives us greater control over the sound.
 - Export your audio files as `.ogg` extension.
 - Rename the file to be something easily understandable from the title. 
   - Follow a standard naming convention like PascalCase, i.e. _Write the title as one group of text but capitalize each word._
   - Add a common suffix at the end of the title that describes at a glance how the audio is used, e.g. `Sfx` for sound effects or `Music` for music. 
   - A full example of a well named file would be renaming from `619320__asuperiorpotato__facility-hum-ambience-loopable.ogg` to `FacilityHumSfx.ogg`.
-- After the file is renamed, add it to the project by dragging it into its appropriate folder in our asset structure, or create folders under the Audio section as you need.
+- After renaming the file, add it to the project by dragging it into its appropriate folder in our asset structure, or create folders under the Audio section as you need.
   - First load audio files into the `_TestEnvironment` folder under `Assets` in the project window if you're loading a large number of files or are unsure of how to immediately integrate them. 
   - Remove or delete anything in the Test Environment folder at no risk to the project. 
   - This enables you to do final adjustments to the audio files before committing them to the projects assets.
@@ -90,9 +92,12 @@ Official Documentation
 
 # Command System
 - `Player Commands` are C# scripts that carry out a specific function then trigger callback events as needed.
-- Each Command is stored as a ScriptableObject so callback events are easily modifiable in Unity.
-- Commands can trigger a series of callback events at once.
-  - _// This system could be extended to include `FeedbackEvents` that provide feedback to the player when a command is invoked._
+- Each Command is stored as a ScriptableObject that triggers callback GameEvents that are easily modifiable in Unity.
+- Commands can invoke a series of callback events at once.
+
+## Command GameEvent Callbacks
+- Commands can trigger a group of callback events when invoked.
+- Our callback events are stored as ScriptableObjects called GameEvents.
 
 ## Creating New Commands
 - An empty Command that has no functionality other than to trigger callback events and catalog the command is available from the CreateAssetMenu.
@@ -100,12 +105,14 @@ Official Documentation
   - Right Click, select Create > Player Commands > `EmptyCommand` to create a new empty command.
   - Set it up with callbacks.
 
-## Command Callbacks
-- Commands can trigger a group of callback events when invoked.
-- Our callback events are stored as ScriptableObjects called GameEvents.
+## FeedbackCommands
+- `FeedbackCommands` are special commands designed to trigger specific feedback actions after a PlayerCommand is invoked, e.g. play a sound, flash the screen, camera shake, etc.
 
-# Event System
-- GameEvents invoke a wide range of functionality in the game.
+# GameEvent System
+- GameEvents are simple triggers that invoke a wide range of functionality in the game.
+- Organize new GameEvents into relevant folders in the Game Events folder.
+- Create new GameEvents from the CreateAssetMenu
+  - Right Click in the Game Events folder from the project window, select Create > Events > GameEvent
 
 # Technical Details
 
