@@ -7,11 +7,67 @@ This page is a work in progress.
 - The Game Architecture page will provide details of how to use our systems, and our included external systems.
 
 ## Design Principles
-- We're aiming for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and will help us make a better game. Our code will be maintainable and flexible so its easy to adapt if designs change.
+- We're aiming for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and will help us make a better game. Our goal for our project assets is maintainable, flexible systems that allows for easy adoption of new designs.
 - We make use of the modularity of Unity's component injection with ScriptableObjects.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
   - Each primitive data type is stored as a ScriptableObject.
+  - References to assets are abstracted through ScriptableObjects to give them more practical use.
 
+# Audio System
+
+## Unity Documentation
+
+🎓 The Basics: https://learn.unity.com/tutorial/working-with-audio-components-2019-3
+
+Official Documentation
+- **tldr; We use `.ogg` audio files because Unity converts them anyway.**
+- https://docs.unity3d.com/Manual/AudioOverview.html
+- https://docs.unity3d.com/352/Documentation/Manual/AudioFiles.html
+
+## Working With Audio Files In Our System
+### Adding New Audio Files
+- Our AudioFiles stored in containers that expand their properties and gives us greater control over the sound.
+- Export your audio files as `.ogg` extension.
+- Rename the file to be something easily understandable from the title. 
+  - Follow a standard naming convention like PascalCase, i.e. _Write the title as one group of text but capitalize each word._
+  - Add a common suffix at the end of the title that describes at a glance how the audio is used, e.g. `Sfx` for sound effects or `Music` for music. 
+  - A full example of a well named file would be renaming from `619320__asuperiorpotato__facility-hum-ambience-loopable.ogg` to `FacilityHumSfx.ogg`.
+- After the file is renamed, add it to the project by dragging it into its appropriate folder in our asset structure, or create folders under the Audio section as you need.
+  - First load audio files into the `_TestEnvironment` folder under `Assets` in the project window if you're loading a large number of files or are unsure of how to immediately integrate them. 
+  - Remove or delete anything in the Test Environment folder at no risk to the project. 
+  - This enables you to do final adjustments to the audio files before committing them to the projects assets.
+  - Select the audio file in the project window to adjust its base settings.
+
+### Audio File Container
+- To integrate the audio file into the game, create a new `AudioFileContainer` from the CreateAssetMenu.
+  - Right click in the project folder window, select Create > Audio > AudioFileContainer.
+  - Drag your audio file onto the Source (Audio Clip) section.
+  - Set the `Clamp Volume` to somewhere around `1` to test the sound at a regular volume.
+    - A large range for the Clamp values will have the sound play at a range of volumes in the game. 0 is mute.
+    - Use the `Preview` button to test. Note: Use it sparingly, it's been finicky. To be safe press Play in Unity before previewing. Unity needs to compile.
+- The file is now successfully setup to work with our system.
+
+****How the Audio will be used****
+- When should the audio be played and how?
+  - Instead of being a fixed to a single use, we tie the `AudioFileContainer` to an `AudioEvent`.
+  - An AudioEvent is a feedback response to something that happens in the game.
+  - We pair the audio file to an event to say _that sound_ will play when _this_ happens through event listeners.
+
+### Audio Events
+  - There's a placeholder `_TestAudioEvent` to start with and use for testing AudioFilesContainers.
+  - Create new AudioEvents in the AudioEvents folder or the test folder from the CreateAssetMenu.
+    - Right click in the project window Create > Audio > SimpleAudioEvent
+    - Drag the `AudioFileContainer` into one of the AudioFiles slots in the Unity Inspector.
+    - Set the `volume` and `pitch` ranges or other settings as needed.
+  - Now the Audio Event is ready to be used by the Level Designers or Audio Level Designers.
+
+### Mixers
+- To open the Mixer panel in Unity go to Window > Audio > Audio mixer.
+- We have a few Mixers as placeholders, they can be changed as needed. 
+- Audio Designers should modify or add to the Mixers, add effects, adjust any audio settings as needed.
+  - Consider a File and Mixer naming convention that's consistent between all involved parties. e.g. PascalCase and adding a title suffix like `Sfx`, etc. 
+
+# Technical Details
 ## AssetMenuSortOrders
 - Check _AssetMenuSortOrders.cs_ for the list of menu paths.
 
@@ -35,7 +91,6 @@ Our custom namespaces _(so far)_:
 ```c#
 // Add the namespaces you need
 using Calamity.AssetOrganization;
-using Calamity.Attributes;
 using Calamity.Audio;
 using Calamity.CommandSystem;
 using Calamity.EventSystem;
@@ -55,16 +110,6 @@ using Ink;    // And it's sub-namespaces
 * Poly perfect
 * TextMeshPro
 * Toolbar extender
-
-# Components 
-* Components of the architecture, including their purpose, functionality, and relationships with other components.
-
-## Audio System
-- To open the mixer panel in unity go to Window > Audio > Audio mixer.
-- We have a few mixers setup as placeholders. The Audio Designers should modify the mixers, add effects, and adjust any audio settings they need.
-  - Audio designers should consider a file and mixer naming convention that's consistent between anyone whose working on audio. e.g. adding `Sfx` to the end of sound effects files. 
-- 
-- 
 
 ## Monsters Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
