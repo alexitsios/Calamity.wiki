@@ -10,7 +10,7 @@ The terms `Standards` and `Guidelines` are used interchangeably throughout this 
   - Suggested changes will be discussed and finalized after consensus with the team.
   - Let's make something that works best for all of us.
 
-# What are programming guidelines and why do we need them?
+## What are programming guidelines and why do we need them?
 
 Programming guidelines help ensure that code is consistent and easy to understand, regardless of which team member wrote it. This leads to faster code comprehension and improved productivity, especially for team members with less experience. The goal is to be able to read and understand code at a glance. It should be easily understandable even by those who do not know programming. The guidelines also serve as a good starting point for new team members to quickly understand our code structure. Additionally, adhering to programming guidelines can reduce the time spent on reading and understanding code, which can ultimately lower maintenance costs and development time. Overall, programming guidelines benefit both individuals and the team as a whole.
 
@@ -130,19 +130,6 @@ public int SumValues(int x, int y)
     return z;
 }
 ```
-
-# Folders and Asset Structure
-- Conform new systems to our existing folder structures whenever possible.
-- Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
-- No loose files. Everything should be organized into their proper project folders.
-- Do not put every ScriptableObject under one asset menu or folder when using [CreateAssetMenu()]. 
-  - A ScriptableObject is a serializable class type, it is not a category of assets.
-
-# Packages
-- View the [architecture page](https://github.com/alexitsios/Calamity/wiki/Code-Architecture) for a list of our used packages.
-- Do not add additional packages to the project unless necessary. Keep external dependencies to a minimum. Consult the team before adding new packages!
-- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
-  - https://docs.unity3d.com/Manual/CustomPackages.html
 
 # Git and Version Control
 - Follow a Gitflow branching model (details below).
