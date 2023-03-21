@@ -33,7 +33,8 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 
 # Laboratory
 
-![top down lab iteration 3](https://user-images.githubusercontent.com/126846200/226507590-0efb1ad0-8464-4e21-9857-b7b684712165.png)
+
+![lab level](https://user-images.githubusercontent.com/126846200/226507759-a092fd85-5138-4563-a161-2db86de17292.png)
 
 
 
