@@ -32,7 +32,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 * Slight wind blowing through trees or rustling of leaves.
 
 # Laboratory
-![canvas_game-level-design-230304_2137](https://user-images.githubusercontent.com/126846200/222929887-a237de27-c7e6-4a7a-ab0f-3da12731b672.png)
+![223487662-058bdf43-666f-4bef-9aac-083e55d2ade0](https://user-images.githubusercontent.com/126846200/226507171-4cabe825-39e8-4717-a44d-6652f3904007.png)
 
 The laboratory is a dimly lit room filled with various scientific equipment and machinery. Long tables line the walls, cluttered with beakers, test tubes, and microscopes. In the center of the room sits a large, imposing machine with wires and tubes running out of it. Shelves filled with chemicals and jars of strange substances line the walls. The air is thick with the smell of various chemicals and a sense of foreboding hangs over the room. The walls are lined with charts and diagrams, and a large white board at the front of the room is covered in complex equations and notes. The laboratory is a place of both knowledge and danger, where science and experimentation are pushed to their limits.
 
