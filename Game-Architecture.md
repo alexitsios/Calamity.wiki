@@ -28,7 +28,9 @@ This page is a work in progress.
 - Keep external dependencies to a minimum. 
 - Consult the team before adding new packages!
 - Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
-  - Unity Documentation: https://docs.unity3d.com/Manual/CustomPackages.html
+  - Related Unity Documentation
+    - https://docs.unity3d.com/Manual/CustomPackages.html
+    - https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html
 
 ### Imported Packages
 * Ink
@@ -90,29 +92,44 @@ Official Documentation
 - Audio Designers should modify or add to the Mixers, add effects, adjust any audio settings as needed.
   - Consider a File and Mixer naming convention that's consistent between all involved parties. e.g. PascalCase and adding a title suffix like `Sfx`, etc. 
 
-# Command System
+# Commands
 - `Player Commands` are C# scripts that carry out a specific function then trigger callback events as needed.
 - Each Command is stored as a ScriptableObject that triggers callback GameEvents that are easily modifiable in Unity.
 - Commands can invoke a series of callback events at once.
 
-## Command GameEvent Callbacks
-- Commands can trigger a group of callback events when invoked.
-- Our callback events are stored as ScriptableObjects called GameEvents.
-
-## Creating New Commands
+### Creating New Commands
 - An empty Command that has no functionality other than to trigger callback events and catalog the command is available from the CreateAssetMenu.
   - Add it to the Commands folder in the Assets folder. Add new paths as needed.
   - Right Click, select Create > Player Commands > `EmptyCommand` to create a new empty command.
   - Set it up with callbacks.
 
-## FeedbackCommands
-- `FeedbackCommands` are special commands designed to trigger specific feedback actions after a PlayerCommand is invoked, e.g. play a sound, flash the screen, camera shake, etc.
+### GameEvent Callbacks
+- Commands can trigger a group of callback events when invoked.
+- Our callback events are stored as ScriptableObjects called GameEvents.
 
-# GameEvent System
-- GameEvents are simple triggers that invoke a wide range of functionality in the game.
+### FeedbackCommands
+- `FeedbackCommands` are special callback commands designed to trigger additional commands after a PlayerCommand is invoked, e.g. play a sound, flash the screen, camera shake, etc.
+
+### FeedbackCollections
+- `FeedbackCollections` are groups of `FeedbackCommands` that can happen at once. e.g. Multiple sounds, multiple screen effects or UI changes, etc.
+- _// Audio is the only feedback type currently implemented._
+ 
+# GameEvents
+- `GameEvents` are simple triggers that invoke a wide range of functionality in the game.
 - Organize new GameEvents into relevant folders in the Game Events folder.
 - Create new GameEvents from the CreateAssetMenu
   - Right Click in the Game Events folder from the project window, select Create > Events > GameEvent
+
+# Scene Management 
+- Scenes are abstracted by functional-use, e.g. `Audio` or `MainMenuUI`.
+- Scenes are added to the Scenes list menu item after refreshing from Scenes > Settings > Refresh Scene List Menu
+- Scenes are organized into folders under Scene > Game Scenes > [game scene category] > `New Scene`
+
+# Test Environment
+- The `Activate Launch Scene` button in the Unity Editor will toggle the `Play` button between the current open scene and the main game.
+- Changes to the `TestEnvironment` scene, or the "_TestEnvironment" folder under the Assets folder, won't be uploaded in a pull request so changes are at no risk to the project.
+- Use the `_TestEnvironment` folder to load external files into a safe area in the project before integrating them to the rest of the folder structure.
+- Use the `TestEnvironment` Scene to test models, features, or anything experimental.
 
 # Technical Details
 
@@ -121,7 +138,7 @@ Official Documentation
   - Our asset menu organization class is called `AssetMenuSortOrders`
     - They're preset file paths that keep new objects in order.
   - The order is alphabetized. You can find the correct order in your IDE by searching for all the references to the paths you're using.
-    - // If anyone would like to contribute a simple alphabetize algorithm for the menus that the works on editor load, that'd be cool.
+    - // If anyone has ideas for a simple alphabetize algorithm for the menus, that sorts when the editor refreshes, please share!
   - In the script, set the file path with [CreateAssetMenu]    
     - Direct new command scripts to the following directory, add sub-directories as needed,
 ```c#
@@ -136,8 +153,9 @@ Official Documentation
 [MenuItem(MenuItemSortOrders.SceneSettings + Emoji.EmojiConstants.Recycle + "Refresh Scene List Menu", priority = 50)]
 ```
 ### Custom Namespaces
-Use namespaces to avoid conflicts for packages that we may import later. 
-Our namespace prefix is `Calamity`, e.g.
+- One way to keep our code organized and modular is by using functional-based namespaces. This helps us to better manage dependencies and keep things streamlined.
+- Namespaces can also help avoid naming conflicts with imported packages. 
+- Our namespace prefix is `Calamity` followed by `FunctionalGroupTitle`, e.g.
 ```c#
 using Calamity.AssetOrganization;
 
@@ -153,7 +171,7 @@ namespace Calamity.EventSystem
 
 Our custom namespaces _(so far)_:
 ```c#
-// Add the namespaces you need
+// Add and use namespaces as you need.
 using Calamity.AssetOrganization;
 using Calamity.Audio;
 using Calamity.CommandSystem;
@@ -169,8 +187,14 @@ using RoboRyanTron.Unite2017.Events;
 using Ink;    // And it's sub-namespaces
 ```
 
-# Additional Gameplay Details
-## Monsters Factory Module
+## Math Formulas as ScriptableObjects
+- Storing simple math formulas as ScriptableObjects enables us to arrange GameEvents based on these formulas.
+
+## Primitives as ScriptableObjects
+- Storing primitive data types such as int, float, vector3, and more as ScriptableObjects enables us abstract data from our classes into standalone components in Unity.
+
+## Technical Gameplay Details
+### Monsters Factory Module
 * All monsters subscribe to this singleton and are created by it. Links directly to the monster prefab via FindAsset(). Instantiates new monsters to the scene by loading scriptable objects. 
 * Scriptable Object Template script	
 * Single Monster Prefab with mesh, animator and behavior script
@@ -180,7 +204,7 @@ using Ink;    // And it's sub-namespaces
 * A default animator will be fine for most monsters. 
 * A default behavior script will be fine for most monsters | This script will include the monster’s stats, populated by the SO. 
  
-## Inventory Controller
+### Inventory Controller
 * All weapons subscribe to this singleton. 
 * Scriptable Object Template script 	
 * Single Weapon Prefab with mesh, animator and shooting script
@@ -190,26 +214,26 @@ using Ink;    // And it's sub-namespaces
 * Depending on the weapons, we may need an animator per weapon. This can follow the same naming conventions and folder placement as weapon meshes. 
 * A default shooting script will be fine for most if not all weapons. | This script will include the weapon’s stats, populated by the SO. 
 
-## Camera Controller
+### Camera Controller
 * Automatically switching to cameras by room proxy. 
 * Prefab for each camera area. A large hitbox with inspector sliders to adjust size, camera location and pitch/angle. 
 * An editor script to run a check that all camera area's are touching. All walkable area must have exactly one camera hitbox. 
 
 <!--
-## Character Controller
-## Stats
-## Movement
+### Character Controller
+### Stats
+### Movement
 Tank controls
-## Hiding
-## Shooting
-## Inventory
+### Hiding
+### Shooting
+### Inventory
 -->
 
-## Bestiary
+### Bestiary
 * Bestiary definitions can live in the monster and weapon SOs. 
 * Possibly use Ink or a similar function to manage large volumes of text data. 
 
-## Level structure
+### Level structure
 * Level design is abstract
 * Each level will need to be custom build
 * Instead of a level creating script, we will need something to handle transitioning from one area to another. 
