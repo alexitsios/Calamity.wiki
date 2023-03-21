@@ -23,21 +23,6 @@ This page is a work in progress.
   - A ScriptableObject is a serializable class type, not a category of assets.
 - Reference the [#MenuOrganization](#menus-and-code-organization) section for technical details.
 
-## Packages
-- Only add additional packages to the project if absolutely necessary. 
-- Keep external dependencies to a minimum. 
-- Consult the team before adding new packages!
-- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
-  - Related Unity Documentation
-    - https://docs.unity3d.com/Manual/CustomPackages.html
-    - https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html
-
-### Imported Packages
-* Ink
-* Poly perfect
-* TextMeshPro
-* Toolbar extender
-
 # Audio System
 
 ## Unity Documentation
@@ -120,11 +105,6 @@ Official Documentation
 - Create new GameEvents from the CreateAssetMenu
   - Right Click in the Game Events folder from the project window, select Create > Events > GameEvent
 
-# Scene Management 
-- Scenes are abstracted by functional-use, e.g. `Audio` or `MainMenuUI`.
-- Scenes are added to the Scenes list menu item after refreshing from Scenes > Settings > Refresh Scene List Menu
-- Scenes are organized into folders under Scene > Game Scenes > [game scene category] > `New Scene`
-
 # Test Environment
 - The `Activate Launch Scene` button in the Unity Editor will toggle the `Play` button between the current open scene and the main game.
 - Changes to the `TestEnvironment` scene, or the "_TestEnvironment" folder under the Assets folder, won't be uploaded in a pull request so changes are at no risk to the project.
@@ -132,6 +112,21 @@ Official Documentation
 - Use the `TestEnvironment` Scene to test models, features, or anything experimental.
 
 # Technical Details
+
+## Packages
+- Only add additional packages to the project if absolutely necessary. 
+- Keep external dependencies to a minimum. 
+- Consult the team before adding new packages!
+- Ideally, external plugins should be in a package format and go in the `packages` folder, not in `assets` folder.
+  - Related Unity Documentation
+    - https://docs.unity3d.com/Manual/CustomPackages.html
+    - https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html
+
+### Imported Packages
+* Ink
+* Poly perfect
+* TextMeshPro
+* Toolbar extender
 
 ## Menus and Code Organization
 ### AssetMenuSortOrders
@@ -192,6 +187,11 @@ using Ink;    // And it's sub-namespaces
 
 ## Primitives as ScriptableObjects
 - Storing primitive data types such as int, float, vector3, and more as ScriptableObjects enables us abstract data from our classes into standalone components in Unity.
+
+## Scene Management 
+- Scenes are abstracted by functional-use, e.g. `Audio` or `MainMenuUI`.
+- Scenes are added to the Scenes list menu item after refreshing from Scenes > Settings > Refresh Scene List Menu
+- Scenes are organized into folders under Scene > Game Scenes > [game scene category] > `New Scene`
 
 ## Technical Gameplay Details
 ### Monsters Factory Module
