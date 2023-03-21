@@ -6,9 +6,12 @@ This page is a work in progress.
 
 - The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
-**Basic technology anyone needs to contribute to the development in progress**
+**Basic technology anyone needs in order to contribute to the development in progress**
 - Unity - https://unity.com/download
-- Github Desktop - https://desktop.github.com
+- Github Desktop 
+  - Download: https://desktop.github.com
+  - Guide for Calamity: [#HowToUseGithubDesktop](#github-desktop-and-version-control)
+- Github Issues - [#HowToUseGithubIssues](#github-issues)
 
 ## Design Principles
 - Our goal is to build a framework that can withstand the development of all 3 planned episodes of Calamity's storyline.
@@ -42,7 +45,7 @@ This page is a work in progress.
   - A ScriptableObject is a serializable class type, not a category of assets.
 - Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
 
-## Version Control
+## Github Desktop and Version Control
 
 ### Introduction
 **What is this?**
@@ -50,7 +53,8 @@ This page is a work in progress.
   - The system we use is a version control model called a "Gitflow branching model".
 
 **Download Github Desktop: https://desktop.github.com**
-- We use `Github Desktop` to sync our files.  
+- `Github Desktop` is the tool we use to sync our files regularly.  
+- Details of how to use Github Desktop will be added soon.
 
 **Submitting Files to the Project**
 - Most developers on the project will use `Github Desktop` to backup their progress regularly to a local `feature` branch.
