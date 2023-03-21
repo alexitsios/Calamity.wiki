@@ -17,6 +17,12 @@ This page is a work in progress.
   - References to assets are abstracted through ScriptableObjects to give them more practical use.
     - Examples are given in relevant areas of this documentation.
 
+## Project Management
+- We organize our project and tasks primarily though a Github Project and Github Issues Kanban system.
+- We also use Google docs for design and narrative. As well as other 3rd party technologies for content creation.
+- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable problems.
+- Those goals are then documented into Github Issues where the team decides for themselves which tasks to take, in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they feel they're best suited.
+
 ## Folders and Asset Structure
 - Conform new systems to our existing folder structures whenever possible.
 - Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
@@ -24,23 +30,6 @@ This page is a work in progress.
 - Don't put every ScriptableObject in the same asset menu or folder when using [CreateAssetMenu()]. 
   - A ScriptableObject is a serializable class type, not a category of assets.
 - Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
-
-## Project Management
-- We organize our project and tasks primarily though a Github Project and Github Issues Kanban system.
-- We also use Google docs for design and narrative. As well as other 3rd party technologies for content creation.
-- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable problems.
-- Those goals are then documented into Github Issues where the team decides for themselves which tasks to take, in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they feel they're best suited.
-
-## QA Pipeline
-- Bug reporting is handled through Github Issues on a separate Github Project to maintain organization for QA.
-- General flow of QA is: 
-  - Individual bugs are reported to Github Issues Kanban backlog separated by department; Art, Design, and Programming.
-  - Team from appropriate department takes on tasks to fix bugs and moves task status to `In Progress`.
-  - Completed bug fixes are moved to `Pending Verification`.
-  - Quality Assurance Testers take tasks from the Pending section and confirm that the bugs are fixed.
-  - Continuing problems are returned to the fixer, moved back to in-progress.
-  - Bugs that are `Verified Fixed` are move to the `Done` lane.
-- QA also has a section on the main Calamity Project for tasks relating to testing specific areas of the game or content for new bugs.
 
 ## Version Control
 - Follow a Gitflow branching model (details below).
@@ -65,6 +54,17 @@ This page is a work in progress.
 - Tag the `master` branch with the new release version.
 
 This workflow helps keep the master branch stable and production-ready at all times, while still allowing for ongoing development in the develop branch. It also allows for easy collaboration on new features and bug fixes, as each feature or fix is developed in its own branch before being merged back into the main branches.
+
+## QA Pipeline
+- Bug reporting is handled through Github Issues on a separate Github Project to maintain organization for QA.
+- General flow of QA is: 
+  - Individual bugs are reported to Github Issues Kanban backlog separated by department; Art, Design, and Programming.
+  - Team from appropriate department takes on tasks to fix bugs and moves task status to `In Progress`.
+  - Completed bug fixes are moved to `Pending Verification`.
+  - Quality Assurance Testers take tasks from the Pending section and confirm that the bugs are fixed.
+  - Continuing problems are returned to the fixer, moved back to in-progress.
+  - Bugs that are `Verified Fixed` are move to the `Done` lane.
+- QA also has a section on the main Calamity Project for tasks relating to testing specific areas of the game or content for new bugs.
 
 # Audio System
 
