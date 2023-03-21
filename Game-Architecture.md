@@ -92,7 +92,7 @@ Official Documentation
 - Audio Designers should modify or add to the Mixers, add effects, adjust any audio settings as needed.
   - Consider a File and Mixer naming convention that's consistent between all involved parties. e.g. PascalCase and adding a title suffix like `Sfx`, etc. 
 
-# Commands
+# Command System
 - `Player Commands` are C# scripts that carry out a specific function then trigger callback events as needed.
 - Each Command is stored as a ScriptableObject that triggers callback GameEvents that are easily modifiable in Unity.
 - Commands can invoke a series of callback events at once.
