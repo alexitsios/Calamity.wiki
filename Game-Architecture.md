@@ -7,11 +7,13 @@ This page is a work in progress.
 - The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
 ## Design Principles
-- We aim for modular designer-friendly systems that allow for more opportunity for creative exploration throughout development and help us make a better game. 
+- We aim to develop modular designer-friendly technology that allows for increased opportunity for creative exploration and collaboration on all areas of our game throughout development. 
 - Our goal for our project assets are to be maintainable, flexible systems that allow for easy adoption of new designs.
-- We make use of the modularity of Unity's component injection with ScriptableObjects.
+- We organize our assets and code by functionality to help group dependencies.
+- We abstract Scenes by functionality and load them together asynchronously at runtime.
+- For our custom tools and in-editor scripting we make use of Unity's component injection with ScriptableObjects.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
-  - Each primitive data type is stored as a ScriptableObject.
+  - Primitive data types are stored as ScriptableObjects.
   - References to assets are abstracted through ScriptableObjects to give them more practical use.
     - Examples are given in relevant areas of this documentation.
 
@@ -21,7 +23,48 @@ This page is a work in progress.
 - No loose files. Everything should be organized into their proper project folders.
 - Don't put every ScriptableObject in the same asset menu or folder when using [CreateAssetMenu()]. 
   - A ScriptableObject is a serializable class type, not a category of assets.
-- Reference the [#MenuOrganization](#menus-and-code-organization) section for technical details.
+- Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
+
+## Project Management
+- We organize our project and tasks primarily though a Github Project and Github Issues Kanban system.
+- We also use Google docs for design and narrative. As well as other 3rd party technologies for content creation.
+- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable problems.
+- Those goals are then documented into Github Issues where the team decides for themselves which tasks to take, in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they feel they're best suited.
+
+## QA Pipeline
+- Bug reporting is handled through Github Issues on a separate Github Project to maintain organization for QA.
+- General flow of QA is: 
+  - Individual bugs are reported to Github Issues Kanban backlog separated by department; Art, Design, and Programming.
+  - Team from appropriate department takes on tasks to fix bugs and moves task status to `In Progress`.
+  - Completed bug fixes are moved to `Pending Verification`.
+  - Quality Assurance Testers take tasks from the Pending section and confirm that the bugs are fixed.
+  - Continuing problems are returned to the fixer, moved back to in-progress.
+  - Bugs that are `Verified Fixed` are move to the `Done` lane.
+- QA also has a section on the main Calamity Project for tasks relating to testing specific areas of the game or content for new bugs.
+
+## Version Control
+- Follow a Gitflow branching model (details below).
+- Use descriptive commit messages with a summary log of changes you've implemented.
+- Pull frequently and merge changes regularly to avoid merge conflicts.
+- Have other members of the team review your work to ensure quality and consistency.
+
+**Gitflow branching model:**
+- This model is based on two main branches: `master` and `develop`. 
+- The `master` branch represents the production-ready builds.
+- The `develop` branch serves as the main branch for ongoing development.
+
+**Gitflow pipeline involves the following steps:**
+- Create the `develop` branch from the `master` branch.
+- From the `develop` branch, create a `feature` branch titled as the 'feature name' for each new feature or bug fixes you'd like to add.
+- Once a feature is complete, the developer creates a pull request to merge the `feature` branch back into the `develop` branch.
+- Automated testing: (Use of automated testing hasn't been finalized for Calamity) Automated tests are run on the programming changes to ensure that they meet the defined quality standards.
+- Code review: Before a pull request is approved, after automated testing, it will be reviewed by other team members to ensure that it meets Calamity's standards and follows best practices.
+- When the `develop` branch has enough features to warrant a release or build, create a `release` branch from the `develop` branch.
+- Test the `release` branch, and merge any necessary bug fixes back into the `release` branch.
+- When the `release` branch is ready, merge it back into both the `master` and `develop` branches.
+- Tag the `master` branch with the new release version.
+
+This workflow helps keep the master branch stable and production-ready at all times, while still allowing for ongoing development in the develop branch. It also allows for easy collaboration on new features and bug fixes, as each feature or fix is developed in its own branch before being merged back into the main branches.
 
 # Audio System
 
@@ -105,11 +148,17 @@ Official Documentation
 - Create new GameEvents from the CreateAssetMenu
   - Right Click in the Game Events folder from the project window, select Create > Events > GameEvent
 
+# Lighting
+- Details of lighting system to come.
+
 # Test Environment
 - The `Activate Launch Scene` button in the Unity Editor will toggle the `Play` button between the current open scene and the main game.
 - Changes to the `TestEnvironment` scene, or the "_TestEnvironment" folder under the Assets folder, won't be uploaded in a pull request so changes are at no risk to the project.
 - Use the `_TestEnvironment` folder to load external files into a safe area in the project before integrating them to the rest of the folder structure.
 - Use the `TestEnvironment` Scene to test models, features, or anything experimental.
+
+# UI Tools
+- Details of UI tools to come.
 
 # Technical Details
 
@@ -128,7 +177,7 @@ Official Documentation
 * TextMeshPro
 * Toolbar extender
 
-## Menus and Code Organization
+## Code and Menu Organization
 ### AssetMenuSortOrders
   - Our asset menu organization class is called `AssetMenuSortOrders`
     - They're preset file paths that keep new objects in order.
@@ -185,6 +234,9 @@ using Ink;    // And it's sub-namespaces
 ## Math Formulas as ScriptableObjects
 - Storing simple math formulas as ScriptableObjects enables us to arrange GameEvents based on these formulas.
 
+## Post-Processing
+- Details of our post-processing effects to come.
+
 ## Primitives as ScriptableObjects
 - Storing primitive data types such as int, float, vector3, and more as ScriptableObjects enables us abstract data from our classes into standalone components in Unity.
 
@@ -192,6 +244,17 @@ using Ink;    // And it's sub-namespaces
 - Scenes are abstracted by functional-use, e.g. `Audio` or `MainMenuUI`.
 - Scenes are added to the Scenes list menu item after refreshing from Scenes > Settings > Refresh Scene List Menu
 - Scenes are organized into folders under Scene > Game Scenes > [game scene category] > `New Scene`
+
+## Shaders
+- Details of our shaders to come.
+- Custom shaders details and use of ShaderGraph.
+
+## Universal Render Pipeline (URP)
+- Details of how we integrate URP to come.
+
+## Visual Effects
+- Details of our visual effects to come.
+- Details of our use of VFXGraph.
 
 ## Technical Gameplay Details
 ### Monsters Factory Module
