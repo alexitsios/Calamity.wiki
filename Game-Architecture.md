@@ -7,21 +7,23 @@ This page is a work in progress.
 - The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
 ## Design Principles
-- We aim to develop modular designer-friendly technology that allows for increased opportunity for creative exploration and collaboration on all areas of our game throughout development. 
-- Our goal for our project assets are to be maintainable, flexible systems that allow for easy adoption of new designs.
-- We organize our assets and code by functionality to help group dependencies.
-- We abstract Scenes by functionality and load them together asynchronously at runtime.
-- For our custom tools and in-editor scripting we make use of Unity's component injection with ScriptableObjects.
+- Our goal is to build a framework that can withstand the development of all 3 planned episodes of Calamity's storyline.
+- Our code and assets are built on maintainable, flexible systems that allow for easy adoption of new designs.
+- We aim to develop modular designer-friendly technology that allows for increased opportunity for creative exploration and cross-discipline team collaboration for all areas of our game, throughout development. 
+
+**Examples Of How We Develop Modular Systems**
+- We maintain [#high standards for our code](https://github.com/alexitsios/Calamity/wiki/Programming-Standards-and-Guidelines), [#assets, and file organization](#folders-and-asset-structure) that ensure consistency and ease of communication throughout the project.
+- We organize our code and files by functionality or system to help group dependencies.
+- We greatly increase our Unity Hierarchy organization through [abstracting Scenes by functionality and loading them together asynchronously at runtime](https://github.com/alexitsios/Calamity/wiki/Game-Architecture/_edit#scene-management).
+- We abstract scene objects into reusable prefabs, that also prevent overlapping work and prevent scene merge issues.
+- Our tools and architecture make use of Unity's component injection system with ScriptableObjects.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
-  - Primitive data types are stored as ScriptableObjects.
-  - References to assets are abstracted through ScriptableObjects to give them more practical use.
-    - Examples are given in relevant areas of this documentation.
 
 ## Project Management
 - We organize our project and tasks primarily though a Github Project and Github Issues Kanban system.
 - We also use Google docs for design and narrative. As well as other 3rd party technologies for content creation.
-- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable problems.
-- Those goals are then documented into Github Issues where the team decides for themselves which tasks to take, in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they feel they're best suited.
+- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable goals.
+- Smaller goals, designed to be engaging and require critical problem-solving, are documented into Github Issues where the team decides for themselves which tasks to take in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they're best suited.
 
 ## Folders and Asset Structure
 - Conform new systems to our existing folder structures whenever possible.
