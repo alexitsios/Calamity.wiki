@@ -6,10 +6,14 @@ This page is a work in progress.
 
 - The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
+**Basic technology anyone needs to contribute to the development in progress**
+- Unity - https://unity.com/download
+- Github Desktop - https://desktop.github.com
+
 ## Design Principles
 - Our goal is to build a framework that can withstand the development of all 3 planned episodes of Calamity's storyline.
-- Our code and assets are built on maintainable, flexible systems that allow for easy adoption of new designs.
-- We aim to develop modular designer-friendly technology that allows for increased opportunity for creative exploration and cross-discipline team collaboration for all areas of our game, throughout development. 
+- Our code and assets are built on maintainable, flexible systems that enable easy adoption of new designs.
+- We aim to develop modular designer-friendly technology that opens increased opportunity for creative exploration and cross-discipline team collaboration for all areas of our game, throughout development. 
 
 **Examples Of How We Develop Modular Systems**
 - We maintain [#high standards for our code](https://github.com/alexitsios/Calamity/wiki/Programming-Standards-and-Guidelines), [#assets, and file organization](#folders-and-asset-structure) that ensure consistency and ease of communication throughout the project.
@@ -25,6 +29,11 @@ This page is a work in progress.
 - Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable goals.
 - Smaller goals, designed to be engaging and require critical problem-solving, are documented into Github Issues where the team decides for themselves which tasks to take in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they're best suited.
 
+## Github Issues
+- Details of how to use Github Issues will be added soon.
+- Technical details
+- How to write a report.
+
 ## Folders and Asset Structure
 - Conform new systems to our existing folder structures whenever possible.
 - Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
@@ -34,15 +43,47 @@ This page is a work in progress.
 - Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
 
 ## Version Control
-- Follow a Gitflow branching model (details below).
-- Use descriptive commit messages with a summary log of changes you've implemented.
-- Pull frequently and merge changes regularly to avoid merge conflicts.
-- Have other members of the team review your work to ensure quality and consistency.
 
-**Gitflow branching model:**
-- This model is based on two main branches: `master` and `develop`. 
-- The `master` branch represents the production-ready builds.
-- The `develop` branch serves as the main branch for ongoing development.
+### Introduction
+**What is this?**
+- A way to stay organized and prevent overlapping work and conflicting files.
+  - The system we use is a version control model called a "Gitflow branching model".
+
+**Download Github Desktop: https://desktop.github.com**
+- We use `Github Desktop` to sync our files.  
+
+**Submitting Files to the Project**
+- Most developers on the project will use `Github Desktop` to backup their progress regularly to a local `feature` branch.
+- When enough progress is ready to submit to the project, create a `pull request` from the `feature` branch to the `develop` branch.
+- Pull requests are reviewed and merged to the project regularly, so re-sync local files from the `develop` branch frequently.
+
+### Technicals
+**Gitflow branching model**
+- Our files are split into `branches` on the server to prevent overlap.
+- There's two main branches: `main` and `develop`.
+  - **tldr;** _most developers only work on the develop branch._
+  - The `main` branch is the production-ready builds with version numbers.
+  - The `develop` branch is the main branch for ongoing development.
+  - There's also a separate third branch in the middle called the `release` branch for testing between `develop` and `main`.
+
+**Creating a feature branch**
+- To submit content to the Unity project you'll need to make a `feature` branch that's local to your computer.
+  - You can use this to backup your progress regularly.
+- When there's enough to submit to the project, use Github Desktop to create a pull request from your feature branch to the `develop` branch.
+
+**Backing up your progress**
+- Push content to your feature branch to backup your progress regularly.
+- Use descriptive commit messages with a summary log of changes you've implemented.
+
+**Synchronize Progress**
+- Use GitHub Desktop to synchronize your files to the latest version with the group with `fetch origin` when your current branch is set to the `develop` branch. Synchronize your local version frequently, and merge changes regularly to avoid merge conflicts.
+- Share your work with the team for feedback!
+
+**Creating a pull request**
+- Details of how to create a pull request will be added soon.
+
+**The Release Branch**
+- Details of the release branch will be added soon.
 
 **Gitflow pipeline involves the following steps:**
 - Create the `develop` branch from the `master` branch.
@@ -67,6 +108,9 @@ This workflow helps keep the master branch stable and production-ready at all ti
   - Continuing problems are returned to the fixer, moved back to in-progress.
   - Bugs that are `Verified Fixed` are move to the `Done` lane.
 - QA also has a section on the main Calamity Project for tasks relating to testing specific areas of the game or content for new bugs.
+
+**QA Testing Process**
+- Most of the official QA testing will be on the `feature` branch.
 
 # Audio System
 
