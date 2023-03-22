@@ -4,19 +4,27 @@ This page is a work in progress.
 
 **What is this?**
 
-- The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
+- A guide for creating content in Calamity.
+- A technical document providing comprehensive information on our systems.
 
-**Basic technology for everyone**
+**Basic technology for everyone.**
 - Unity - https://unity.com/download
-- Github Desktop 
-  - Download: https://desktop.github.com
-  - Guide for Calamity: [#HowToUseGithubDesktop](#github-desktop-and-version-control)
-- Github Issues - [#HowToUseGithubIssues](#github-issues)
+- Github Desktop - https://desktop.github.com
+- Discord - https://discord.com
+
+**Everyone should know.**
+- [#HowWeMakeCalamityGreat](#design-principles) - Our Design Principles
+- [#HowWeStayOrganized](#folders-and-asset-structure) - Our organization and folder structure.
+- [#HowToUseGithubIssues](#tasks-with-github-issues) - How we use Github Issues for tasks.
+- [#HowToUseGithubDesktop](#version-control-with-github-desktop) - How to use Github Desktop to submit content for Calamity.
+- View the "Welcome-and-links" page on Discord to familiarize yourself with the team and know who to contact for collaboration.
 
 ## Design Principles
-- Our goal is to build a framework that can withstand the development of all 3 planned episodes of Calamity's storyline.
-- Our code and assets are built on maintainable, flexible systems that enable easy adoption of new designs.
-- We aim to develop modular designer-friendly technology that opens increased opportunity for creative exploration and cross-discipline team collaboration for all areas of our game, throughout development. 
+- Our top goal is build a great game!
+- We want our code and assets to be easy to maintain and flexible to changes.
+- We're building a framework that can support all 3 episodes of Calamity's storyline.
+- Our focus is on developing technology that is easy for designers to work with and promotes teamwork across different areas of the game's development.
+- Our technology's modularity allows for creative exploration in design and provides numerous opportunities to innovate.
 
 **Examples Of How We Develop Modular Systems**
 - We maintain [#high standards for our code](https://github.com/alexitsios/Calamity/wiki/Programming-Standards-and-Guidelines), [#assets, and file organization](#folders-and-asset-structure) that ensure consistency and ease of communication throughout the project.
@@ -27,15 +35,30 @@ This page is a work in progress.
   - Credit the ideas: https://youtu.be/raQ3iHhE_Kk , https://youtu.be/6vmRwLYWNRo
 
 ## Project Management
-- We organize our project and tasks primarily though a Github Project and Github Issues Kanban system.
-- We also use Google docs for design and narrative. As well as other 3rd party technologies for content creation.
-- Engineers work collaboratively to break down large goals from the GDD or Github Wiki into smaller manageable goals.
-- Smaller goals, designed to be engaging and require critical problem-solving, are documented into Github Issues where the team decides for themselves which tasks to take in a volunteer Kanban format. Engineers can join or collaborate on tasks that interest them or wherever they're best suited.
+- We manage our project and tasks using Github's Project and Github Issues Kanban system.
+- We rely on Google Docs and other third-party tools for areas of design.
+- Our engineers collaborate to break down large goals from the GDD into smaller ones.
+- Smaller goals are documented in Github Issues and assigned on a volunteer basis through a Kanban format. Engineers choose tasks that interest them or suit their skills.
 
-## Github Issues
-- Details of how to use Github Issues will be added soon.
-- Technical details
-- How to write a report.
+## Tasks with Github Issues
+
+**What is this?**
+- Github Issues is our system for managing tasks for the project.
+- We operate in a volunteer Kanban format. Meaning tasks are discussed as a group, then people assign themselves to tasks where they're best suited or would like to collaborate.
+
+**Get Started**
+- Create a GitHub account: If you don't already have one, create a GitHub account. This will allow you to join the team's repository and view and manage issues.
+- Join the team's repository: Accept the innovation sent to your email or check with a Producer. Once you have access, you can browse the issues in the repository and start working on tasks.
+- Our Kanban workflow: We break down large goals as a team into smaller goals. Smaller goals are added to Github Issues as tasks. We assign ourselves to tasks on a volunteer basis. As you make progress backup your files regularly to the server branches, and update the task board by moving your task through the different stages of the board as you progress.
+- Browse existing issues: Browse the existing issues in the repository to get an idea of what needs to be done. Pay attention to the labels and the status of the issues to understand what stage they are in.
+- Assign yourself a task: Once you find a task that you want to work on, assign yourself to the task by commenting on the issue or using the assign feature in GitHub. This will let the team know that you are working on the task.
+- If there are others assigned to the task, check in with them to see what needs to be completed and how you can contribute.
+- Work on the task: Once you have assigned yourself a task, start working on it. You can use GitHub and Discord to collaborate with the team, ask questions, and share your progress.
+- Move the task through the board: As you make progress on the task, move it through the Kanban board by changing the status of the issue. The team will be able to see your progress and know when the task is ready for review.
+- Submit a pull request: Once you have completed the task, submit a pull request to the team's repository. This will allow the team to review your changes and merge them into the main branch.
+- For details on our approach to version control check [#HowToUseGithubDesktop](https://github.com/alexitsios/Calamity/wiki/Game-Architecture/_edit#github-desktop-and-version-control).
+- Rinse and repeat: Continue browsing the issues, assigning yourself tasks, and working on them until the project is complete.
+Remember to communicate with the team if you have any questions or concerns. Kanban is all about collaboration, so don't hesitate to discuss with the team throughout your progress.
 
 ## Folders and Asset Structure
 - Conform new systems to our existing folder structures whenever possible.
@@ -45,7 +68,7 @@ This page is a work in progress.
   - A ScriptableObject is a serializable class type, not a category of assets.
 - Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
 
-## Github Desktop and Version Control
+## Version Control with Github Desktop
 
 ### Introduction
 **What is this?**
