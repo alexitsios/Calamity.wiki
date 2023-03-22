@@ -37,38 +37,52 @@ Programming guidelines help ensure that code is consistent and easy to understan
 - Code must conform to guidelines for new pull requests to be merged.
 
 # Programming Best Practices
-- Review the [code architecture page](https://github.com/alexitsios/Calamity/wiki/Code-Architecture) to see the architecture and systems we'll use.
-- Follow SOLID principles to the best of your ability. Ask for help when you need it!
-```
-S - Single Responsibility Principle (SRP)
-O - Open-Closed Principle (OCP)
-L - Liskov Substitution Principle (LSP)
-I - Interface Segregation Principle (ISP)
-D - Dependency Inversion Principle (DIP)
-```
+- Review the [code architecture page](https://github.com/alexitsios/Calamity/wiki/Code-Architecture) for a comprehensive breakdown of our systems.
+
+## SOLID Principles
+ - S - Single Responsibility Principle (SRP)
+ - O - Open-Closed Principle (OCP)
+ - L - Liskov Substitution Principle (LSP)
+ - I - Interface Segregation Principle (ISP)
+ - D - Dependency Inversion Principle (DIP)
+- Improved details of SOLID Principles will be added soon.
+
+## MVC Design Pattern
+The Model-View-Controller (MVC) is a software design pattern that is used to separate concerns and responsibilities of different parts of a software application. It is a widely used pattern in web development, desktop application development, and game development.
+
+In the MVC pattern, the application is divided into three main components:
+
+- Model: The Model represents the data and the business logic of the application. It defines how the data is stored, how it is accessed, and how it is manipulated. It is responsible for managing the application state and responding to changes in the data.
+- View: The View is responsible for rendering the data from the Model to the user interface. It is the component that the user interacts with and provides a way for the user to interact with the application.
+- Controller: The Controller is responsible for managing the communication between the Model and the View. It receives input from the user and updates the Model accordingly. It also updates the View when the Model changes.
+
+By separating the responsibilities of the application into these three components, the MVC pattern makes it easier to maintain and evolve the application over time. It also makes the code more modular and easier to test, as each component can be tested independently of the others.
+
+## Composition over Inheritance
 - Utilize Unity's component system and our ScriptableObject architecture for a Composition over Inheritance design pattern.
-- Use namespaces, grouped by system or similar-functionality. Our namespace prefix is `Calamity`, e.g. `namespace Calamity.NameOfAFramework{}`
-- Always denote access modifier scope. Generally, keep it to `protected`, `private`, and `public`.
-- Only allow the lowest level of access needed, e.g. Default to `private`.
-- Use `properties` over `public` variables, e.g.
+- Use namespaces for related systems. Group systems by similar-functionality. 
+  - Our namespace prefix is `Calamity`, e.g. `namespace Calamity.NameOfAFramework{}`
+
+## Calamity Standards
+- Denote the access modifier scope before declarations. Keep it `protected`, `private`, and `public`, generally.
+- Default access to `private`. If it can be private, keep it private. Only allow the lowest level of access needed.
+- Serialize private data and set values through the Unity inspector when appropriate to make systems that are malleable by designers.
+  - To expose private fields to the Inspector use `[SerializeField]`.
+  - To hide a public field use`[HideInInspector]`.
+- When working with data that won't be exposed to the Inspector, prefer `properties` over `public` fields that will handle their own set methods, e.g. 
 ```c#
-//Another script cares about this
+//Another script cares about this, 
 public float boo;    // Standard public variable    
 
 //Can be read by anything but only set locally
 public float Boo {get; private set; }    // Property
-
-// If it's to be accessible from the inspector add SerializeField attribute
-[SerializeField]
-public float Boo {get; private set; }
 ```
-- Avoid "hard-coding" data whenever possible. Serialize data and set values through the Unity inspector to be designer-friendly.
-  - Use the `[SerializeField]` attribute to expose private fields to the Unity Inspector.
-  - Use the `[HideInInspector]` attribute to hide public fields from the Unity Inspector.
+
 - Don't abbreviate. Use descriptive names for classes, methods, and variables. Describe things accurately so anyone can understand at a glance.
 - Rename things often, whenever needed to more accurately describe something.
   - Do so with right click and “rename” in Visual Studio. This will update all references.
   - Add [FormerlySerializedAs] attribute when renaming serialized fields. Avoids breaking references in the Inspector.
+    - Requires using UnityEngine.Serialization;
 - Use enums and constants with descriptive names instead of magic strings and numbers, e.g.
 ```c#
 // Unclear 'Magic' variables (bad)
@@ -116,7 +130,7 @@ private void ExampleMethod()
 
 **Commenting:**
 - Use inline comments sparingly and only when necessary.
-- Use XML documentation comments for all public methods and fields, e.g.
+- Use XML documentation comments for public methods and fields, e.g.
 ```c#
 /// <summary>
 /// An example method to demonstrate XML documentation using the summary, param, and returns tags.
@@ -130,27 +144,3 @@ public int SumValues(int x, int y)
     return z;
 }
 ```
-
-# Git and Version Control
-- Follow a Gitflow branching model (details below).
-- Use descriptive commit messages with a summary log of changes you've implemented.
-- Pull frequently and merge changes regularly to avoid merge conflicts.
-- Have other members of the team review your work to ensure quality and consistency.
-
-**Gitflow branching model:**
-- This model is based on two main branches: `master` and `develop`. 
-- The `master` branch represents the production-ready builds.
-- The `develop` branch serves as the main branch for ongoing development.
-
-**Gitflow pipeline involves the following steps:**
-- Create the `develop` branch from the `master` branch.
-- From the `develop` branch, create a `feature` branch titled as the 'feature name' for each new feature or bug fixes you'd like to add.
-- Once a feature is complete, the developer creates a pull request to merge the `feature` branch back into the `develop` branch.
-- Automated testing: (Use of automated testing hasn't been finalized for Calamity) Automated tests are run on the programming changes to ensure that they meet the defined quality standards.
-- Code review: Before a pull request is approved, after automated testing, it will be reviewed by other team members to ensure that it meets Calamity's standards and follows best practices.
-- When the `develop` branch has enough features to warrant a release or build, create a `release` branch from the `develop` branch.
-- Test the `release` branch, and merge any necessary bug fixes back into the `release` branch.
-- When the `release` branch is ready, merge it back into both the `master` and `develop` branches.
-- Tag the `master` branch with the new release version.
-
-This workflow helps keep the master branch stable and production-ready at all times, while still allowing for ongoing development in the develop branch. It also allows for easy collaboration on new features and bug fixes, as each feature or fix is developed in its own branch before being merged back into the main branches.
