@@ -6,7 +6,7 @@ This page is a work in progress.
 
 - The `Game Architecture` page is a technical document that provides details of how to use our systems, and the external systems we're using.
 
-**Basic technology anyone needs in order to contribute to the development in progress**
+**Basic technology for everyone**
 - Unity - https://unity.com/download
 - Github Desktop 
   - Download: https://desktop.github.com
