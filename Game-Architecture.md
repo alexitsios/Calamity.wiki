@@ -27,8 +27,10 @@ This page is a work in progress.
 - Our technology's modularity allows for creative exploration in design and provides numerous opportunities to innovate.
 
 **Examples Of How We Develop Modular Systems**
-- We maintain [#high standards for our code](https://github.com/alexitsios/Calamity/wiki/Programming-Standards-and-Guidelines), [#assets, and file organization](#folders-and-asset-structure) that ensure consistency and ease of communication throughout the project.
-- We organize our code and files by functionality or system to help group dependencies.
+- We maintain [#high standards for our code and systems design](https://github.com/alexitsios/Calamity/wiki/Programming-Standards-and-Guidelines), [#assets, and file organization](#folders-and-asset-structure) that ensure consistency and ease of communication throughout the project.
+- We follow key design patterns like MVC and Composition over Inheritance when building new systems, 
+- We use assembly definition files to improve compile times and improve project organization.
+- We organize our code and files by functionality and with namespaces, to help group dependencies.
 - We greatly increase our Unity Hierarchy organization through [abstracting Scenes by functionality and loading them together asynchronously at runtime](https://github.com/alexitsios/Calamity/wiki/Game-Architecture/_edit#scene-management).
 - We abstract scene objects into reusable prefabs, that also prevent overlapping work and prevent scene merge issues.
 - Our tools and architecture make use of Unity's component injection system with ScriptableObjects.
@@ -39,6 +41,7 @@ This page is a work in progress.
 - We rely on Google Docs and other third-party tools for areas of design.
 - Our engineers collaborate to break down large goals from the GDD into smaller ones.
 - Smaller goals are documented in Github Issues and assigned on a volunteer basis through a Kanban format. Engineers choose tasks that interest them or suit their skills.
+- Code and assets are submitted through our version control model. [#HowToUseVersionControl](#version-control-with-github-desktop)
 
 ## Tasks with Github Issues
 
@@ -46,8 +49,8 @@ This page is a work in progress.
 - Github Issues is our system for managing tasks for the project.
 - We operate in a volunteer Kanban format. Meaning tasks are discussed as a group, then people assign themselves to tasks where they're best suited or would like to collaborate.
 
-**Get Started**
-- Create a GitHub account: If you don't already have one, create a GitHub account. This will allow you to join the team's repository and view and manage issues.
+**Get Started with Tasks**
+- Create a GitHub account: If you don't already have one, [create a GitHub account](http://github.com/). This will allow you to join the team's repository and view and manage issues.
 - Join the team's repository: Accept the innovation sent to your email or check with a Producer. Once you have access, you can browse the issues in the repository and start working on tasks.
 - Our Kanban workflow: We break down large goals as a team into smaller goals. Smaller goals are added to Github Issues as tasks. We assign ourselves to tasks on a volunteer basis. As you make progress backup your files regularly to the server branches, and update the task board by moving your task through the different stages of the board as you progress.
 - Browse existing issues: Browse the existing issues in the repository to get an idea of what needs to be done. Pay attention to the labels and the status of the issues to understand what stage they are in.
@@ -57,15 +60,17 @@ This page is a work in progress.
 - Move the task through the board: As you make progress on the task, move it through the Kanban board by changing the status of the issue. The team will be able to see your progress and know when the task is ready for review.
 - Submit a pull request: Once you have completed the task, submit a pull request to the team's repository. This will allow the team to review your changes and merge them into the main branch.
 - For details on our approach to version control check [#HowToUseGithubDesktop](https://github.com/alexitsios/Calamity/wiki/Game-Architecture/_edit#github-desktop-and-version-control).
-- Rinse and repeat: Continue browsing the issues, assigning yourself tasks, and working on them until the project is complete.
+- Rinse and repeat: Continue browsing the issues, assigning yourself tasks, checking in with the team and backing up your progress regularly, and working on tasks until the project is complete.
 Remember to communicate with the team if you have any questions or concerns. Kanban is all about collaboration, so don't hesitate to discuss with the team throughout your progress.
+- Additionally everyone mentions their progress to the team verbally once a week in chat. And each department team varies on their specific approaches to tasks and regular communication. Some teams have regular voice calls and the days and timespans may vary.
 
 ## Folders and Asset Structure
-- Conform new systems to our existing folder structures whenever possible.
-- Scripts should be kept with their relevant assets, not all in a single “Scripts” folder that will eventually grow large and unmanageable.
+- Conform new assets to our existing folder structures whenever possible.
+- Scripts should be kept with their relevant assets, not in a single “Scripts” folder that will grow large and unmanageable.
+  - This also help keep like-systems contained and organized.
 - No loose files. Everything should be organized into their proper project folders.
-- Don't put every ScriptableObject in the same asset menu or folder when using [CreateAssetMenu()]. 
-  - A ScriptableObject is a serializable class type, not a category of assets.
+- Don't store all ScriptableObjects together in one folder. 
+  - ScriptableObject is a serializable class type, not a category of assets.
 - Reference the [#MenuOrganization](#code-and-menu-organization) section for technical details.
 
 ## Version Control with Github Desktop
@@ -113,9 +118,9 @@ Remember to communicate with the team if you have any questions or concerns. Kan
 - Details of the release branch will be added soon.
 
 **Gitflow pipeline involves the following steps:**
-- Create the `develop` branch from the `master` branch.
+- The `develop` branch is made from the `master` branch.
 - From the `develop` branch, create a `feature` branch titled as the 'feature name' for each new feature or bug fixes you'd like to add.
-- Once a feature is complete, the developer creates a pull request to merge the `feature` branch back into the `develop` branch.
+- Once a feature is complete, create a pull request to merge the `feature` branch back into the `develop` branch.
 - Automated testing: (Use of automated testing hasn't been finalized for Calamity) Automated tests are run on the programming changes to ensure that they meet the defined quality standards.
 - Code review: Before a pull request is approved, after automated testing, it will be reviewed by other team members to ensure that it meets Calamity's standards and follows best practices.
 - When the `develop` branch has enough features to warrant a release or build, create a `release` branch from the `develop` branch.
