@@ -100,6 +100,7 @@ Stylistic choices are made when we're abstracting the visuals of a real life obj
 
 ### Important questions to answer before these choices can be made are:
 #### What type of object is it?
+
 Let's roughly categorize all assets we may have to create.
 - Ambience
 Unmoving objects. Like rooms and mountains, lamp posts. Anything specific that isn't reused heavily elsewhere.
@@ -120,6 +121,7 @@ Keys, picture frames, letters and notes, other important thingamajics.
 Highly detailed and animated models.
 Easily the most complex models.
 #### How much screen space will the object take up?
+
 - Ambience objects usually make up a majority of the screen. They are both the areas the characters move in, aswell as any defining characteristics about those areas.
 - Interactibles take up the same amount of space as other ambience objects.
 - Decorations are usually smaller objects in a scene.
@@ -137,20 +139,33 @@ Easily the most complex models.
 - Can what we are doing be done with textures, or do we even need a shader?
 
 # Section 1: 3D models
+
 This section is about tips for creating effective 3D models and making sure we pour "just the right amount of love" into an asset before moving on.
 An individual style here would be hard to define. For all intents and purposes, we go with realistic proportions and use as little amount of polys as possible without impacting an objects believability.
 
-Our resolution of 480x270 pixels helps enormously with making low poly assets look higher poly.
+Our resolution of 480x270 pixels helps enormously with making low poly assets blend in with everything else, if we take into account how much screenspace they make up.
 
-## What are effective low poly shapes?
-## When to use polys and when to divide them into tris?
 ## What are smoothing groups for?
+
 Smoothing groups are used to average the normals of adhering polygons and tris to prevent hard edges. Hard edges aren't something we need to avoid all costs, but they can look jarring on a leg or across a face. So we usually try to avoid them on organic shapes. The reason we're using them is to make the surfaces of our models look much higher definition than they are.
 
 ## How does a model tell a story?
 
+Imagine a perfect cube of any size. What is its story? If you scramble to find anything to say about it other than it's a cube, that's okay. When we create models, we often have to think further than to create a perfect object. Add three parallel grooves to one side of the cube, maybe they even go over one edge and onto another of its faces. Now we have something to talk about. It might be the scratches of a beast.
+
+When we're talking about a story an object tells, we're talking about its physical chracteristics that give us some clues about its past and what it went through. And some of the most common stories we're telling in horror are about the disrepair and destruction through time.
+
+<details> 
+  <summary>Real life example of a room in Chernobyl</summary>
+
+![https://www.businessinsider.com/photos-abandoned-chernobyl-exclusion-zone-after-nuclear-disaster-david-mcmillan-2019-4](https://i.insider.com/5cc705c7fa99af39d40bea44?width=2000&format=jpeg&auto=webp)
+
+</details>
+
+It's important to have a concept over how fragile our surroundings are. 
 
 ## Why context defines the level of detail.
+
 To limit development time, ensure the games run reasonably well and keep some level of consistency, assets are sometimes grouped up, both to more easily assign artists, and to make quick decisions on the level of detail. For instance, if all items are viewable in the same context, aka. in the inventory, it's reasonable to put the same effort into them and possibly even assign them to the same artist.
 
 # Section 2: Textures
@@ -195,10 +210,31 @@ Here's the thing, just about every artist working in AAA knows this or has at so
 
 More on value later.
 
-
-
 ### How hue holds history.
+
+The hue in the HSV colorspace is best described with a color wheel.
+
+<details> 
+  <summary>HSV color wheel</summary>
+
+![https://bootcamp.uxdesign.cc/hsb-hsv-color-system-d14697d7c485](https://miro.medium.com/v2/resize:fit:720/format:webp/1*rHwnCLd1NhMeBEDY-93gAA.png)
+
+</details>
+
+It's a 360° circle cycling through all of our available hues. You may know it in linear form as a rectangle, beginning and ending with red. It's the same concept, but described in 360 steps.
+
+When painting, we often mix yellow and white to our paint to give us a lighter brighter version of that color and blue/purple and black when we need a darker version. Digitally, we call this hue shifting, and it works by moving the selection of our hue ever so slightly toward these colors.
+
+This is actually also source of a huge fallacy. While it's a convenient rule to shift toward these colors at all times, the reason we started to do that was to create more vibrant art. It is a stylistic approach to making the most out of very limited color palettes in pixel art for instance. It has its legitimate uses in photorealistic painting when we're painting a scene of a sunny day and using two main sources of light. The sun and the sky. Why the sky? Because everything that's bright and colored will bounce back some of that color onto other objects. It's called bouncing light. Even if the sun is at a specific angle, the shadow might still be lit by the blue light of the sky.
+
+Crazy, but while this is important to know, how we'll shift colors will be different, because our textures don't need to have the color of the light hitting them baked in. (Baking colors is the process of having light and dark parts of a model colored in as light and dark, regardless of any ambient color ingame. Nowadays it's mostly used in games going for a retro aesthetic or mobile applications)
+
+Imagine a white piece of paper. Now imagine the same piece of paper, but it's very old. Is it yellow now? That's because aging objects often change their hues over time. The hue, while being far from the only factor, can change over the course of time and influence the look of an object. Whether it's accumulated dirt, exposure from the sun or pigments breaking down in the heat.
+
 ### Saturation serves sensation.
+
+Saturation is second most important of the values, although virtually pointless without the hue. If you're looking at a black and white picture with a single red apple in it, that's where your attention will be drawn to.
+
 ### Value verifies value.
 
 Let's think about the word highlight for a moment in the context of games. Do you think about something of importance or something in focus being lit up?
@@ -207,9 +243,15 @@ To get back to those cones and rods mentioned earlier. We have significantly mor
 
 Because of our perception of light, we can make out objects. If an object is brighter, we also see it easier and it pulls our attention.
 
+### Textures tell tales.
+### Details distract.
 
+At this point you may have noticed. Anything out of the ordinary is where our eyes are drawn to. Be it a red apple in a black and white image or a light in the dark. Let's make things slightly more complicated. If you had an image of noise with a single spot of blank space, your eyes will be drawn to that blank spot and vice versa if it was a white image with a little bit of noise.
 
-### Tying them together to intent.
+It's helpful to imagine any kind of detail as stress. Too much of it, and your eyes will try to find a position to rest on, but when there's nothing to look at, that's also boring. Being aware of this, we can draw the attention of the player. But making textures, we may sometimes without meaning to create too many distractions in a scene for the player to properly filter what to look at and what to identify as unimportant clutter.
+
+This is why it's important to understand that while any details we can give a texture for flavor, we should focus that detail work on objects of higher importance, so they stick out easier. Hidden object games are this theory taken to the extreme, where everything has so much detail everywhere that it's hard to find a specific thing in the scene. Unless that's exactly what we want, we should make our average textures used on backgrounds, props and other clutter as "boring" as possible.
+
 ### Let's leave shading to the machine.
      Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
 ## PBR Textures (PBR TEXTURES FOR DUMMIES? EVERYTHING FROM NORMALS TO HEIGHTMAPS? MAKE IT SOUND APPROACHABLE FOR ANYONE)
