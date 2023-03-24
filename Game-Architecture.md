@@ -51,7 +51,7 @@ This page is a work in progress.
 
 **Get Started with Tasks**
 - Create a GitHub account: If you don't already have one, [create a GitHub account](http://github.com/). This will allow you to join the team's repository and view and manage issues.
-- Join the team's repository: Accept the innovation sent to your email or check with a Producer. Once you have access, you can browse the issues in the repository and start working on tasks.
+- Join the team's repository: Accept the invitation sent to your email or check with a Producer. Once you have access, you can browse the issues in the repository and start working on tasks.
 - Our Kanban workflow: We break down large goals as a team into smaller goals. Smaller goals are added to Github Issues as tasks. We assign ourselves to tasks on a volunteer basis. As you make progress backup your files regularly to the server branches, and update the task board by moving your task through the different stages of the board as you progress.
 - Browse existing issues: Browse the existing issues in the repository to get an idea of what needs to be done. Pay attention to the labels and the status of the issues to understand what stage they are in.
 - Assign yourself a task: Once you find a task that you want to work on, assign yourself to the task by commenting on the issue or using the assign feature in GitHub. This will let the team know that you are working on the task.
@@ -67,7 +67,7 @@ Remember to communicate with the team if you have any questions or concerns. Kan
 ## Folders and Asset Structure
 - Conform new assets to our existing folder structures whenever possible.
 - Scripts should be kept with their relevant assets, not in a single “Scripts” folder that will grow large and unmanageable.
-  - This also help keep like-systems contained and organized.
+  - This also helps keep like-systems contained and organized.
 - No loose files. Everything should be organized into their proper project folders.
 - Don't store all ScriptableObjects together in one folder. 
   - ScriptableObject is a serializable class type, not a category of assets.
@@ -96,23 +96,26 @@ Remember to communicate with the team if you have any questions or concerns. Kan
   - **tldr;** _most developers only work on the develop branch._
   - The `main` branch is the production-ready builds with version numbers.
   - The `develop` branch is the main branch for ongoing development.
-  - There's also a separate third branch in the middle called the `release` branch for testing between `develop` and `main`.
+  - There's a third testing branch in the middle called the `release` branch, between `develop` and `main`.
+  - There's also a merging branch called the `feature integration branch` between `features` and `develop`.
 
 **Creating a feature branch**
 - To submit content to the Unity project you'll need to make a `feature` branch that's local to your computer.
   - You can use this to backup your progress regularly.
 - When there's enough to submit to the project, use Github Desktop to create a pull request from your feature branch to the `develop` branch.
 
-**Backing up your progress**
-- Push content to your feature branch to backup your progress regularly.
-- Use descriptive commit messages with a summary log of changes you've implemented.
-
-**Synchronize Progress**
-- Use GitHub Desktop to synchronize your files to the latest version with the group with `fetch origin` when your current branch is set to the `develop` branch. Synchronize your local version frequently, and merge changes regularly to avoid merge conflicts.
-- Share your work with the team for feedback!
+**Synchronize Progress: Backup and Updates**
+- Pushing content to your `feature branch` is a good way to backup your progress regularly. This ensures that your work is saved in a remote repository and can be accessed from anywhere.
+- It's important to use descriptive commit messages with a summary log of changes you've implemented so that other developers can understand the changes you've made and why you've made them.
+- Switch to the `develop` branch and `fetch origin` after backing up your progress to the `feature` branch. This will update your local branch with the most recent develop branch changes, ensuring your feature branch is up-to-date with the latest changes in the main codebase. 
+- To continue progress on your local feature, switch the branch back to the `feature` branch you'd like to work on. Now you can continue making progress with the most updated code from the develop branch.
 
 **Creating a pull request**
 - Details of how to create a pull request will be added soon.
+- Use descriptive commit messages with a summary log of changes you've implemented.
+- In Github Desktop, use the checkboxes next to files to select the files related to the changes you've made.
+  - Unselect files that are not related to changes of the feature you're submitting.
+  - If there are changed files you didn't intend you can `Discard changes` after pushing changes to the `feature` branch for backup, then create a pull request from `feature` to `develop` branch.
 
 **The Release Branch**
 - Details of the release branch will be added soon.
@@ -143,6 +146,9 @@ This workflow helps keep the master branch stable and production-ready at all ti
 
 **QA Testing Process**
 - Most of the official QA testing will be on the `feature` branch.
+
+# Debug Tools
+- Details of Debug Tools to be added soon.
 
 # Audio System
 
@@ -297,6 +303,7 @@ Our custom namespaces _(so far)_:
 using Calamity.AssetOrganization;
 using Calamity.Audio;
 using Calamity.CommandSystem;
+using Calamity.DebugTools;
 using Calamity.EventSystem;
 using Calamity.Math;
 using Calamity.Primitives;
