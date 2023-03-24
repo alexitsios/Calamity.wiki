@@ -4,7 +4,7 @@ This page is a work in progress.
 
 **What is this?**
 
-- A guide for creating content in Calamity.
+- An ongoing reference and guide for developers when creating content using our systems in Calamity.
 - A technical document providing comprehensive information on our systems.
 
 **Basic technology for everyone.**
