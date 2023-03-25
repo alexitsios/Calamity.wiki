@@ -69,16 +69,19 @@ By separating the responsibilities of the application into these three component
 - Serialize private data and set values through the Unity inspector when appropriate to make systems that are malleable by designers.
   - To expose private fields to the Inspector use `[SerializeField]`.
   - To hide a public field use`[HideInInspector]`.
-- When working with data that won't be exposed to the Inspector, prefer `properties` over `public` fields that will handle their own set methods, e.g. 
+- When working with data that won't be exposed to the Inspector, prefer `properties` over `public` fields for classes that will handle their own set methods, e.g. 
 ```c#
 //Another script cares about this, 
 public float boo;    // Standard public variable    
 
 //Can be read by anything but only set locally
 public float Boo {get; private set; }    // Property
-```
 
-- Don't abbreviate. Use descriptive names for classes, methods, and variables. Describe things accurately so anyone can understand at a glance.
+// Private serialized-fields can be extended with Public duplicates with a get accessor as a workaround if needed.
+[SerializeField] private float _boo = "";
+public float Boo { get { return _boo; } }
+```
+- Use descriptive names. Don't abbreviate for classes, methods, and variables. Describe things accurately so anyone can understand at a glance.
 - Rename things often, whenever needed to more accurately describe something.
   - Do so with right click and “rename” in Visual Studio. This will update all references.
   - Add [FormerlySerializedAs] attribute when renaming serialized fields. Avoids breaking references in the Inspector.
