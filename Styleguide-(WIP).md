@@ -1,4 +1,7 @@
 # Preamble
+## What "is" style and what isn't?
+Style describes an identity. In our case, "visual" identity. Take completely random screenshots from your favorite games. If you can tell them apart, it's because of their style and artdirection. What's important to understand is that any amount of detail, be it as low as pixel art or as high as 8k photorealism is only a tool for style. Aiming for a style means aiming to create something iconic and recognizable that sticks out in its own way.
+
 ## What defined the PS1 artstyles?
 As we all know, the PlayStation was able to produce some **mind-boggling effects**.
 
