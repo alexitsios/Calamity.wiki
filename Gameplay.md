@@ -338,3 +338,11 @@ The door to escape the morgue is blocked by large crates that were placed there 
 ![](https://cdn.discordapp.com/attachments/1071879645890351185/1089168935133384875/image.png)
 
 ### **Beats**
+* Cassandra discovers the door to escape is blocked by large crates
+* Cassandra needs to power a nearby portable crane to move the crates. But there is no power in the morgue
+* Cassandra discovers the fuses are missing and the fuse box wires and disconnected at the bottom. She needs to find three fuses and connect the wires inside the fuse box to power the morgue
+* Cassandra finds a note near the fuse box that talks about the Roman Numerals to hint at the solution to the fuse box puzzle
+* Cassandra all fuses and places them inside the fuse box
+* Cassandra connects the hanging wires to the bottom of the box to make it look like a Roman Numeral
+* Cassandra flips the switch inside the fuse box to check for power and the generator turns on
+* Cassandra now goes back to the Portable Crane and moves the crates out of the way to escape the morgue
