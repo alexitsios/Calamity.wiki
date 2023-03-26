@@ -1,6 +1,10 @@
 # Preamble
 ## What "is" style and what isn't?
-Style describes an identity. In our case, "visual" identity. Take completely random screenshots from your favorite games. If you can tell them apart, it's because of their style and artdirection. What's important to understand is that any amount of detail, be it as low as pixel art or as high as 8k photorealism is only a tool for style. Aiming for a style means aiming to create something iconic and recognizable that sticks out in its own way.
+Style describes an identity. In our case, "visual" identity. Take completely random screenshots from your favorite games. If you can tell them apart, it's because of their style and artdirection. What's important to understand is that any amount of detail, be it as low as pixel art or as high as 8k photorealism is only a tool for- and a part of style. Aiming for a style means aiming to create something specific and recognizable.
+
+What we associate with the "styles" of old video games is often the result of dealing with limitations such as **hardware**, **experience** and **talent**. It's not uncommon that a sub-culture is generated from these and limitations eventually welcomed. And this is where things get tricky, because the outcome of fighting limitations and embracing them can look VERY different from each other.
+
+The truth is, everything is style. But it is **NOT** set in stone and it should always be free to evolve naturally.
 
 ## What defined the PS1 artstyles?
 As we all know, the PlayStation was able to produce some **mind-boggling effects**.
@@ -42,7 +46,7 @@ Games with fixed camera positions were especially beautiful for the time, being 
 Common themes in horror explore the eerie, mysterious, surreal and overwhelming, sometimes unknowable, threats. A successful horror medium is in large part defined by its ability to instill fear in the observer.
 Causing fear in a safe game environment is no easy task, as we're limited to a small subset of things that make us afraid. For instance, the horror of being met with an eviction notice and the anticipation of becoming homeless, while realistic and something we can empathize with, is extremely hard to replicate in a game, let alone visually, but more primal fears are hard wired to our senses, making them perfect candidates for us to represent graphically.
 
-Some of our textures will require us to delve into the uncomfortable. **There are about three main ways** we can instill **discomfort** into an observer using simple graphics (without delving into the far more vague territory that is the uncanny). We can use **filth, gore and the darkness**. Noteworthy is that none of these are necessarily scary given the wrong context.
+Some of our textures will require us to delve into the uncomfortable. **There are about three main ways** we can instill **discomfort** into an observer using simple graphics (without delving into the far more vague territory that is the uncanny). We can use **filth, body horror and the darkness**. Noteworthy is that none of these are necessarily scary given the wrong context.
 
 **Filth** is the hardest to describe as to how it makes you uncomfortable, so let's look at some **real life examples**.
 <details> 
@@ -57,6 +61,35 @@ Some of our textures will require us to delve into the uncomfortable. **There ar
 ![https://www.walesonline.co.uk/news/uk-news/inside-filthy-home-swamped-rubbish-23756228](https://i2-prod.walesonline.co.uk/incoming/article23756604.ece/ALTERNATES/s810/0_KNM_BIOHAZARD_HOARDER_HOUSE_2.jpg)
 
 </details>
+
+**Body horror** is about the concept of changes to the body that envoke an instinctive fear in us. There is a reason why the concept of zombies gets to us and that's because we're hardwired to keep distance from the dead in order to not contract possible diseases. Body horror and the fear of bodies is related, even if it doesn't make that much sense to us thinking about it logically. This instinct is also the source for what we call the uncanny valley.
+
+<details> 
+  <summary>Example 1</summary>
+
+![https://www.imdb.com/title/tt5918982/](https://www.imdb.com/title/tt5918982/mediaviewer/rm3441673473/?ref_=tt_ov_i)
+
+</details>
+
+<details> 
+  <summary>Example 2</summary>
+
+![https://www.unrealengine.com/marketplace/en-US/product/body-horror-mutant-1](https://cdn1.epicgames.com/ue/product/Screenshot/BodyHorrorMutant22-1920x1080-d2f2c63ab5d999ad392e0b8a34c1f359.jpg?resize=1&w=1920)
+
+</details>
+
+<details> 
+  <summary>NSFW - About examples of real life body horror and gore</summary>
+
+I will not give instructions on how to find pictures of real deceased humans. I don't think the value outweighs the moral dilemma and potential serious harm in doing so. It's worth to mention that many artists have willingly traumatized themselves watching vile imagery and footage for the sake of getting things that little bit more realistic. The only reason I'm even mentioning it is that it's somewhat of a logical conclusion to solving a problem we encounter in horror productions. To put your mind at ease, should you have any interest in getting your art to feel more authentic. It's not worth, the majority of "content" is of too poor quality to be useful and no less traumatizing, and the normal player will never ever know the difference.
+
+If the itch persists and you really want to know how eerie it is to look at human remains, go to a museum or watch a documentary on mummies. Skip everything else.
+
+</details>
+
+The darkness is almost self explanatory. However, similar to body horror, there are reasons we're instinctually afraid of the dark. As humans, we're defenseless. We're considering ourselves apex predators and by all means, we are, but if we were without our modern technology, without thousands of years of civilization giving us the safest foundation we've ever had, we'd be in a completely different scenario. Keeping away from the dark and unknown, in a safe place where no harm can get to us is one of our deepest instincts. A lot of predators hunt at night, and we compensate our bad vision in the dark with a vivid imagination. Which is great, because we can leverage this and don't need to break our heads over how to design some actually terrifying monster. That's not completely true. But darkness is one of our best tools to make peoples' imaginations go nuts.
+
+The takeaway here is that what you can't see is often more important than what you can see. Shining light on a monster will trivialize it. Make it known and something we can categorize and recognize. We have to strike a balance between giving the player proof that a monster really exists and showing as little of it as possible, all while creating an urgent situation of keeping away from it. But that's a game design issue, not an art issue.
 
 ## What makes our graphics immersive?
    Getting the player immersed is the most important precursor to setting the mood. Even though a seasoned gamer may have an easy time immersing themself in any fantasy world, we have to understand the environments and objects we're creating well enough to give the player the illusion that real world rules apply. Decorating a room in an abandoned military facility with broken furniture may serve the theme, but we also have to be clear as to "why" it is broken so players won't start asking too many questions. An undisturbed room can stay in pristine condition and it can take many years for any sort of decay to occur. So when in doubt, ask questions about the context the object will be in before applying weathering effects, blood splatter or similar effects.
@@ -92,65 +125,81 @@ It strikes a perfect balance between readability and horror like occlusion of th
 A story heavy uphill battle to fighting a plague. Very surreal. Graphically, it plays in the early 20th century during fall. Heavy on sepia colors and shades of dark gray/black. Notable are its visual effects symbolizing a spreading disease of unknown origin infecting people, buildings and entire districts. It makes extremely good use of making you afraid of its environment by keeping deadly threats occluded at night, in thick fogs and other effects and particles. It effectively takes classic visual horror methods to the maximum.
 
 
-Visually, those two games cover pretty much all of our bases, believe it or not. We could spend days or weeks finding more games that visually speak the language we're going for, only to end up back here, confirming the same ideas. Let's use the saved time to visually dissect these further. :)... Or I'll do it and lay out how to achieve that look for you.
+Visually, those two games cover pretty much all of our bases, believe it or not. We could spend days or weeks finding more games that visually speak the language we're going for, only to end up back here, confirming the same ideas. Let's use the saved time to visually dissect these further. :)
 
 ## What does all that mean for our style?
 
-First off, it means that where we want to set limitations isn't as clear cut as saying we need to make the game with the same limitations as on original hardware. But we can and should still take inspiration by the quality achievable using minimal resources.
-We largely have to rely on similar inspiration sources used by all games, no matter if old or new.
+First off, it means that where we want to set limitations isn't as clear cut, because going with the same limitations as PS1 hardware wouldn't add positively to our style and only put boulders in our path. But we can and should still take inspiration by the quality achievable using minimal resources.
 
-Stylistic choices are made when we're abstracting the visuals of a real life object and decide on how to represent it.
-
-### Important questions to answer before these choices can be made are:
-#### What type of object is it?
-
-Let's roughly categorize all assets we may have to create.
-- Ambience
-Unmoving objects. Like rooms and mountains, lamp posts. Anything specific that isn't reused heavily elsewhere.
-Usually heavily defines the looks of an area, tailored to one or more specific viewing angles.
-- Interactibles
-Special objects, usually heavily defining the rooms they are in. and often animated.
-- Decoration
-Reusable objects that can be placed many times. Usually don't have a too striking look to them. Used to break up blank spaces in a scene.
-Could be light fixtures, furniture, small plants.
-- Clutter
-Decoration with less detail.
-Dirt and grime, ambiguously looking junk to break up otherwise too sterile looking areas.
-Piles or dirt, rubble, broken bottles, faded flyers on the ground.
-- Items
-Highly detailed small things to carry in your inventory.
-Keys, picture frames, letters and notes, other important thingamajics.
-- Characters
-Highly detailed and animated models.
-Easily the most complex models.
-#### How much screen space will the object take up?
-
-- Ambience objects usually make up a majority of the screen. They are both the areas the characters move in, aswell as any defining characteristics about those areas.
-- Interactibles take up the same amount of space as other ambience objects.
-- Decorations are usually smaller objects in a scene.
-- Clutter is roughly the same size as other decorations.
-- Items can take up huge parts of the screen if viewed in the inventory
-- Characters can at times take up a majority of the screen space.
-#### How often is the object used, and from how many angles is it visible?
-- If it's used only once or a few times, we should spend less time making it look good from many angles
-- Can we maybe even get away with modeling only the side of it that's facing the camera?
-#### Will the object need several variations?
-- How many variations should we make so reuse isn't as obvious?
-- Can we get away with only doing a texture swap, or do we need several altered models?
-#### Does it require special textures for non-standard effects?
-- Does it need to visibly decay fast?
-- Can what we are doing be done with textures, or do we even need a shader?
+Games like the Escape the Ayuwoki DEMAKE show us what's possible in a retro aesthetic with modern means and without losing any of the retro charm. We can likely even take things a couple of steps further.
 
 # Section 1: 3D models
 
-This section is about tips for creating effective 3D models and making sure we pour "just the right amount of love" into an asset before moving on.
-An individual style here would be hard to define. For all intents and purposes, we go with realistic proportions and use as little amount of polys as possible without impacting an objects believability.
+This section goes over a couple of important definitions and things to consider to help find the right amount of detail.
 
-Our resolution of 480x270 pixels helps enormously with making low poly assets blend in with everything else, if we take into account how much screenspace they make up.
+Due to our resolution of 480x270 pixels, we can easily go with "low poly" models for everything, focusing our attention more on objects taking up a lot of screenspace.
 
-## What are smoothing groups for?
+## What is low poly?
+
+Low poly encapsules 3D models that use a relatively small number of polygons without sacrificing the recognizability of what they're trying to depict. There isn't a specific limit on polygons or tris, but fine details are usually left to textures while we try to use the minimal amount of polygons and tris to get a consistent and recognizable silhouette of our objects.
+
+Low poly is sometimes a bit misunderstood and reduced to a small subsection of what it can me. Being most often associated with hyper minimalistic and retro 3D models. The minimalistic approach making use of mostly flat colors and no amount of smoothing, and retro style which makes use of high quality textures with baked shadows/highlights and hides jarring hard edges on the models by not using modern light effects and instead using static vertex lighting. (Dynamic vertex lighting came a generation later)
+
+<details> 
+  <summary>Minimalistic Low Poly assets</summary>
+
+![https://assetstore.unity.com/packages/3d/characters/animals/low-poly-animated-animals-93089?aid=1101l7xu7&utm_campaign=unity_affiliate&utm_medium=affiliate&utm_source=partnerize-linkmaker](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/cb302ba9-f431-4e3a-9dae-a5ebfb19582d.webp)
+
+![https://sunbox.games/asset/low-poly-nature-pack/](https://sunbox.games/media/low-poly-nature-pack-02.jpg)
+
+</details>
+
+<details> 
+  <summary>Retro style low poly</summary>
+
+![https://www.youtube.com/watch?v=ESXAxtdEkzY](https://i.ytimg.com/vi/ESXAxtdEkzY/maxresdefault.jpg)
+
+![https://alice.fandom.com/wiki/American_McGee%27s_Alice](https://static.wikia.nocookie.net/americanmcgeesalice/images/6/63/Alice_and_Cheshire_Cat.png/revision/latest?cb=20140528225907)
+
+Alright alright, this last one isn't super fair, it's retro style because it's actually a retro game from the year 2000. But you can't have a talk about horror style without at least mentioning the masterpiece American McGee's Alice. But the tech is too old and the style too surrealistic to draw conclusions for our project beyond how it isn't compatible with what we're doing...
+
+</details>
+
+Both styles are low poly and have their applications, but with negatives outweighing the positives for us.
+
+Low poly doesn't have to limit us. Anyone more familiar with the technicalities can fill me in if there is a better name for it, until then we're going with "Oh shit, this is actually low poly?!".
+
+<details> 
+  <summary>Examples of "Oh shit, this is actually low poly?!"</summary>
+
+
+Altair by Genc Buxheli
+
+![https://www.deviantart.com/genci/art/Altair-73530017](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/997bf62e-dfd2-41b1-b204-55f8c0021894/d17s04h-5624251a-fac3-44df-8303-3069ab3c1623.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzk5N2JmNjJlLWRmZDItNDFiMS1iMjA0LTU1ZjhjMDAyMTg5NFwvZDE3czA0aC01NjI0MjUxYS1mYWMzLTQ0ZGYtODMwMy0zMDY5YWIzYzE2MjMuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uczfpqE8bPL9f5h7HDBTPsJT43LkeWzM0NKGrT9n0ZE)
+
+![https://destinyking.artstation.com/projects/2XlAA](https://cdna.artstation.com/p/assets/images/images/007/327/366/large/destiny-king-handpainted-barrel-presentation-page.jpg?1505350428)
+
+![https://www.artstation.com/artwork/491GW](https://cdna.artstation.com/p/assets/images/images/000/738/206/large/oussama-agazzoum-low-poly-by-whiteleyth-d8th9jm.jpg?1443929745)
+
+![https://www.artstation.com/artwork/bqmlv](https://cdnb.artstation.com/p/assets/images/images/009/328/395/large/derek-flanagan-4pack.jpg?1518371936)
+
+![https://www.artstation.com/artwork/bqmlv](https://cdna.artstation.com/p/assets/images/images/009/330/228/large/derek-flanagan-dumb-cane-wires.jpg?1518378802)
+
+![https://www.deviantart.com/traggey/art/Handpainted-low-poly-trees-485361895](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/8cdf44bf-797b-4ead-b01c-95fd22bea31b/d80yzmv-d7bed7b6-d206-4a90-868e-18d18e078845.png/v1/fill/w_977,h_818,q_70,strp/handpainted_low_poly_trees__by_traggey_d80yzmv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODYxIiwicGF0aCI6IlwvZlwvOGNkZjQ0YmYtNzk3Yi00ZWFkLWIwMWMtOTVmZDIyYmVhMzFiXC9kODB5em12LWQ3YmVkN2I2LWQyMDYtNGE5MC04NjhlLTE4ZDE4ZTA3ODg0NS5wbmciLCJ3aWR0aCI6Ijw9MTAyOCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.h5cVMvRqZXN2-trUe20epNkVmGcp_C48pUHdrXsB6WM)
+
+</details>
+
+The most important part about creating such low poly models is to know where details are necessary and where you can go with the bare minimum. A lot can be achieved without creating high poly models and retopologizing them in low poly. These were just examples of images that look well in high definition. We need a lot less to get the same effect due to our resolution.
+
+## When do we want more/less detail?
+
+Areas in which we want the most detail are usually wherever we pay the most attention to or where people are expected to look at most. Speaking about humanoid models for instance, it's not wrong to have significantly more detail in the face than the legs for instance. What great low poly meshes also seem to have in common is good attention to readable silhouettes. It might negatively pull the attention, if an object looks much more blocky than it's supposed to.
+
+## Smoothing groups. What are they and why should we use them?
 
 Smoothing groups are used to average the normals of adhering polygons and tris to prevent hard edges. Hard edges aren't something we need to avoid all costs, but they can look jarring on a leg or across a face. So we usually try to avoid them on organic shapes. The reason we're using them is to make the surfaces of our models look much higher definition than they are.
+
+Many low poly styles were made with the conscious decision to embrace the blockiness and hard egdges. Not us. It's a good idea to get very familiar with the concept and how to use them well.
 
 ## How does a model tell a story?
 
@@ -166,10 +215,6 @@ When we're talking about a story an object tells, we're talking about its physic
 </details>
 
 It's important to have a concept over how fragile our surroundings are. 
-
-## Why context defines the level of detail.
-
-To limit development time, ensure the games run reasonably well and keep some level of consistency, assets are sometimes grouped up, both to more easily assign artists, and to make quick decisions on the level of detail. For instance, if all items are viewable in the same context, aka. in the inventory, it's reasonable to put the same effort into them and possibly even assign them to the same artist.
 
 # Section 2: Textures
 ## How do we decide the resolution?
@@ -256,5 +301,4 @@ It's helpful to imagine any kind of detail as stress. Too much of it, and your e
 This is why it's important to understand that while any details we can give a texture for flavor, we should focus that detail work on objects of higher importance, so they stick out easier. Hidden object games are this theory taken to the extreme, where everything has so much detail everywhere that it's hard to find a specific thing in the scene. Unless that's exactly what we want, we should make our average textures used on backgrounds, props and other clutter as "boring" as possible.
 
 ### Let's leave shading to the machine.
-     Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
-## PBR Textures (PBR TEXTURES FOR DUMMIES? EVERYTHING FROM NORMALS TO HEIGHTMAPS? MAKE IT SOUND APPROACHABLE FOR ANYONE)
+Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
