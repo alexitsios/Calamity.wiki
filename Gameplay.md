@@ -328,4 +328,9 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 ### **Movement** 
 ### **Jump&Bite**
 
+
+
 # **Puzzles**
+
+## **Fuse Puzzle - Morgue**
+![](https://cdn.discordapp.com/attachments/1071879645890351185/1089168935133384875/image.png)
