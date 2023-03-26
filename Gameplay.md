@@ -327,3 +327,5 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 
 ### **Movement** 
 ### **Jump&Bite**
+
+# **Puzzles**
