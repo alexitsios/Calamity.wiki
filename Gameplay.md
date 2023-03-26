@@ -334,4 +334,7 @@ A rocket launcher is a type of weapon that fires a rocket-propelled projectile, 
 
 ## **Fuse Box Puzzle - Morgue**
 The door to escape the morgue is blocked by large crates that were placed there to block the entrance to the infected. Cassandra needs to power the nearby [portable crane](https://www.topregal.us/out/pictures/generated/product/1/1600_1100_75/207170_220633_Motorkran_MHK2000_Beine-seitlich-vorne.jpg) to move the heavy crates. Cassandra needs to power the morgue by finding fuses and solving the Fuse Box puzzle, then getting the lever from one of the rooms unlocked by the power turning on.
+
 ![](https://cdn.discordapp.com/attachments/1071879645890351185/1089168935133384875/image.png)
+
+### **Beats**
