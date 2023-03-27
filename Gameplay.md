@@ -107,12 +107,26 @@ The player has two ways of navigating the menus:
 
 1. The player comes to the checkpoint (it can be a new location or completing a new objective, which is predefined by writers.)
 2. The game automatically saves the progress. (There can be a logo, animation on the bottom right corner that indicates the game is saving.)
-3. If the player quits the game there will be a warning pop up that is saying "unsaved progress will be lost".
+3. If the player quits the game there will be a warning pop-up that is saying "unsaved progress will be lost".
 4. When the player comes back and clicks the continue button it will boot the last save automatically.
 
-**Note**: For now the writers defining the checkpoints for the auto saves. But this has to be balanced by me later on.
+**Note**: For now the writers defining the checkpoints for the autosaves. But this has to be balanced by me later on.
 
-# **Weaponary**
+# **Interactions With Items**
+* The player goes near the interactable item (the interactable item has to be a small shine effect on it.)
+* When the player comes near the interactable item interaction button will appear on top of the item.
+1. If the interacted  item is something that can be picked up, 
+* Pressing the button will remove the item from the game world,
+* The removed item will create a notification in the bottom left of the game that indicated the item is picked up (Also SFX needed).
+* The item can be reached on the inventory.
+* If the inventory is full player can't pick it up. In the bottom left it can indicated that the inventory is full (or the player can talk to herself if we have similar actions through the game.)
+2. If the interacted item is something that has to be used (like levers, puzzles)
+* If the interacted item is doesn't requires player extra input pressing the button will activate the trigger (such as using levers, or pressing buttons)
+* If the interacted item needs extra input from the player (such as mini game puzzles, inventory usage) it opens the required panel.
+2.1 If the use action requires the mini game puzzle, mini game screen will appear. The player can either complete the puzzle to close the panel or can leave the panel with pressing escape button or the close button on the panel.
+2.2 If the use action requires item usage from the inventory. Pressing interact button will open the inventory panel (only the inventory panel not the game menu) and the player has to select and use the required item otherwise it will not make an interaction. Similar to the mini game panels, using the item will close panel automatically or the player can press esc button or the close button on the panel. 
+
+# **Weaponry**
 ## **Combat**
 * Player has to equip weapons via inventory
 * Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
