@@ -134,6 +134,7 @@ The player has two ways of navigating the menus:
 * Combat Knife automatically activates (kills the enemy or stuns the boss) when the player reaches the critical health point.
 * Holding the "RMB" button (R1 for the controller) changes Cass's state to attack and aims for the closest enemy (if there's no enemy just towards the direction that currently looking through) (pressing "F" (L1 for the controller) is changing the target if there's any other)
 * While Cass is in an attack state pressing the "LMB" button (X for the controller) fires the equipped item
+* The player has to reload the guns manually. To reload, player has to go the game menu, press the ammunition and choose to load option. Loading the ammunition will add the missing amount of ammo to the gun. If the ammunition already full it will not add anything.
 
 ## **Weapons**
 ### **Combat Knife**
