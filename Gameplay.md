@@ -123,7 +123,9 @@ The player has two ways of navigating the menus:
 2. If the interacted item is something that has to be used (like levers, puzzles)
 * If the interacted item is doesn't requires player extra input pressing the button will activate the trigger (such as using levers, or pressing buttons)
 * If the interacted item needs extra input from the player (such as mini game puzzles, inventory usage) it opens the required panel.
+
 2.1 If the use action requires the mini game puzzle, mini game screen will appear. The player can either complete the puzzle to close the panel or can leave the panel with pressing escape button or the close button on the panel.
+
 2.2 If the use action requires item usage from the inventory. Pressing interact button will open the inventory panel (only the inventory panel not the game menu) and the player has to select and use the required item otherwise it will not make an interaction. Similar to the mini game panels, using the item will close panel automatically or the player can press esc button or the close button on the panel. 
 
 # **Weaponry**
