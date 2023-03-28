@@ -292,6 +292,15 @@ To get back to those cones and rods mentioned earlier. We have significantly mor
 Because of our perception of light, we can make out objects. If an object is brighter, we also see it easier and it pulls our attention.
 
 ### Textures tell tales.
+
+Things age. Their color bleaches out by the sun, maybe dirt and grime accumulates. Almost nothing stays in an absolutely prisine condition over the course of time. In horror more than anywhere else do we give textures more character by aging surfaces.
+
+Be it a dirty water damaged wall or a bloody handprint smeared across the floor, those are stories we tell visually.
+
+If you've read the 3D section, this may all sound awfully familiar. But in 2D even more so than in 3D, we can give context about the state of our surroundings. And once we combine the two, we get something much more tangible the player can truly get immersed with, because it can mimick our real life perception.
+
+Coming back to textures themselves. Obviously they aren't all grime. They are visual representations of what something is made of. Which is why there is a subsection of textures we commonly use in games which are called **texture materials**. Their whole point is to, with the help of more advanced graphics processing algorithms, look just like the real thing. No one knows how they work and how they are made, but so called material gurus have been blessing us by calling these texture materials into existence. We won't get into how they work or are made for reasons of scope and to not make this document too technical.
+
 ### Details distract.
 
 At this point you may have noticed. Anything out of the ordinary is where our eyes are drawn to. Be it a red apple in a black and white image or a light in the dark. Let's make things slightly more complicated. If you had an image of noise with a single spot of blank space, your eyes will be drawn to that blank spot and vice versa if it was a white image with a little bit of noise.
