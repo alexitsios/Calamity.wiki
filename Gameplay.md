@@ -95,12 +95,13 @@ The player has two ways of navigating the menus:
 * The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
 ## SFX
-* When hovering over the mouse or navigating.
-* When selecting.
+The following SFX are needed for when the player navigates the menus & the inventory system:
+* When hovering over the mouse or navigating with the WASD.
+* When selecting menu options, inventory items, and when combining them.
 
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
-* Ammunation for each weapon (this is also mentioned on the weapons section) 
+* Ammunition for each weapon (this is also mentioned in the weapons section) 
 * Med-Kit (Heal 100)
 * Bandage (Heal 30) 
 * Puzzle items
