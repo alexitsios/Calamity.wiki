@@ -94,6 +94,10 @@ The player has two ways of navigating the menus:
 * The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
 * The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
+## SFX
+* When hovering over the mouse or navigating.
+* When selecting.
+
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
 * Ammunation for each weapon (this is also mentioned on the weapons section) 
