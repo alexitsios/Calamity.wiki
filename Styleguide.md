@@ -283,6 +283,8 @@ Imagine a white piece of paper. Now imagine the same piece of paper, but it's ve
 
 Saturation is second most important of the values, although virtually pointless without the hue. If you're looking at a black and white picture with a single red apple in it, that's where your attention will be drawn to.
 
+Highly saturated colors are associated with summer, happiness, while the lack of saturation can be depressive and dull. Which is great for us! Horror thrives on bad feelings, so unless it's gore and blood, keep the saturation down and you'll be good!
+
 ### Value verifies value.
 
 Let's think about the word highlight for a moment in the context of games. Do you think about something of importance or something in focus being lit up?
@@ -291,15 +293,28 @@ To get back to those cones and rods mentioned earlier. We have significantly mor
 
 Because of our perception of light, we can make out objects. If an object is brighter, we also see it easier and it pulls our attention.
 
+### Wait, so.. what colors DO we use?
+
+#### Hue
+We won't limit ourselves on hue and go with the natural colors objects have. However, old and faded things often gravitate toward sepia. Use your best judgment.
+
+#### Saturation
+Generally it's going to be a good choice to desaturate any colors we use and only saturate them if we want to highlight something important.
+
+#### Value
+For all intents and purposes, the value will reflect how bright an object is in real life.
+
 ### Textures tell tales.
 
-Things age. Their color bleaches out by the sun, maybe dirt and grime accumulates. Almost nothing stays in an absolutely prisine condition over the course of time. In horror more than anywhere else do we give textures more character by aging surfaces.
+Textures can tell us more about an object than simply what material it is made of. Don't misunderstand, good material textures are incredibly important. But let's focus about everything that doesn't just say "wood" or "iron". Let's talk about grime, wear and tear, signs of aging, that sort of thing.
 
-Be it a dirty water damaged wall or a bloody handprint smeared across the floor, those are stories we tell visually.
+A texture can tell you a lot about its past. Was it humid and grew mold, moss or was it even underwater and now has barnacles growing on it? With textures we can tell stories that deepen the immersion of the player and give him hints about the past. If you've read the 3D section, this may sound familiar. It's the same concept, but textures have a lot more potential, because adding dirt can even done procedurally in real time.
 
-If you've read the 3D section, this may all sound awfully familiar. But in 2D even more so than in 3D, we can give context about the state of our surroundings. And once we combine the two, we get something much more tangible the player can truly get immersed with, because it can mimick our real life perception.
+Imagine for a second a person. They pick up a picture frame. It's a picture of them as a child. The picture turns old, loses color, maybe the glass gets dirtier. The once young hand has now become old. A scene like this could be powerful. And it's possible to tell this story solely by changing the textures.
 
-Coming back to textures themselves. Obviously they aren't all grime. They are visual representations of what something is made of. Which is why there is a subsection of textures we commonly use in games which are called **texture materials**. Their whole point is to, with the help of more advanced graphics processing algorithms, look just like the real thing. No one knows how they work and how they are made, but so called material gurus have been blessing us by calling these texture materials into existence. We won't get into how they work or are made for reasons of scope and to not make this document too technical.
+But not everything has to necessarily be dynamic. There is a lot of flavor and history we can add to most textures just by giving them a couple of blemishes. Think about what plausible past the thing you're currently texturing could have had and imagine how you can **prove** it. Is it really old? Search for similar objects that are really old online. Does it have a specific kind of damage? Look that up aswell.
+
+How does age show and how can you apply it to your texture?
 
 ### Details distract.
 
@@ -309,5 +324,12 @@ It's helpful to imagine any kind of detail as stress. Too much of it, and your e
 
 This is why it's important to understand that while any details we can give a texture for flavor, we should focus that detail work on objects of higher importance, so they stick out easier. Hidden object games are this theory taken to the extreme, where everything has so much detail everywhere that it's hard to find a specific thing in the scene. Unless that's exactly what we want, we should make our average textures used on backgrounds, props and other clutter as "boring" as possible.
 
-### Let's leave shading to the machine.
-Shading requires context we don't always have when creating assets. The color of different light sources mix and highlight different parts with varying intensity. By leaving any amount of hue shifting to the environment, we only have to focus on painting on the material, highlights and blemishes.
+### Material textures
+
+Sorry, out of alliterations... ... Alright, I just didn't want to call this one "Materials mean mass" because it's not the main point I want to make here.
+
+Anyways, material textures are a kind of reusable texture portraying a specific material. One of their greatest features is that you can find a lot of scanned, photographed or procedurally made textures at high resolutions online and free to use for commercial products. [Textures.com](https://www.textures.com/library) for instance is a great source for these. (Personally I've never used them, but if creating textures yourself is not quite your thing, this an invaluable resource depot)
+
+Using material textures can provide a solid foundation to be built on. They are not unlike certain texture CDs from the 90ies and can be edited to suit your needs. The problem being that PBR materials are a lot harder to edit than simple textures.
+
+They are mentioned here because it's important to be aware that they exist and that we're capable of creating them, should we require a specific material we'd like to apply in many different places. (Generic iron and steel for instance)
