@@ -11,6 +11,9 @@ https://github.com/alexitsios/Calamity/wiki/_Ink-Commands
 # Design Process
 ![image](https://user-images.githubusercontent.com/11029768/215598441-c911dd1f-0488-4a93-a6dc-eb5043acb9ad.png)
 
+# Old Loop
+![game loop Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
+
 # Locations under consideration
 
 **The following locations are under consideration, provided we proceed with creating two more episodes for the game, but should be ignored for now.**
