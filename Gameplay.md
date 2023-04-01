@@ -1,8 +1,6 @@
 # Core Gameplay Loop
 ![game_loop](https://user-images.githubusercontent.com/11029768/226211667-77d6df81-f595-4012-a30c-7dfafa10d3ce.png)
 
-![game loop Diagram](https://user-images.githubusercontent.com/69505363/222795371-42d45535-76fe-4efc-9163-ffd328c9fb1c.png)
-
 # Gameplay Mechanics
 * Run
 * Walk
