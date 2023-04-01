@@ -95,9 +95,10 @@ The player has two ways of navigating the menus:
 * The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
 ## SFX
-The following SFX are needed for when the player navigates the menus & the inventory system:
-* When hovering over the mouse or navigating with the WASD.
-* When selecting menu options, inventory items, and when combining them.
+The following SFX are needed when the player navigates the menus & the inventory system:
+* Navigation / Hover SFX: When hovering over the mouse or navigating with the WASD.
+* Select & Combine SFX: When selecting menu options, inventory items, and when combining them.
+* Cancelation SFX: when trying to combine or use something that's not applicable.
 
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
