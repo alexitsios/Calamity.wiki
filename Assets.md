@@ -1,5 +1,5 @@
-|Asset Name|Used In|Description|File Name|Artist|
-|----------|-------|-----------|---------|------|
+|Asset Name|Used In|Description|File Name|Artist|Status
+|----------|-------|-----------|---------|------|------|
 |Desk Chair|Reception|A chair for the reception desk|prop_reception_desk_chair.fbx|Adrian|
 |Reception Desk|Reception|A square desk in the front of the reception room|prop_reception_desk.fbx|
 |Chair|Reception|Chairs for the reception room|prop_reception_chair.fbx|
