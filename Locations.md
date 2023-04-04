@@ -34,7 +34,7 @@ The cemetery is nestled at the foot of the monastery's walls, surrounded by a de
 # Laboratory
 
 
-![lab level](https://user-images.githubusercontent.com/126846200/226507759-a092fd85-5138-4563-a161-2db86de17292.png)
+![Calamity_Laboratory_Layout](https://user-images.githubusercontent.com/63317722/229683365-2b8bcaba-7ccc-482e-a6d1-25364bff8f01.png)
 
 
 
