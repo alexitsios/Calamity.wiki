@@ -14,7 +14,7 @@ The entire story takes place in the laboratory of Theoris' monastery on a remote
 # Cemetery
 The cemetery is nestled at the foot of the monastery's walls, surrounded by a dense thicket of gnarled trees and bushes. The small graveyard is overgrown and abandoned, with headstones and markers jutting out at odd angles from the weeds and tall grass. The markers are adorned with symbols and inscriptions, which are only legible on closer inspection. They bear the names of the legendary figureheads of Theoris, who were buried here with great ceremony, and the dates of their deaths. The markers are made of marble and granite, some are adorned with engravings and carvings of intricate designs, others are simple with inscriptions that are hard to read. The atmosphere is eerie and haunting, the silence is only interrupted by the sound of the wind rustling through the leaves of the trees. The graveyard gives off an aura of mystery and secrecy, as if the figures buried here hold the key to many answers.
 
-![Cemetery Layout](https://user-images.githubusercontent.com/11029768/224166939-d0d35099-aa1f-4565-a856-fce93a71b7cb.png)
+![Calamity_Cemetery_Layout](https://user-images.githubusercontent.com/63317722/229687121-eeaca16b-822c-4366-90fc-1eebdb6cadc2.png)
 
 ## Indicative Cemetery Items (Assigned to Adrian)
 * Gravestones or markers for each buried person, with inscriptions detailing their name and accomplishments within the Theoris organization. 
