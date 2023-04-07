@@ -7,6 +7,7 @@ All the file asset information can be found in the Asset Links below (Links to G
 * Music Asset List: https://docs.google.com/spreadsheets/d/1riFGscBIaFnPZGXjhH3T_F2KVUfzMBWfGJATpxEP7gg/edit#gid=1198826540
 * SFX Assets: https://drive.google.com/drive/folders/15yfdfmXaXwClorNlKirNFOBXrQYhV4sw?usp=share_link
 * Music Assets: https://drive.google.com/drive/folders/1XC6ZbKJppG27X5K1Gg2mf7Mua-JjtC9d?usp=share_link
+* FMOD Repositor: https://github.com/alexitsios/calamity_FMOD
 
 # Audio Guidelines
 WIP
