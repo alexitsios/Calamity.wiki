@@ -141,7 +141,7 @@ When a character is bitten, their physical appearance start to change. Excruciat
 **Combat:**
 * Claw attack (one or two consecutive hits)
 * Headbutt when running and crashing on the player - see example https://www.youtube.com/watch?v=M_F2CU1hapk
-* Biting, using their maw. This causes the player poisoning along with dmg.
+* Biting, using their maw.
 
 Inspirational references:
 
