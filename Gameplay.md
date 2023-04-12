@@ -103,6 +103,7 @@ Transitions refer to any kind of change in the game world, whether it's a change
 
 ## Possible considerations
 Stair & hidden transitions might need to be applied; however, the current level design shows no need for stair & hidden transitions.
+Although not entirely related to transitions, we should elaborate on what happens to the enemy positions.
 
 ## Fixed Camera Angle Transition
 When the player character moves out of one fixed camera angle area and into another, the camera switches to the new area.
