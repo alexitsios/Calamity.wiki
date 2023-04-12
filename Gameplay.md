@@ -118,7 +118,7 @@ The first two beats are exactly the same for all cases:
 
 **Case 2: If the door is locked:**
 * The game checks if the player has the required key or item to unlock it. 
-* Success: If the player has the required item, the door unlocks. A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
+* Success: If the player has the required item, the door unlocks. The sound of the door being unlocked is heard. and a 1-2 second fade in & out effect takes place, and the player character is transferred to the next location.
 * Fail: The player can't transition to the next area and hears the SFX of a locked door.
 
 **Case 3: If the door is barricaded:**
@@ -129,7 +129,14 @@ All of the following SFX are ~1 second long each.
 * SFX of door opening
 * SFX of door closing
 * SFX of door being locked
-* SFX of door being barricaded 
+* SFX of door being unlocked
+* SFX of door being barricaded
+
+### Back-End Support for Door/Elevator Transitions
+The transition event should be programmed to:
+* detect when the player character is near a door (probably a radius),
+* check whether the door is locked or unlocked, and handle the unlocking event,
+* transfer the player character to the correct location.
 
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
