@@ -98,6 +98,32 @@ The following SFX are needed when the player navigates the menus & the inventory
 * Select & Combine SFX: When selecting menu options, inventory items, and when combining them.
 * Cancelation SFX: when trying to combine or use something that's not applicable.
 
+# Scene & Level Transitions
+Transitions refer to any kind of change in the game world, whether it's a change in camera angle or position, a loading screen, or a hidden transition between areas. All of these transitions help to create a sense of progression and spatial awareness in the game world while also contributing to the overall atmosphere and narrative of the game.
+
+## Fixed Camera Angle Transition
+When the player character moves out of one fixed camera angle area and into another, the camera switches on the new area.
+
+## Door & Elevator Transitions
+These transitions happen when the player character interacts with a door or an elevator.
+
+### Progression & Beats
+
+The first two beats are exactly the same for all cases:
+* The player character approaches a door or an elevator in the game world.
+* The player interacts directly with the door by pressing the action/interaction button (RMB).
+
+**Case 1: If the door is unlocked: **
+* Success: A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
+
+**Case 2: If the door is locked:**
+* The game checks if the player has the required key or item to unlock it. 
+* Success: If the player has the required item, the door unlocks. A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
+* Fail: The player hears the SFX of a locked door.
+
+**Case 3: If the door is barricaded: **
+* Fail: The player hears the SFX of a barricaded door.
+
 # **Items**
 * [Weapons](https://github.com/alexitsios/Calamity/wiki/Gameplay#weapons)
 * Ammunition for each weapon (this is also mentioned in the weapons section) 
