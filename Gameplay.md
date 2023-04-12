@@ -104,16 +104,16 @@ Transitions refer to any kind of change in the game world, whether it's a change
 ## Fixed Camera Angle Transition
 When the player character moves out of one fixed camera angle area and into another, the camera switches on the new area.
 
-## Door & Elevator Transitions
+## Door/Elevator Transitions
 These transitions happen when the player character interacts with a door or an elevator.
 
-### Progression & Beats
+### Progression & Beats for Door/Elevator Transitions
 
 The first two beats are exactly the same for all cases:
 * The player character approaches a door or an elevator in the game world.
 * The player interacts directly with the door by pressing the action/interaction button (RMB).
 
-**Case 1: If the door is unlocked: **
+**Case 1: If the door is unlocked:**
 * Success: A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
 
 **Case 2: If the door is locked:**
@@ -124,7 +124,7 @@ The first two beats are exactly the same for all cases:
 **Case 3: If the door is barricaded:**
 * Fail: The player can't transition to the next area and hears the SFX of a barricaded door.
 
-### SFX Support:
+### SFX Support for Door/Elevator Transitions:
 All of the following SFX are ~1 second long each.
 * SFX of door opening
 * SFX of door closing
