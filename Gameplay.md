@@ -103,6 +103,7 @@ Transitions refer to any kind of change in the game world, whether it's a change
 
 ## Possible considerations
 Stair & hidden transitions might need to be applied; however, the current level design shows no need for stair & hidden transitions.
+
 Although not entirely related to transitions, we should elaborate on what happens to the enemy positions.
 
 ## Fixed Camera Angle Transition
@@ -129,11 +130,11 @@ The first two beats are exactly the same for all cases:
 * The player interacts directly with the door by pressing the action/interaction button (RMB).
 
 **Case 1: If the door is unlocked:**
-* Success: A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
+* Success: A 1-2 second fade in & out effect takes place, the open & closing SFX is heard, and the player character is transferred to the next location.
 
 **Case 2: If the door is locked:**
 * The game checks if the player has the required key or item to unlock it. 
-* Success: If the player has the required item, the door unlocks. The sound of the door being unlocked is heard. and a 1-2 second fade in & out effect takes place, and the player character is transferred to the next location.
+* Success: If the player has the required item, the door unlocks. The sound of the door being unlocked is heard, and a 1-2 second fade in & out effect takes place, and the player character is transferred to the next location.
 * Fail: The player can't transition to the next area and hears the SFX of a locked door.
 
 **Case 3: If the door is barricaded:**
