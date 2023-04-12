@@ -136,6 +136,7 @@ All of the following SFX are ~1 second long each.
 The transition event should be programmed to:
 * detect when the player character is near a door (probably a radius),
 * check whether the door is locked or unlocked, and handle the unlocking event,
+* remove access to the player's controller/keyboard until the transition is complete,
 * transfer the player character to the correct location.
 
 # **Items**
