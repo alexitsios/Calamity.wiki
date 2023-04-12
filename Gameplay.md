@@ -121,7 +121,7 @@ The first two beats are exactly the same for all cases:
 * Success: If the player has the required item, the door unlocks. A 1-2 second fade in & out effect takes place and the player character is transferred to the next location.
 * Fail: The player hears the SFX of a locked door.
 
-**Case 3: If the door is barricaded: **
+**Case 3: If the door is barricaded:**
 * Fail: The player hears the SFX of a barricaded door.
 
 # **Items**
