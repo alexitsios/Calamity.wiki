@@ -116,7 +116,7 @@ _Fail State: Cannot Fail._
 
 ### Back-End Support for Fixed Camera Angle Transition
 The transition should be programmed to:
-* detect when the player character is near the boundary (probably a radius?),
+* detect when the player character is near the boundary (probably a grid detection system),
 * transfer the player character to the correct location.
 
 ## Door/Elevator Transitions
@@ -149,7 +149,7 @@ All of the following SFX are ~1 second long each.
 
 ### Back-End Support for Door/Elevator Transitions
 The transition event should be programmed to:
-* detect when the player character is near a door (probably a radius),
+* detect when the player character is near a door (probably a grid system),
 * check whether the door is locked or unlocked, and handle the unlocking event,
 * remove access to the player's controller/keyboard until the transition is complete,
 * transfer the player character to the correct location.
