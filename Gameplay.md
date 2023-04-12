@@ -114,7 +114,7 @@ When the player character moves out of one fixed camera angle area and into anot
 _Fail State: Cannot Fail._
 
 ### Back-End Support for Fixed Camera Angle Transition
-The transition event should be programmed to:
+The transition should be programmed to:
 * detect when the player character is near the boundary (probably a radius?),
 * transfer the player character to the correct location.
 
