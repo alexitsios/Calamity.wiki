@@ -101,8 +101,21 @@ The following SFX are needed when the player navigates the menus & the inventory
 # Scene & Level Transitions
 Transitions refer to any kind of change in the game world, whether it's a change in camera angle or position, a loading screen, or a hidden transition between areas. All of these transitions help to create a sense of progression and spatial awareness in the game world while also contributing to the overall atmosphere and narrative of the game.
 
+## Possible considerations
+Stair & hidden transitions might need to be applied; however, the current level design shows no need for stair & hidden transitions.
+
 ## Fixed Camera Angle Transition
-When the player character moves out of one fixed camera angle area and into another, the camera switches on the new area.
+When the player character moves out of one fixed camera angle area and into another, the camera switches to the new area.
+
+### Progression & Beats for Fixed Camera Angle Transition
+* The Player character reaches the boundary of a fixed camera angle area.
+* The new area is revealed immediately.
+_Fail State: Cannot Fail._
+
+### Back-End Support for Fixed Camera Angle Transition
+The transition event should be programmed to:
+* detect when the player character is near the boundary (probably a radius?),
+* transfer the player character to the correct location.
 
 ## Door/Elevator Transitions
 These transitions happen when the player character interacts with a door or an elevator.
