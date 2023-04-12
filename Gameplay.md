@@ -110,6 +110,7 @@ When the player character moves out of one fixed camera angle area and into anot
 ### Progression & Beats for Fixed Camera Angle Transition
 * The Player character reaches the boundary of a fixed camera angle area.
 * The new area is revealed immediately.
+
 _Fail State: Cannot Fail._
 
 ### Back-End Support for Fixed Camera Angle Transition
