@@ -14,6 +14,7 @@
 ![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
 # GUI & Menus
+The graphical user interface is the visual interface that the player interacts with throughout the game. It might include a health bar or other indicators showing the player's stats, such as ammo count. It includes the inventory system for managing items the player collects, as well as a map to help navigate the game world. The menus are graphical user interfaces that allow the player to access various options and settings in the game
 
 ## Main Menu
 
