@@ -13,7 +13,9 @@
 # Controls
 ![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
-# Main Menu
+# GUI & Menus
+
+## Main Menu
 
 The **Main Menu** is the first menu the player encounters when starting the game and contains options for starting a new game, continuing a saved game, accessing the game settings, and exiting the game.
 
@@ -26,7 +28,7 @@ The **Main Menu** is the first menu the player encounters when starting the game
 * **Settings** - Selecting this option opens the Settings Menu.
 * **Exit** - Selecting this option exits the game and takes the user to the desktop.
 
-# Game Menu
+## Game Menu
 
 The **Game Menu** is the menu that appears during gameplay and contains options related to the ongoing game session, such as Resume Game, Settings, and Exit Game. It can be accessed by pressing the Esc key during the game.
 
@@ -40,14 +42,14 @@ The **Game Menu** is the menu that appears during gameplay and contains options 
 
 Note: when the player activates the game menu, the game pauses.
 
-# Settings Menu
+## Settings Menu
 
-## Control Menu Option
+### Control Menu Option
 * **Current Controls** - The player can see the current control scheme.
 * **Changing Controls** - The Player can click each of the controls to config the buttons.
 * **Reset Button** - Resets config to original control scheme.
 
-## Visual Menu Option
+### Visual Menu Option
 * **Resolution**  (16:9 only)
 2560x1440
 1920x1080
@@ -61,7 +63,7 @@ Note: when the player activates the game menu, the game pauses.
 
 ![visual_settings](https://user-images.githubusercontent.com/11029768/226208569-74dd3f4b-1f3c-4ea7-b820-9ccec5d1cb89.png)
 
-## Audio Menu Option
+### Audio Menu Option
 
 * **Master Volume** - The Player can move the slider from 100 to 0 (it effects all sounds in the game) (default 100)
 * **SFX Volume** - The Player can move the slider from 100 to 0 (it effects only SFX sounds in the game) (default 100)
@@ -71,7 +73,7 @@ Note: when the player activates the game menu, the game pauses.
 
 ![audio_settings](https://user-images.githubusercontent.com/11029768/226188332-de2dbeb7-dddb-4d47-91b0-0ae544c6f15d.png)
 
-# Inventory Menu
+## Inventory Menu
 The player can activate the inventory menu by pressing the "I" Key (O for the controller).
 When the player activates the inventory menu, the game pauses.
 
@@ -87,12 +89,12 @@ When the player activates the inventory menu, the game pauses.
 
 ![equip](https://user-images.githubusercontent.com/11029768/226206402-b17299bc-4d7c-4f2d-adfc-0b98db7081b1.png)
 
-# Menu Navigation
+## Menu Navigation
 The player has two ways of navigating the menus:
 * The navigation buttons (WASD for the keyboard; D-pad for the controllers). Pressing the action button (E for the keyboard; X for the controller) will activate the option. 
 * The mouse. When the player hovers over an option and presses the left mouse button, the option is activated.
 
-## SFX
+### SFX
 The following SFX are needed when the player navigates the menus & the inventory system:
 * Navigation / Hover SFX: When hovering over the mouse or navigating with the WASD.
 * Select & Combine SFX: When selecting menu options, inventory items, and when combining them.
