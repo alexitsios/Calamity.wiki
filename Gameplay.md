@@ -13,7 +13,8 @@
 # Controls
 ![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
-#Game Stats (Draft)
+# Game Stats (Draft)
+
 Game stats are numerical values that represent various aspects of a game, such as the player's health, damage dealt by weapons, enemy health, and other gameplay-related factors.
 
 ## Player Stats
