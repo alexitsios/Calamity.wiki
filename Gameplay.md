@@ -13,6 +13,39 @@
 # Controls
 ![controls](https://user-images.githubusercontent.com/69505363/222581345-d7ba87b6-f07a-4151-8c55-a2cb74224057.png)
 
+#Game Stats (Draft)
+Game stats are numerical values that represent various aspects of a game, such as the player's health, damage dealt by weapons, enemy health, and other gameplay-related factors.
+
+## Player Stats
+
+* Health: The player's overall health determines how much damage they can take before dying. This stat can be represented by a health bar in the inventory menu.
+* Ammo: The amount of ammunition the player has available for their weapons. This can be represented by a counter in the inventory menu.
+* Speed: This stat affects how fast the player can move and react, and can make it easier for them to dodge attacks or escape dangerous situations.
+* Inventory capacity: The maximum number of items the player can carry at one time.
+* Critical hit chance: The chance that a player's attack will result in a critical hit, dealing extra damage.
+
+_Other stats that were considered but discarded were stamina, accuracy, strength (for melee use), Fear level, and stealth._
+
+## Enemy Stats
+* Health: The amount of damage an enemy can take before being defeated.
+* Damage: The amount of damage an enemy can deal to the player with their attacks.
+* Speed: The speed at which an enemy can move or attack.
+* Size: The size of an enemy can affect how easy it is to hit, as well as its ability to navigate certain environments.
+
+_Other stats that were considered but discarded were defense, poisoning, & weaknesses._
+
+## Environment stats
+Environment stats like darkness, noise level, and temperature were discarded.
+
+## Weapon Stats
+* Damage: The amount of damage a weapon can deal to enemies.
+* Accuracy: How accurate a weapon is when fired.
+* Fire rate: How quickly a weapon can be fired.
+* Ammo capacity: How many shots a weapon can hold before needing to be reloaded.
+* Reload speed: How quickly a weapon can be reloaded.
+* Range: The effective range of a weapon.
+* Special attributes: Any special attributes a weapon may have, such as the ability to stun or knock down enemies.
+
 # GUI & Menus
 The graphical user interface is the visual interface that the player interacts with throughout the game. It might include a health bar or other indicators showing the player's stats, such as ammo count. It includes the inventory system for managing items the player collects, as well as a map to help navigate the game world. The menus are graphical user interfaces that allow the player to access various options and settings in the game
 
