@@ -145,7 +145,7 @@ This workflow helps keep the master branch stable and production-ready at all ti
 - QA also has a section on the main Calamity Project for tasks relating to testing specific areas of the game or content for new bugs.
 
 **QA Testing Process**
-- Most of the official QA testing will be on the `feature` branch.
+- Most of the QA testing will be on the `release` branch.
 
 # Debug Tools
 - Details of Debug Tools to be added soon.
