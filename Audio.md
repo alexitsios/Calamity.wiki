@@ -72,10 +72,10 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 
 
 ## Audio asset files
-### Format: 
+### Format 
 We are using **.ogg** for all audio asset files. (This is because Unity encodes audio files as .ogg anyway)
 
-### Git: 
+### Git 
 We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD) to test changes before merging them in the Main. 
 
 ### Naming Convention 
