@@ -48,6 +48,8 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 
 ## Music
 
+### Sections
+
 **Menù Music:** total freedom to composers in accordance to dynamic music technical documents.
 
 **Cutscenes Songs:** total freedom to composers.
@@ -60,7 +62,7 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 
 **Morgue Environmental Music:** as "empty" as possible, it must act as a filler
 
-### In order of priority:
+### Priority order:
 
 **Menù/Cutscene** - Only thing to keep in mind: keep consistency and main sounds for all tracks, you could agree beforehand on the mood to be achieved and the types of sounds to be used more.
 
@@ -76,7 +78,7 @@ We are using **.ogg** for all audio asset files. (This is because Unity encodes 
 ### Git: 
 We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD) to test changes before merging them in the Main. 
 
-### Naming Convention: 
+### Naming Convention 
 MecahnicOrArea_SubCategory_Sound_Number.ogg
 
 Examples: 
