@@ -62,7 +62,7 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 
 **Morgue Environmental Music:** as "empty" as possible, it must act as a filler
 
-### Priority order:
+### Priority order
 
 **Menù/Cutscene** - Only thing to keep in mind: keep consistency and main sounds for all tracks, you could agree beforehand on the mood to be achieved and the types of sounds to be used more.
 
