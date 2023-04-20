@@ -11,7 +11,7 @@ All the file asset information can be found in the Asset Links below (Links to G
 
 # Audio Guidelines
 
-## Style References: 
+## Style References 
 - [Resident Evil 2 Remake](https://www.youtube.com/watch?t=2141&v=EyYbXNsE2k4&feature=youtu.be) (Spatialization)
 - [Post Trauma](https://www.youtube.com/watch?v=ax9RqQQLQ7M&t=414s) (Immersivity)
 
@@ -19,7 +19,7 @@ Spatialization: the spatiality and reverberation of the rooms are impeccable.
 
 Immersivity: the dark and silent atmosphere is pure eeriness.
 
-## The Audio Style:
+## The Audio Style
 **A** - Aiming (stylistically) to the audio of the late ps2 era, with dirty sounds. More reduction, saturation, and soft dist maybe.
 
 Pros:
@@ -46,7 +46,7 @@ Pros:
 
 SFX should be kept as "clean" as possible in order to later saturate them according to a common process. There will be a post production pipe-line written for this. 
 
-## Music:
+## Music
 
 **Menù Music:** total freedom to composers in accordance to dynamic music technical documents.
 
@@ -69,7 +69,7 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 **Ambiences** - Music not too "full", must complement silence and sfx. Possibly 3 - 4 variations* of the same theme per each area.
 
 
-## Audio asset files:
+## Audio asset files
 **Format:** we will use **.ogg** for all audio asset files. (This is because Unity encodes audio files as .ogg anyway)
 
 **Git:** We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD), to test changes before merging them in the Main. 
@@ -103,13 +103,13 @@ Recommended plugin is **YouLean Loudness Meter 2**, it's a free meter and at it'
 **Music:** https://docs.google.com/spreadsheets/d/1riFGscBIaFnPZGXjhH3T_F2KVUfzMBWfGJATpxEP7gg/edit#gid=1198826540
 
 
-## Unity:
+## Unity
 One solution is using a dedicated script that works as a separate audio manager to recall all the various FMOD Events. This simplifies the work for the programmers. 
 
 Here is a video that explains the basis of FMOD implementation for sound management according to their type: 
 https://www.youtube.com/watch?v=rcBHIOjZDpk
 
-## FMOD:
+## FMOD
 For those who want to help with implementation or want to learn how the software works, here is a useful playlist about FMOD:
 https://www.youtube.com/playlist?list=PL2Xua6FTuk2Kbtyt4nsaVllcNrMS_aQtv
 
