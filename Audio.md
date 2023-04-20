@@ -70,11 +70,14 @@ SFX should be kept as "clean" as possible in order to later saturate them accord
 
 
 ## Audio asset files
-**Format:** we will use **.ogg** for all audio asset files. (This is because Unity encodes audio files as .ogg anyway)
+### Format: 
+We are using **.ogg** for all audio asset files. (This is because Unity encodes audio files as .ogg anyway)
 
-**Git:** We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD), to test changes before merging them in the Main. 
+### Git: 
+We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD) to test changes before merging them in the Main. 
 
-**Naming Convention:** MecahnicOrArea_SubCategory_Sound_Number.ogg
+### Naming Convention: 
+MecahnicOrArea_SubCategory_Sound_Number.ogg
 
 Examples: 
 - Object_Door_Open_01.ogg
@@ -83,20 +86,20 @@ Examples:
 - Enemy_Infected_ClickNoiseAdvanced_01.ogg
 - Cemetery_Gate_HingeSqueeking_01.ogg
 
-### Integrated LUFS: 
+### Integrated LUFS 
 - 17/-18 for the SFX
 - 20/-21 for ambiences and musics
 
 Recommended plugin is **YouLean Loudness Meter 2**, it's a free meter and at it's good if everyone has the references.
 
 
-### Upload your audio files here: (also available under headline **"Links"**)
+### Audio File Upload
 
 **SFX:** https://drive.google.com/drive/folders/15yfdfmXaXwClorNlKirNFOBXrQYhV4sw
 
 **Music:** https://drive.google.com/drive/folders/1XC6ZbKJppG27X5K1Gg2mf7Mua-JjtC9d?usp=share_link 
 
-### Update the sound assets list:
+### Audio Asset Lists
 
 **SFX:** https://docs.google.com/spreadsheets/d/1N99AbDrikNG1PTbUxLNHGKCLamSnPIo9Ohh_119tOp4/edit#gid=0 
 
