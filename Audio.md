@@ -79,14 +79,16 @@ We are using **.ogg** for all audio asset files. (This is because Unity encodes 
 We have a [dedicated GitHub Audio Repository for FMOD](https://github.com/alexitsios/calamity_FMOD) to test changes before merging them in the Main. 
 
 ### Naming Convention 
-MecahnicOrArea_SubCategory_Sound_Number.ogg
+AudioGroupName_SubCategory_Sound_Number.ogg
+
+The audio group name refers to the first row of information in the Tech Design Doc "Audio Group Name" or "Audio Name". 
+The sub category is only when there are lots of variations on a similar theme and we need to break up the information to make the naming convention easier to follow.
 
 Examples: 
-- Object_Door_Open_01.ogg
-- Enemy_Infected_ClickNoise_01.ogg
-- Enemy_Infected_ClickNoise_02.ogg
-- Enemy_Infected_ClickNoiseAdvanced_01.ogg
-- Cemetery_Gate_HingeSqueeking_01.ogg
+- PlayerController_FootstepWalk_Ceramic_01.ogg
+- PlayerController_FootstepWalk_Ceramic_02.ogg
+- PlayerController_FootstepRun_Ceramic_01.ogg
+- BasicStats_HeartBeat_01
 
 ### Integrated LUFS 
 - 17/-18 for the SFX
