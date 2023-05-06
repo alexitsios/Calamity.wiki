@@ -74,7 +74,7 @@ Note: pistol doesn't cause that big of damage to it, so I don't think we need an
 ## The Thing (Boss)
 A four-legged creature that has a maw with sharp canine teeth. Its back is filled with parasitic tentacles and all its legs have long sharp claws. It resembles a salamander.Its long tongue can expand and attack its victims. The Thing is a combination of parasites (all its tentacles are of parasitic nature). Theoris applied this early experiment to create a parasitic cluster of hives that cooperate together and enhance the physical attributes of an animal.
 
-![image](https://user-images.githubusercontent.com/11029768/215805943-358f9e53-b4ec-41b2-a276-53f3bbfb854d.png)
+![Athena](https://user-images.githubusercontent.com/11029768/236648074-d04aa34e-8edf-4d42-aa55-dd18ee5455c2.png)
 
 ### Behaviors of The Thing 
 
